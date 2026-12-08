@@ -9,8 +9,7 @@ import {
   type CSSProperties,
   type PointerEvent,
 } from "react";
-
-export type SkyKind = "growth" | "trails" | "signals" | "radar";
+import type { SkyKind } from "@/types/content";
 
 export type ServiceCardItem = {
   title: string;
@@ -189,7 +188,7 @@ function StarLayers({ kind }: { kind: SkyKind }) {
           y1="22"
           x2="362"
           y2="8"
-          style={{ animationDelay: `${2 + SEEDS[kind] % 5}s` }}
+          style={{ animationDelay: `${2 + (SEEDS[kind] % 5)}s` }}
         />
       </g>
     </>
@@ -303,13 +302,16 @@ function RadarArt({ active }: { active: boolean }) {
         echoes.current[index]?.setAttribute("opacity", opacity.toFixed(2));
       });
     },
-    0.5,
+    3.5,
   );
 
   return (
     <g className="sky-art">
       <line className="sky-horizon" x1="0" y1="156" x2="400" y2="156" />
-      <g ref={beam} transform={`rotate(-180 ${RADAR_CENTER.x} ${RADAR_CENTER.y})`}>
+      <g
+        ref={beam}
+        transform={`rotate(-180 ${RADAR_CENTER.x} ${RADAR_CENTER.y})`}
+      >
         {RADAR_BEAM.map((ray) => (
           <line
             key={ray.angle}
@@ -346,7 +348,12 @@ function RadarArt({ active }: { active: boolean }) {
           opacity="0.12"
         />
       ))}
-      <circle className="sky-dot" cx={RADAR_CENTER.x} cy={RADAR_CENTER.y} r="3.5" />
+      <circle
+        className="sky-dot"
+        cx={RADAR_CENTER.x}
+        cy={RADAR_CENTER.y}
+        r="3.5"
+      />
     </g>
   );
 }
@@ -390,8 +397,10 @@ function ServiceCard({ item }: { item: ServiceCardItem }) {
   const onPointerLeave = () => {
     const node = card.current;
     if (!node) return;
-    for (const property of ["--rx", "--ry"]) node.style.setProperty(property, "0deg");
-    for (const property of ["--px", "--py"]) node.style.setProperty(property, "0");
+    for (const property of ["--rx", "--ry"])
+      node.style.setProperty(property, "0deg");
+    for (const property of ["--px", "--py"])
+      node.style.setProperty(property, "0");
   };
 
   return (

@@ -2010,7 +2010,7 @@ export const es: Copy = {
       },
       {
         title: "Quieres que te encuentren en Google y en la IA",
-        text: "Reviso el SEO técnico de tu web y la dejo lista para Google y para los buscadores con IA. Como también soy desarrollador, los cambios los implemento yo.",
+        text: "Reviso el SEO técnico de tu web y la dejo lista para Google y para los buscadores con IA. Va incluido en los otros tres casos y también lo hago como encargo aparte.",
         example: "Ver el servicio de SEO técnico",
         route: "seoService",
         sky: "radar",

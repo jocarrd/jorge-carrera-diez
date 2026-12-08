@@ -1,5 +1,7 @@
 import type { RouteKey } from "@/i18n/routes";
 
+export type SkyKind = "growth" | "trails" | "signals" | "radar";
+
 export type ExperienceItem = {
   company: string;
   role: string;
@@ -632,7 +634,7 @@ export type Copy = {
       example: string;
       route: RouteKey;
       hash?: string;
-      sky: "growth" | "trails" | "signals" | "radar";
+      sky: SkyKind;
     }[];
   };
   founder: {

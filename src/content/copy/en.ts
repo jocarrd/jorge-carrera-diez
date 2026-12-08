@@ -2004,7 +2004,7 @@ export const en: Copy = {
       },
       {
         title: "You want to be found on Google and in AI search",
-        text: "I review your site's technical SEO and get it ready for Google and for AI search engines. As I am also a developer, I implement the changes myself.",
+        text: "I review your site's technical SEO and get it ready for Google and for AI search engines. It is included in the other three and I also take it on as a separate job.",
         example: "See the technical SEO service",
         route: "seoService",
         sky: "radar",
