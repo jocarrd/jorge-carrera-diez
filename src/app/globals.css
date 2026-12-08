@@ -196,7 +196,9 @@ a {
   box-shadow:
     var(--edge-lit),
     0 30px 60px -36px rgba(0, 0, 0, 0.55);
-  transition: transform var(--dur-media) var(--ease);
+  transition:
+    transform var(--dur-media) var(--ease),
+    box-shadow var(--dur-media) var(--ease);
 }
 
 @media (min-width: 640px) {
@@ -209,17 +211,30 @@ a {
 @media (hover: hover) and (pointer: fine) {
   .proj-card:hover {
     transform: translateY(var(--hover-lift-card));
+    box-shadow:
+      var(--edge-lit),
+      0 0 0 1px rgba(255, 255, 255, 0.14),
+      0 40px 70px -34px rgba(0, 0, 0, 0.6);
+  }
+
+  .proj-card:hover .proj-card-device {
+    transform: translateY(11%);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .proj-card {
+  .proj-card,
+  .proj-card-device {
     transition: none;
   }
 
   @media (hover: hover) and (pointer: fine) {
     .proj-card:hover {
       transform: none;
+    }
+
+    .proj-card:hover .proj-card-device {
+      transform: translateY(16%);
     }
   }
 }
@@ -271,6 +286,7 @@ a {
   margin-left: auto;
   margin-right: auto;
   transform: translateY(16%);
+  transition: transform var(--dur-media) var(--ease);
 }
 
 .proj-card-pair {
@@ -1912,20 +1928,22 @@ a {
 
 .boton {
   display: inline-flex;
-  min-height: 2.875rem;
+  min-height: 3rem;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem;
+  gap: 0.625rem;
   border: 1px solid transparent;
   border-radius: var(--radius-pill);
-  padding: 0 1.375rem;
+  padding: 0 1.25rem 0 1.5rem;
   font-size: 0.9375rem;
-  font-weight: 500;
+  font-weight: 600;
+  letter-spacing: -0.005em;
   line-height: 1;
   transition:
     background-color var(--dur-rapida) var(--ease),
     border-color var(--dur-rapida) var(--ease),
-    color var(--dur-rapida) var(--ease);
+    color var(--dur-rapida) var(--ease),
+    opacity var(--dur-rapida) var(--ease);
 }
 
 .boton-flecha {
@@ -1942,13 +1960,11 @@ a {
 }
 
 .boton-contorno {
-  border-color: var(--line-strong);
-  background: transparent;
+  background: color-mix(in oklab, currentColor 8%, transparent);
   color: var(--foreground);
 }
 
 .boton-contorno--dark {
-  border-color: rgba(255, 255, 255, 0.28);
   color: var(--on-dark);
 }
 
@@ -1958,28 +1974,19 @@ a {
   }
 
   .boton-solido:hover {
-    background: transparent;
-    color: var(--foreground);
+    opacity: 0.86;
   }
 
   .boton-contorno:hover {
-    border-color: var(--foreground);
-    background: var(--foreground);
-    color: var(--background);
-  }
-
-  .boton-contorno--dark:hover {
-    border-color: var(--on-dark);
-    background: var(--on-dark);
-    color: #000;
+    background: color-mix(in oklab, currentColor 15%, transparent);
   }
 }
 
 .t-section {
   font-size: clamp(2.125rem, 4.6vw, 3.5rem);
-  font-weight: 700;
-  line-height: 1.02;
-  letter-spacing: -0.045em;
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.05em;
   text-wrap: balance;
 }
 
@@ -2021,7 +2028,7 @@ a {
 
 @media (min-width: 640px) {
   .t-section {
-    font-size: 2.5rem;
+    font-size: 2.75rem;
   }
 
   .t-block {
@@ -3174,19 +3181,10 @@ a {
 
 /* En el móvil la tabla se desplaza dentro de su caja, como un bloque de código. */
 
-.boton {
-  padding: 0 0.3125rem 0 1.375rem;
-}
-
 .boton-circulo {
   display: grid;
-  width: 2rem;
-  height: 2rem;
   flex-shrink: 0;
   place-items: center;
-  border-radius: var(--radius-pill);
-  background: var(--cta-bg);
-  color: var(--cta-text);
 }
 
 .boton-circulo svg {
@@ -3356,12 +3354,6 @@ a {
   }
 }
 
-.boton-contorno .boton-circulo {
-  border: 1px solid currentColor;
-  background: transparent;
-  color: inherit;
-}
-
 .sh--center {
   text-align: center;
 }
@@ -3403,6 +3395,16 @@ a {
   .sh-split .sh-text {
     margin-top: 0.375rem;
   }
+}
+
+@media (min-width: 1024px) {
+  .t-section {
+    font-size: 2.875rem;
+  }
+}
+
+.sh-action {
+  margin-top: 1.5rem;
 }
 
 .card-ed {
@@ -3849,6 +3851,96 @@ a {
   background: var(--ink-dark);
   color: var(--on-dark);
   border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-inner {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 3.5rem 22px 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem 1.5rem;
+}
+
+.footer-brand {
+  grid-column: 1 / -1;
+  max-width: 22rem;
+}
+
+.footer-name {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.footer-tagline {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.footer-mail {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.footer-col-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.footer-list {
+  display: grid;
+  gap: 0.125rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-link {
+  display: inline-flex;
+  min-height: 2.25rem;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.875rem;
+  transition: color var(--dur-rapida) var(--ease);
+}
+
+.footer-mail:hover,
+.footer-link:hover {
+  color: var(--accent-text);
+}
+
+.footer-legal {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+@media (min-width: 640px) {
+  .footer-inner {
+    padding: 4.5rem 2rem 2.25rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .footer-grid {
+    grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+    gap: 3rem;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
 }
 
 /* Cada tarjeta se suelta a una altura distinta: el margen inferior reserva el
@@ -4316,28 +4408,6 @@ a {
 
 .proj-card--lariojameteo {
   --card-tint: #f0a02c;
-}
-
-.boton.boton-lima {
-  min-height: 3.5rem;
-  border-color: #d4ff3a;
-  background: #d4ff3a;
-  color: #141414;
-  font-size: 1.0625rem;
-  font-weight: 600;
-  padding-left: 1.75rem;
-}
-
-.boton-lima .boton-circulo {
-  background: #141414;
-  color: #d4ff3a;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .boton.boton-lima:hover {
-    background: #e8ff8a;
-    color: #141414;
-  }
 }
 
 .label-ed,
@@ -5280,41 +5350,41 @@ a {
 .link-arrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.875rem;
+  gap: 0.625rem;
   min-height: 2.75rem;
-  font-size: 12.5px;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
   color: inherit;
 }
 
-.link-arrow-line {
-  position: relative;
-  width: 2.75rem;
-  height: 1px;
-  background: currentColor;
-  opacity: 0.7;
+.link-arrow-dot {
+  display: grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid color-mix(in oklab, currentColor 35%, transparent);
+  border-radius: 999px;
   transition:
-    width 0.35s var(--ease),
-    opacity 0.35s var(--ease);
+    background-color 0.3s var(--ease),
+    border-color 0.3s var(--ease),
+    color 0.3s var(--ease),
+    transform 0.3s var(--ease);
 }
 
-.link-arrow-line::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: -3px;
-  width: 7px;
-  height: 7px;
-  border-top: 1px solid currentColor;
-  border-right: 1px solid currentColor;
-  transform: rotate(45deg);
+.link-arrow-dot svg {
+  width: 0.75rem;
+  height: 0.5rem;
 }
 
-.link-arrow:hover .link-arrow-line {
-  width: 3.75rem;
-  opacity: 1;
+@media (hover: hover) and (pointer: fine) {
+  .link-arrow:hover .link-arrow-dot {
+    border-color: var(--cta-bg);
+    background: var(--cta-bg);
+    color: var(--cta-text);
+    transform: translateX(2px);
+  }
 }
 
 .process-ed {
@@ -5500,9 +5570,9 @@ a {
   max-width: 18ch;
   margin: 0 auto;
   font-size: clamp(2.25rem, 6vw, 4.25rem);
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1.04;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.045em;
 }
 
 .cta-hz-text {
@@ -6069,15 +6139,14 @@ a {
 
 .founder-text {
   color: var(--muted);
-  font-size: 1.0625rem;
-  line-height: 1.65;
-}
-
-.founder-text:first-child {
-  color: var(--foreground);
-  font-size: 1.25rem;
+  font-size: 1.1875rem;
   line-height: 1.55;
   letter-spacing: -0.01em;
+}
+
+.founder-text strong {
+  color: var(--foreground);
+  font-weight: 650;
 }
 
 .founder-actions {

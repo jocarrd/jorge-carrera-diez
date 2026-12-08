@@ -293,6 +293,10 @@ export type Copy = {
     cta: string;
   };
   footer: {
+    casesLabel: string;
+    pagesLabel: string;
+    profilesLabel: string;
+    rights: string;
     tagline: string;
     contact: string;
   };
@@ -640,7 +644,7 @@ export type Copy = {
   founder: {
     title: string;
     photoAlt: string;
-    paragraphs: string[];
+    paragraphs: { lead: string; text: string }[];
     cv: string;
   };
   enVivo: {

@@ -15,7 +15,7 @@ export function BigStat({ locale }: { locale: Locale }) {
         <Reveal>
           <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-12">
             <div>
-              <p className="text-[3.5rem] font-light leading-none tracking-[-0.06em] text-white sm:text-[6rem] lg:text-[7.5rem]">
+              <p className="text-[3.5rem] font-medium leading-none tracking-[-0.06em] text-white sm:text-[6rem] lg:text-[7.5rem]">
                 <CountUp to={copy.value} />
               </p>
               <p className="mt-5 max-w-[34ch] text-[1.0625rem] leading-[1.45] text-[var(--ink-dark-muted)] sm:text-[1.25rem]">
@@ -31,7 +31,7 @@ export function BigStat({ locale }: { locale: Locale }) {
                 >
                   <dt className="sr-only">{dato.label}</dt>
                   <dd>
-                    <span className="block text-[1.625rem] font-light leading-none tracking-[-0.045em] text-white sm:text-[2.25rem]">
+                    <span className="block text-[1.625rem] font-medium leading-none tracking-[-0.045em] text-white sm:text-[2.25rem]">
                       {dato.value}
                     </span>
                     <span className="mt-2.5 block text-[13px] leading-[1.4] text-[var(--ink-dark-muted)] sm:text-[14px]">

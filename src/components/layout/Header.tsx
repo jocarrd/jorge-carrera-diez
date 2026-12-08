@@ -147,7 +147,7 @@ export function Header({ locale }: { locale: Locale }) {
           />
           <a
             href={`mailto:${site.email}`}
-            className="hidden min-h-9 items-center rounded-full bg-[var(--cta-bg)] px-4 text-xs font-medium text-[var(--cta-text)] transition hover:brightness-110 lg:inline-flex"
+            className="hidden min-h-9 items-center rounded-full bg-[var(--cta-bg)] px-4 text-[13px] font-semibold tracking-[-0.005em] text-[var(--cta-text)] transition hover:opacity-[0.86] lg:inline-flex"
           >
             {copy.contact}
           </a>
@@ -211,9 +211,7 @@ export function Header({ locale }: { locale: Locale }) {
             className="nav-sheet-item mt-10 border-t border-[var(--line)] pt-7"
             style={{ "--i": copy.items.length } as React.CSSProperties}
           >
-            <p className="label-ed text-[var(--muted)]">
-              {copy.sectionsLabel}
-            </p>
+            <p className="label-ed text-[var(--muted)]">{copy.sectionsLabel}</p>
             <ul className="mt-4 flex flex-col gap-1">
               {copy.sections.map((item) => (
                 <li key={item.anchor}>
@@ -237,7 +235,7 @@ export function Header({ locale }: { locale: Locale }) {
             <a
               href={`mailto:${site.email}`}
               onClick={closeMenu}
-              className="inline-flex min-h-12 flex-1 items-center justify-center rounded-full bg-[var(--cta-bg)] px-5 text-[15px] font-medium text-[var(--cta-text)] transition active:brightness-110"
+              className="inline-flex min-h-12 flex-1 items-center justify-center rounded-full bg-[var(--cta-bg)] px-5 text-[15px] font-semibold text-[var(--cta-text)] transition active:opacity-[0.86]"
             >
               {copy.writeToMe}
             </a>

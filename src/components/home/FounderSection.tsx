@@ -25,8 +25,8 @@ export function FounderSection({ locale }: { locale: Locale }) {
         </div>
         <div className="founder-body">
           {copy.paragraphs.map((paragraph) => (
-            <p key={paragraph} className="founder-text">
-              {paragraph}
+            <p key={paragraph.lead} className="founder-text">
+              <strong>{paragraph.lead}</strong> {paragraph.text}
             </p>
           ))}
           <div className="founder-actions">

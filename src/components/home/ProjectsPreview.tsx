@@ -36,6 +36,11 @@ export function ProjectsPreview({ locale }: { locale: Locale }) {
             label={copy.sectionLabels.projects}
             title={preview.title}
             text={preview.text}
+            action={
+              <ArrowLink href={routePath(locale, "projects")}>
+                {copy.caseCta.ctaSecondary}
+              </ArrowLink>
+            }
           />
         </Reveal>
 
@@ -60,12 +65,6 @@ export function ProjectsPreview({ locale }: { locale: Locale }) {
             ))}
           </Rail>
         </Reveal>
-
-        <div className="mt-12 flex justify-center">
-          <ArrowLink href={routePath(locale, "projects")}>
-            {copy.caseCta.ctaSecondary}
-          </ArrowLink>
-        </div>
       </Container>
     </section>
   );

@@ -486,6 +486,10 @@ export const en: Copy = {
     cta: "Book a call",
   },
   footer: {
+    casesLabel: "Cases",
+    pagesLabel: "Pages",
+    profilesLabel: "Profiles",
+    rights: "All rights reserved.",
     tagline: "Technology products, from the first version to production.",
     contact: "Contact",
   },
@@ -2015,8 +2019,14 @@ export const en: Copy = {
     title: "Who is behind it",
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
-      "I am Jorge Carrera Diez, a chartered computer engineer from the University of La Rioja. I have spent more than five years building software in production, and I have led the technical side of projects for Inditex, Openbank and VidaCaixa.",
-      "Today I am the technical lead for the digital products of the Elite Quality Index and the Value Creation Rating. I work directly with each client: the person you talk to is the one who decides and builds.",
+      {
+        lead: "I am Jorge Carrera Diez, a chartered computer engineer from the University of La Rioja.",
+        text: "I have spent more than five years building software in production, and I have led the technical side of projects for Inditex, Openbank and VidaCaixa.",
+      },
+      {
+        lead: "Today I am the technical lead for the digital products of the Elite Quality Index and the Value Creation Rating.",
+        text: "I work directly with each client: the person you talk to is the one who decides and builds.",
+      },
     ],
     cv: "See CV",
   },

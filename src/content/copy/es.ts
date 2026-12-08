@@ -481,6 +481,10 @@ export const es: Copy = {
     cta: "Pedir una llamada",
   },
   footer: {
+    casesLabel: "Casos",
+    pagesLabel: "Páginas",
+    profilesLabel: "Perfiles",
+    rights: "Todos los derechos reservados.",
     tagline: "Productos tecnológicos, de la primera versión a producción.",
     contact: "Contacto",
   },
@@ -2021,8 +2025,14 @@ export const es: Copy = {
     title: "Quién está detrás",
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
-      "Soy Jorge Carrera Diez, ingeniero informático por la Universidad de La Rioja y colegiado. Llevo más de cinco años construyendo software en producción, y he liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
-      "Hoy soy el responsable técnico de los productos digitales del Elite Quality Index y del Value Creation Rating. Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
+      {
+        lead: "Soy Jorge Carrera Diez, ingeniero informático por la Universidad de La Rioja y colegiado.",
+        text: "Llevo más de cinco años construyendo software en producción, y he liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
+      },
+      {
+        lead: "Hoy soy el responsable técnico de los productos digitales del Elite Quality Index y del Value Creation Rating.",
+        text: "Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
+      },
     ],
     cv: "Ver CV",
   },

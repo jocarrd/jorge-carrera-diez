@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { HeadingLevel } from "@/lib/heading";
 import { headingTags } from "@/lib/heading";
 
@@ -9,6 +10,7 @@ type SectionHeaderProps = {
   accentHref?: string;
   level?: HeadingLevel;
   align?: "center" | "left";
+  action?: ReactNode;
 };
 
 export function SectionHeader({
@@ -18,6 +20,7 @@ export function SectionHeader({
   accentHref,
   level = 2,
   align = "left",
+  action,
 }: SectionHeaderProps) {
   const Heading = headingTags[level];
   const centered = align === "center";
@@ -47,7 +50,12 @@ export function SectionHeader({
             title
           )}
         </Heading>
-        {text ? <p className="sh-text">{text}</p> : null}
+        {text || action ? (
+          <div>
+            {text ? <p className="sh-text">{text}</p> : null}
+            {action ? <div className="sh-action">{action}</div> : null}
+          </div>
+        ) : null}
       </div>
     </div>
   );
