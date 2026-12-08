@@ -1,6 +1,6 @@
 import Link from "next/link";
 import {
-  ButtonLink,
+  ArrowLink,
   Container,
   DeviceFrame,
   Rail,
@@ -62,9 +62,9 @@ export function ProjectsPreview({ locale }: { locale: Locale }) {
         </Reveal>
 
         <div className="mt-12 flex justify-center">
-          <ButtonLink href={routePath(locale, "projects")} variant="secondary">
-            {copy.pages.projects.eyebrow}
-          </ButtonLink>
+          <ArrowLink href={routePath(locale, "projects")}>
+            {copy.caseCta.ctaSecondary}
+          </ArrowLink>
         </div>
       </Container>
     </section>
@@ -96,18 +96,21 @@ function ProjectCard({
           <div className="proj-card-pair-back">
             <DeviceFrame
               src={project.imageMobile ?? ""}
-              alt={`${project.name} en un móvil`}
+              alt={`${project.name} ${locale === "es" ? "en un móvil" : "on a phone"}`}
             />
           </div>
           <div className="proj-card-pair-front">
-            <DeviceFrame src={project.imageApp.src} alt={project.imageApp.alt} />
+            <DeviceFrame
+              src={project.imageApp.src}
+              alt={project.imageApp.alt}
+            />
           </div>
         </div>
       ) : (
         <div className="proj-card-device">
           <DeviceFrame
             src={project.imageMobile ?? ""}
-            alt={`${project.name} en un móvil`}
+            alt={`${project.name} ${locale === "es" ? "en un móvil" : "on a phone"}`}
           />
         </div>
       )}

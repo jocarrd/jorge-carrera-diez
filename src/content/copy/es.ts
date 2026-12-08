@@ -4,21 +4,20 @@ import type { Copy } from "@/types/content";
 export const es: Copy = {
   meta: {
     siteTitle:
-      "Forward Deployed Engineer e ingeniero full stack: arquitectura de software, IA generativa y SEO",
+      "Jorge Carrera Diez, ingeniero de software: construyo productos tecnológicos y los mantengo en producción",
     description:
-      "Ingeniero Informático por la Universidad de La Rioja. Soy Forward Deployed Engineer en Lumyna, colaboro con EQx (Elite Quality Index, Universidad de St. Gallen) y desarrollo Snowy, una plataforma meteorológica en producción con Next.js, NestJS, Redis, MySQL y Docker.",
+      "Me encargo de la parte técnica de productos digitales, de la primera versión al mantenimiento. Llevo Snowy, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
     location: "Logroño, La Rioja, España",
     jobTitle: "Forward Deployed Engineer e ingeniero full stack",
     universityLabel: site.university,
     collegeLabel: site.college,
     ogAlt: `${site.name} - Ingeniero de software`,
-    ogEyebrow: "Forward Deployed Engineer",
-    ogTagline:
-      "Arquitectura de software, desarrollo full stack e IA generativa en sistemas en producción.",
+    ogEyebrow: "Ingeniero de software",
+    ogTagline: "Construyo productos tecnológicos y los mantengo en producción.",
     ogStats: [
-      ["ahora", "Lumyna y EQx"],
-      ["en producción", "Snowy"],
-      ["dónde", "Remoto, España"],
+      ["en producción", "Snowy, EQx, VCr y La Rioja Meteo"],
+      ["cómo", "Un responsable técnico por producto"],
+      ["dónde", "Remoto, Europa"],
     ],
   },
   nav: {
@@ -37,78 +36,81 @@ export const es: Copy = {
     localeLabel: "Idioma",
     items: [
       { key: "home", label: "Inicio" },
-      { key: "experience", label: "Experiencia" },
+      { key: "services", label: "Servicios" },
       { key: "projects", label: "Proyectos" },
-      { key: "blog", label: "Blog" },
-      { key: "snowy", label: "Snowy" },
       { key: "cv", label: "CV" },
       { key: "contact", label: "Contacto" },
     ],
     sections: [
-      { anchor: "rol-actual", label: "Rol actual" },
+      { anchor: "proyectos", label: "Productos" },
+      { anchor: "como-trabajo", label: "Cómo trabajo" },
       { anchor: "snowy-showcase", label: "Snowy" },
-      { anchor: "proyectos", label: "Proyectos" },
-      { anchor: "experiencia", label: "Experiencia" },
+      { anchor: "experiencia", label: "Trayectoria" },
     ],
   },
   profile: {
     headline:
-      "Ingeniero de software. Soy Forward Deployed Engineer en Lumyna, llevo el relevo técnico de EQx en Suiza y desarrollo Snowy, que hoy recibe millones de impresiones al mes.",
-    positioning: "Forward Deployed Engineer. Full stack y arquitectura de software",
+      "Ingeniero de software. Construyo productos tecnológicos y los mantengo en producción: Snowy, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
+    positioning: "Ingeniero de software · Productos en producción",
     positioningLong:
       "Forward Deployed Engineer e ingeniero full stack, de la arquitectura a producción.",
 
     aboutTitle: "Ingeniero informático colegiado, desde Logroño.",
     aboutStatement: [
-      { text: "Ingeniero de software en Logroño. " },
-      { text: "Forward Deployed Engineer en ", strong: true },
-      { text: "Lumyna", strong: true, href: site.lumyna },
+      { text: "Ingeniero de software. " },
+      { text: "Construyo productos tecnológicos", strong: true },
+      { text: " y los mantengo en producción: " },
+      { text: "Snowy", strong: true },
       { text: ", " },
-      { text: "relevo técnico del Elite Quality Index", strong: true },
-      { text: " en Suiza y, en paralelo, " },
-      { text: "desarrollo Snowy", strong: true },
+      { text: "La Rioja Meteo", strong: true },
+      { text: " y los productos digitales del " },
+      { text: "Elite Quality Index", strong: true },
+      { text: " y del " },
+      { text: "Value Creation Rating", strong: true },
       { text: "." },
     ],
 
-    tagline: ["Ingeniero de software,", "del cliente", "a producción."],
+    tagline: [
+      "Construyo productos tecnológicos",
+      "y los mantengo en producción.",
+    ],
     taglineSub:
-      "Desarrollo y despliego software para los clientes de Lumyna, llevo la parte técnica de un índice académico suizo y de una plataforma meteorológica que usa gente cada día.",
+      "Me encargo de la parte técnica de tu producto: decido cómo se construye, lo desarrollo y sigo a cargo cuando ya lo usa gente cada día.",
 
-    availability: "Disponible para proyectos",
     clientsLabel: "Dónde he trabajado",
     clientsNow: "ahora",
     clientsOf: "Clientes:",
     clientVia: "a través de",
     capabilities: [
       {
-        layer: "Cliente",
-        title: "Del cliente a producción",
-        text: "Trabajo con el cliente para entender su proceso, lo convierto en requisitos técnicos y acompaño la implantación hasta que su equipo lo usa.",
-        stack: ["Requisitos", "Implantación", "Soporte"],
+        layer: "Producto",
+        title: "Del problema al plan",
+        text: "Entiendo cómo funciona tu negocio y qué necesita el producto, y lo convierto en un plan técnico con prioridades claras.",
+        stack: ["Requisitos", "Prioridades", "Implantación"],
       },
       {
         layer: "Arquitectura",
         title: "Arquitectura de software",
-        text: "Diseño sistemas en los que cada parte tiene su responsabilidad y encaja con el resto: el frontend presenta, el backend decide, los datos viven en un solo sitio y el despliegue se repite sin sorpresas. Lo que luego cuesta cambiar, lo pienso antes.",
+        text: "Decido cómo se construye para que el producto aguante cuando crece: qué resuelve el frontend, qué el backend, dónde viven los datos y cómo se despliega.",
         stack: ["Frontend", "Backend", "Datos", "Despliegue"],
       },
       {
         layer: "Aplicación",
-        title: "Desarrollo full stack",
-        text: "No trabajo con un stack único: uso el que pide el proyecto. Donde más experiencia tengo es en React, Next.js y TypeScript en el frontend, y en Node, NestJS y Java con Spring Boot en el backend.",
-        stack: ["React", "Next.js", "TypeScript", "NestJS", "Spring Boot"],
+        title: "Desarrollo web y móvil",
+        text: "Uso el stack que pide cada producto. Donde más experiencia tengo es en React, Next.js y TypeScript, en Node y NestJS para el backend y en React Native para las apps móviles.",
+        stack: ["React", "Next.js", "TypeScript", "NestJS", "React Native"],
       },
       {
         layer: "IA",
-        title: "IA generativa y agentes",
-        text: "Agentes y modelos integrados en sistemas reales, con sus límites, su coste y su mantenimiento.",
+        title: "Agentes de IA",
+        text: "Desarrollo con agentes siguiendo un método propio, con procedimientos escritos y comprobaciones en cada entrega. Y los integro en el producto cuando ahorran trabajo a quien lo usa.",
         stack: ["Agentes", "Modelos", "Evaluación"],
       },
       {
         layer: "Infraestructura",
         title: "Datos e infraestructura",
-        text: "Bases de datos, caché, despliegues y el servidor donde corre todo.",
-        stack: ["MySQL", "Redis", "Docker", "VPS"],
+        text: "Bases de datos, caché, despliegues y servidores, vigilados también después de la entrega.",
+        stack: ["MySQL", "PostgreSQL", "Redis", "Docker"],
       },
     ],
     focus: [
@@ -128,7 +130,7 @@ export const es: Copy = {
       },
       { text: "Lumyna", href: site.lumyna, external: true },
       {
-        text: ", y como freelance para la fundación suiza que publica el ",
+        text: " y como responsable técnico de los productos digitales del ",
       },
       { text: "Elite Quality Index", href: site.eqxIndex, external: true },
       {
@@ -145,14 +147,12 @@ export const es: Copy = {
   hero: {
     paths: {
       team: { question: "¿Buscas a alguien para tu equipo?", label: "Ver CV" },
-      product: {
-        question: "¿Necesitas ayuda con tu producto?",
-        label: "Ver servicios",
-      },
     },
-    ctaPrimary: "Ver experiencia",
-    ctaSecondary: "CV",
+    ctaPrimary: "Pedir una llamada",
+    ctaSecondary: "Ver los productos",
     ctaContact: "Hablemos",
+    proof:
+      "Productos para la Foundation for Value Creation (Universidad de St. Gallen). Antes, liderazgo técnico en proyectos para Inditex, Openbank y VidaCaixa.",
 
     cycle: {
       label: "Ciclo de entrega",
@@ -185,29 +185,30 @@ export const es: Copy = {
     },
   },
   currentRole: {
-    homeTitle: "Forward Deployed Engineer en Lumyna.",
+    homeTitle: "Actualmente trabajo como Forward Deployed Engineer en Lumyna.",
     homeText:
-      "Desde noviembre de 2026 desarrollo y despliego software para los clientes de Lumyna y para sus productos propios. Trabajo con quien lo va a usar, desde el primer requisito hasta que está en producción.",
+      "Desde noviembre de 2026 construyo software para los clientes de Lumyna y para sus productos propios. Es el mismo trabajo que hago para mis clientes: empiezo con quien lo va a usar y sigo hasta que funciona en producción.",
     fronts: [
       {
         label: "cliente",
         title: "Con el cliente",
-        text: "Entiendo cómo trabaja, convierto su proceso en requisitos técnicos y acompaño la implantación.",
+        text: "Me siento con su equipo para entender cómo trabaja y convertir ese proceso en requisitos.",
       },
       {
         label: "entrega",
         title: "Desarrollo y despliegue",
-        text: "Construyo y despliego las soluciones, tanto para clientes como para los productos propios de Lumyna.",
+        text: "Construyo la herramienta y la pongo en marcha en su entorno.",
       },
       {
         label: "producción",
         title: "Después de entregar",
-        text: "Mantengo, mejoro y documento lo que ya está en producción.",
+        text: "Sigo a cargo cuando ya la usan, y cada cambio queda documentado.",
       },
     ],
     eyebrow: "Rol actual",
-    title: "Forward Deployed Engineer en Lumyna e ingeniero freelance de EQx en Suiza.",
-    text: "Desarrollo y despliego software para clientes y producto propio en Lumyna, y en paralelo llevo el relevo técnico de los productos digitales de una fundación suiza.",
+    title:
+      "Forward Deployed Engineer en Lumyna y responsable técnico del Elite Quality Index.",
+    text: "Desarrollo y despliego software para clientes y producto propio en Lumyna, y en paralelo llevo la parte técnica de los productos digitales de la Foundation for Value Creation.",
     paragraphs: [
       [
         {
@@ -216,11 +217,11 @@ export const es: Copy = {
       ],
       [
         {
-          text: "En paralelo colaboro como freelance con la fundación suiza que publica el ",
+          text: "En paralelo colaboro como freelance con la Foundation for Value Creation, que publica el ",
         },
         { text: "Elite Quality Index", href: site.eqxIndex, external: true },
         {
-          text: ", un índice de economía política dirigido académicamente por la Universidad de St. Gallen. He asumido el relevo técnico de sus productos digitales y trabajo directamente con dirección y diseño para decidir qué se entrega y cuándo.",
+          text: ", un índice de economía política dirigido académicamente por la Universidad de St. Gallen. Soy el responsable técnico de sus productos digitales y trabajo directamente con dirección y diseño para decidir qué se entrega y cuándo.",
         },
       ],
     ],
@@ -264,6 +265,7 @@ export const es: Copy = {
         ["crux.json", "qué repositorios forman el proyecto"],
       ],
     },
+
     rows: [
       [
         "En cada proyecto",
@@ -361,8 +363,31 @@ export const es: Copy = {
       },
     ],
   },
+  process: {
+    title: "Cómo trabajo",
+    text: "Un mismo responsable técnico desde la primera conversación hasta el mantenimiento.",
+    steps: [
+      {
+        title: "Una llamada de media hora",
+        text: "Me cuentas qué producto es, en qué punto está y qué necesita.",
+      },
+      {
+        title: "Una propuesta por escrito",
+        text: "Qué haría primero, en qué plazo y la cuota mensual, antes de empezar.",
+      },
+      {
+        title: "Avances cada semana",
+        text: "Ves los cambios en un entorno de pruebas antes de que lleguen a tus usuarios.",
+      },
+      {
+        title: "Producción y mantenimiento",
+        text: "Vigilo que funcione, actualizo lo que caduca y lo mejoro con los datos de uso.",
+      },
+    ],
+  },
   snowyShowcase: {
     title: "Una plataforma meteorológica en producción.",
+    closing: "¿Tu producto tiene un reto parecido?",
     lead: "Snowy es un producto complejo que abarca previsión con varios modelos, radar, estaciones, avisos, clima histórico y un asistente con IA. En los últimos tres meses ha tenido 16,8 millones de impresiones en Google y 257.000 clics, y tiene más de 1.400 usuarios registrados.",
     ctaPrimary: "Ver caso técnico",
     ctaSecondary: "Abrir Snowy",
@@ -412,7 +437,7 @@ export const es: Copy = {
         imageMobile: "/images/snowy-tiempo-movil.webp",
         title: "El tiempo, con confianza",
         caption:
-          "Tres modelos cruzados, indicador de confianza y 1.171 estaciones en directo.",
+          "Tres modelos cruzados, indicador de confianza y más de 1.800 estaciones en directo.",
         alt: "Portada de El Tiempo en Snowy, con los modelos cruzados y el indicador de confianza",
       },
       {
@@ -429,40 +454,39 @@ export const es: Copy = {
   },
   experiencePreview: {
     eyebrow: "Experiencia",
-    title: "Liderazgo técnico en proyectos enterprise.",
-    text: "Ocho años decidiendo cómo se construye, revisando lo que escriben otros y respondiendo cuando algo se rompe.",
+    title: "Liderazgo técnico en Inditex, Openbank y VidaCaixa.",
+    text: "Cinco años decidiendo cómo se construye, revisando el código de otros y respondiendo cuando algo falla en producción.",
     cta: "Ver trayectoria completa",
   },
   projectsPreview: {
     eyebrow: "Productos",
-    title: "Snowy, EQx, VCr y La Rioja Meteo.",
-    text: "Cuatro proyectos en producción en los que llevo la arquitectura, la infraestructura y el desarrollo.",
+    title: "Productos que llevo en producción.",
+    text: "Cuatro productos que la gente usa cada día. En todos decido la parte técnica, los desarrollo y los mantengo.",
   },
   sectionLabels: {
-    work: "Qué hago",
+    work: "Qué hago por tu producto",
     role: "Ahora",
     method: "Método",
     projects: "Proyectos",
     snowy: "Snowy",
     experience: "Experiencia",
     about: "Sobre mí",
-    blog: "Blog",
     contact: "Contacto",
   },
   contactCta: {
     terminalCommand: "contactar --con jorge",
     terminalHint: "Pulsa para abrir tu correo",
-    title: "Si mi perfil encaja, hablamos.",
-    text: "Si tienes algo entre manos y no sabes si encaja, escríbeme y te lo digo sin rodeos. Si no soy la persona, también te lo diré.",
-    cta: "Escribirme",
+    title: "¿Tienes un producto entre manos?",
+    text: "Cuéntame qué producto es y en qué punto está. Te digo si puedo ayudarte y cómo empezaría.",
+    cta: "Pedir una llamada",
   },
   footer: {
-    tagline: "Ingeniero de software e Ingeniero Informático.",
+    tagline: "Productos tecnológicos, de la primera versión a producción.",
     contact: "Contacto",
   },
   cvTimeline: {
     label: "Trayectoria",
-    note: "Ingeniería junto al cliente y producto internacional a la vez: Lumyna por un lado, una fundación suiza y una plataforma en producción por otro.",
+    note: "Del liderazgo técnico en grandes empresas a llevar en producción productos propios y de clientes internacionales.",
   },
   experience: [
     {
@@ -492,19 +516,21 @@ export const es: Copy = {
       company: "EQx",
       role: "Ingeniero de software freelance",
       context: "Universidad de St. Gallen, Suiza",
-      headline: "Ingeniero de software - EQx y VCr (Suiza)",
+      headline:
+        "Ingeniero de software - Elite Quality Index y Value Creation Rating",
       client: "Foundation for Value Creation",
       image: "/images/eqx26/eqx-home.webp",
       imageAlt: "Portada de elitequality.org, la web del Elite Quality Index",
       imageLabel: "elitequality.org",
       image2: "/images/vcr/vcr-scorecard.webp",
-      image2Alt: "Ficha de empresa en valuecreation.org, la web del Value Creation Rating",
+      image2Alt:
+        "Ficha de empresa en valuecreation.org, la web del Value Creation Rating",
       image2Label: "www.valuecreation.org",
       period: "Julio 2026 - Actualidad",
       start: "2026-07",
       end: null,
       summary:
-        "Relevo técnico de los productos digitales de la Foundation for Value Creation: las webs públicas del Elite Quality Index y del Value Creation Rating. El índice mide en 151 países si las élites crean valor o lo extraen, con dirección académica de la Universidad de St. Gallen.",
+        "Responsable técnico de los productos digitales de la Foundation for Value Creation: las plataformas oficiales del Elite Quality Index y del Value Creation Rating. El Elite Quality Index mide en 151 países si los modelos de negocio de las élites crean valor o lo extraen, bajo la dirección académica de la Universidad de St. Gallen.",
       highlights: [
         "Traspaso del desarrollador anterior y continuidad del producto sin parar la operativa.",
         "Responsabilidad de punta a punta sobre la experiencia de usuario de ambos productos.",
@@ -676,11 +702,11 @@ export const es: Copy = {
       logo: "/images/snowy-logo.webp",
       image: "/images/snowy-home.webp",
       description:
-        "Plataforma meteorológica con datos en tiempo real, mapas, radar, estaciones, SEO, backend propio, infraestructura e IA.",
+        "Plataforma meteorológica con datos en tiempo real, mapas, radar, estaciones y un asistente con IA.",
       impact:
-        "Desarrollo de punta a punta, del render en servidor al radar y los despliegues, con el mantenimiento en marcha desde que salió a producción.",
+        "Mi parte: lo he construido entero, del radar a los despliegues, y lo mantengo desde que salió a producción.",
       metrics: [
-        { value: "16", label: "modelos meteorológicos" },
+        { value: "12", label: "modelos meteorológicos" },
         { value: "1.800+", label: "estaciones en vivo" },
         { value: "374", label: "embalses monitorizados" },
         { value: "1.400+", label: "usuarios registrados" },
@@ -700,15 +726,16 @@ export const es: Copy = {
     {
       slug: "eqx",
       imageMobile: "/images/eqx26/eqx-home-movil.webp",
-      pitch: "El índice que ordena 151 países por la calidad de sus élites.",
+      pitch:
+        "Índice anual que mide si las élites de 151 países crean valor o lo extraen.",
       name: "EQx",
       url: "https://elitequality.org/",
-      label: "Cliente en Suiza",
+      label: "Foundation for Value Creation",
       image: "/images/eqx26/eqx-home.webp",
       description:
-        "Elite Quality Index: el índice de la Foundation for Value Creation que ordena 151 países por la calidad de sus élites.",
+        "Elite Quality Index: el índice de la Foundation for Value Creation que clasifica 151 países según si los modelos de negocio de sus élites crean o extraen valor.",
       impact:
-        "Rediseño de elitequality.org sobre un design system y nueva web del Value Creation Rating.",
+        "Mi parte: la arquitectura, los datos, las cuatro herramientas y el despliegue, sobre el diseño de MUTU Design.",
       metrics: [
         { value: "151", label: "países en el ranking" },
         { value: "148", label: "indicadores" },
@@ -727,15 +754,15 @@ export const es: Copy = {
     {
       slug: "vcr",
       imageMobile: "/images/vcr/vcr-home-movil.webp",
-      pitch: "La web oficial del rating que evalúa a 1.000 empresas cotizadas.",
+      pitch: "Rating anual de las 1.000 mayores empresas cotizadas del mundo.",
       name: "VCr",
       url: "https://www.valuecreation.org",
-      label: "Web académica en Suiza",
+      label: "Foundation for Value Creation",
       image: "/images/vcr/vcr-home.webp",
       description:
-        "Value Creation Rating: el rating de la Foundation for Value Creation y la Universidad de St. Gallen que mide si las 1.000 mayores empresas cotizadas crean más valor del que extraen.",
+        "Value Creation Rating: el rating de la Foundation for Value Creation que mide si las 1.000 mayores empresas cotizadas crean más valor del que extraen.",
       impact:
-        "Web oficial del rating: fichas de empresa, comparador y matriz de valor sostenible a partir del informe académico. Diseño de MUTU Design; ingeniería y sistema de Jorge.",
+        "Mi parte: construí la web oficial del rating sobre el diseño de MUTU Design, con las fichas de empresa, el comparador y la matriz de valor.",
       metrics: [
         { value: "1.000", label: "empresas cotizadas" },
         { value: "10", label: "sectores" },
@@ -751,19 +778,20 @@ export const es: Copy = {
         src: "/images/lrm/app/tiempo.webp",
         alt: "La app de LaRiojaMeteo con la previsión de Logroño",
       },
-      pitch: "El portal meteorológico de referencia en La Rioja desde 2012.",
+      pitch:
+        "La web y la app del tiempo en La Rioja, con previsión por municipio.",
       name: "LaRiojaMeteo",
       url: site.lariojameteo,
-      label: "Portal regional",
+      label: "Web y app regional",
       logo: "/images/lariojameteo-logo-white.png",
       image: "/images/lariojameteo-home.webp",
       description:
         "La web meteorológica de La Rioja y su app: audiencia, contenido, SEO, comunidad y distribución editorial para La Rioja y Logroño.",
       impact:
-        "Proyecto meteorológico regional con trayectoria desde 2012, foco editorial, SEO, comunidad y datos en directo.",
+        "Mi parte: desde 2024 llevo la parte técnica de la web, el plugin que trae los datos de Snowy y la app de Google Play.",
       metrics: [
         { value: "2012", label: "origen del proyecto" },
-        { value: "2024", label: "incorporación de Jorge" },
+        { value: "2024", label: "me incorporo" },
         { value: "130+", label: "páginas de archivo" },
         { value: "2026", label: "app en Google Play" },
       ],
@@ -783,9 +811,8 @@ export const es: Copy = {
       description:
         "Proyectos de Jorge Carrera Diez: Snowy, el Elite Quality Index de EQx, la web del Value Creation Rating y LaRiojaMeteo. Producto, arquitectura, datos, SEO e infraestructura.",
       eyebrow: "Proyectos",
-      heading:
-        "Una plataforma en producción, dos webs para un cliente internacional y un portal con audiencia.",
-      text: "Snowy es donde pruebo las decisiones de arquitectura en real. EQx y el VCr son cómo trabajo con un cliente. LaRiojaMeteo es audiencia, contenido y SEO sostenido en el tiempo.",
+      heading: "Productos que llevo en producción.",
+      text: "Snowy es una plataforma meteorológica propia para toda España. El Elite Quality Index y el Value Creation Rating son los productos digitales de una fundación con dirección académica de la Universidad de St. Gallen. La Rioja Meteo es la web y la app del tiempo de La Rioja.",
       sideTitle: "Proyectos personales",
       sideText:
         "Herramientas que construyo por mi cuenta, para resolver un problema propio o probar una idea.",
@@ -817,61 +844,46 @@ export const es: Copy = {
       printHint: "Dos páginas, actualizado a noviembre de 2026.",
     },
     contact: {
-      title: "Trabajemos juntos",
+      title: "Hablemos de tu producto",
       description:
-        "Jorge Carrera Diez, ingeniero de software freelance. Relevo técnico de productos en producción, desarrollo con React y Next.js y acompañamiento de arquitectura frontend.",
-      lead: "Entro en productos que ya existen y sigo construyéndolos, o los levanto de cero hasta producción.",
+        "Contacto con Jorge Carrera Diez, ingeniero de software: construyo productos tecnológicos y los mantengo en producción.",
+      lead: "Construyo productos tecnológicos y los mantengo en producción, tanto si ya existen como si empiezan de cero.",
       detail:
-        "Arquitectura de software, decisiones de producto y agentes metidos donde ahorran horas de verdad. Escríbeme y te contesto yo, sin formularios de por medio.",
+        "Escríbeme con lo que tienes y en qué punto está. Te contesto personalmente.",
       availabilityLabel: "cómo empezamos",
       availabilityText:
-        "Hablamos media hora, acotamos qué entra y qué se queda fuera, y te paso presupuesto y ritmo de trabajo por escrito antes de tocar nada.",
+        "Hablamos media hora y después te mando por escrito qué haría primero, cada cuánto verás avances y la cuota mensual.",
       stepsTitle: "Cómo empezamos",
       stepsText:
-        "Sin propuestas de veinte páginas ni reuniones para preparar otra reunión.",
+        "Una conversación y una propuesta por escrito, antes de empezar.",
       steps: [
         {
           title: "Una llamada de media hora",
-          text: "Me cuentas qué producto es, en qué estado está y qué necesitas.",
+          text: "Me cuentas qué producto es, en qué punto está y qué necesita.",
         },
         {
           title: "Acotamos el encargo",
-          text: "Qué entra, qué se queda fuera y en cuánto tiempo. Si no encaja, te lo digo ahí.",
+          text: "Qué entra primero y qué puede esperar. Si no encaja, te lo digo en esa llamada.",
         },
         {
-          title: "Presupuesto y ritmo por escrito",
-          text: "Precio cerrado y cada cuánto vas a ver algo funcionando, antes de empezar.",
+          title: "Propuesta por escrito",
+          text: "Lo que haría, cada cuánto verás avances y la cuota mensual, antes de empezar.",
         },
       ],
-      servicesTitle: "En qué puedo ayudarte",
-      servicesText:
-        "Cuatro formas de trabajo, cada una con un proyecto real detrás.",
-      services: [
-        {
-          title: "Producto de cero a producción",
-          text: "Paso la idea de un fundador a un producto funcionando, con React, Next.js, TypeScript y NestJS. El despliegue y el SEO van desde el primer día, no al final.",
-        },
-        {
-          title: "Arquitectura y acompañamiento del equipo",
-          text: "Para equipos que ya están construyendo. Decido la arquitectura y reviso el código, para que lo que hagan hoy se pueda seguir manteniendo dentro de un año.",
-        },
-        {
-          title: "Automatización con agentes de IA",
-          text: "Identifico las tareas que tu equipo realiza manualmente y las automatizo con agentes de IA. Es la forma en que trabajo cada día, con Crux, el framework que he desarrollado para ello.",
-        },
-        {
-          title: "SEO técnico y búsqueda con IA",
-          route: "seoService",
-          text: "Reviso el SEO técnico de tu web para que aparezca en Google y en asistentes como ChatGPT o Perplexity. Es el trabajo que hay detrás del tráfico orgánico de Snowy.",
-        },
-      ],
+      seoNote:
+        "El SEO técnico y la búsqueda con IA van incluidos en los tres casos. También lo hago como encargo aparte.",
+      review: {
+        title: "Empezar por una revisión técnica",
+        text: "Si el producto ya existe, puedo empezar por una revisión cerrada: miro el código, la infraestructura y el SEO, y te entrego por escrito qué está bien, qué es urgente y qué haría primero. Después decides si seguimos con la cuota mensual.",
+        cta: "Pedir la revisión",
+      },
       clientsTitle: "Dónde he trabajado",
       clientsText:
-        "Producto en producción, con usuarios reales y consecuencias si algo se rompe.",
+        "Software en producción, donde un fallo lo nota quien lo usa.",
       clients: [
         {
-          title: "Universidad de St. Gallen",
-          text: "Productos digitales del Elite Quality Index, para la fundación suiza que lo publica.",
+          title: "Foundation for Value Creation",
+          text: "Productos digitales del Elite Quality Index y del Value Creation Rating, con dirección académica de la Universidad de St. Gallen.",
         },
         {
           title: "Inditex",
@@ -888,12 +900,12 @@ export const es: Copy = {
       ],
       emailLabel: "escríbeme",
       emailHint:
-        "Cuéntame el contexto en cuatro líneas: qué producto es, en qué estado está y qué necesitas. Te respondo si encaja, y también si no.",
+        "Cuéntame en cuatro líneas qué producto es, en qué punto está y qué necesita. Te respondo tanto si encaja como si no.",
       ctaPrimary: "Enviar correo",
       ctaSecondary: "Ver CV",
       servicesCtaTitle: "Qué puedes encargarme",
       servicesCtaText:
-        "Las formas de trabajo y la dedicación semanal están en la página de servicios.",
+        "Qué incluye el servicio y cómo se presupuesta está en la página de servicios.",
       servicesCtaButton: "Ver servicios",
       linksTitle: "Antes de escribir",
       linksText:
@@ -907,14 +919,14 @@ export const es: Copy = {
       ],
     },
     services: {
-      title: "Desarrollo de producto digital, de la idea a producción",
+      title: "Me encargo de la parte técnica de tu producto",
       description:
-        "Jorge Carrera Diez, ingeniero de producto freelance: llevo productos digitales de la idea a producción, entro en equipos que ya están construyendo y hago SEO técnico. React, Next.js, TypeScript, NestJS y AWS.",
-      eyebrow: "Qué puedes encargarme",
-      heading: "Producto digital, de la idea a producción",
-      lead: "Llevo la idea de un fundador hasta un producto en producción, o entro en un equipo que ya está construyendo y mejoro lo que hay. De la infraestructura al frontend, con criterio de producto.",
+        "Jorge Carrera Diez, ingeniero de software: me encargo de la parte técnica de tu producto, desde la primera versión hasta producción.",
+      eyebrow: "Servicios",
+      heading: "Me encargo de la parte técnica de tu producto",
+      lead: "Decido cómo se construye, lo desarrollo y respondo cuando algo falla, desde la primera versión hasta que lo usa gente cada día.",
       detail:
-        "Cinco años sobre sistemas en producción en banca, seguros y retail, en equipos que no podían detener la entrega mientras se reconstruía por debajo. En paralelo desarrollo Snowy, una plataforma meteorológica que en los últimos tres meses sumó 16,8 millones de impresiones orgánicas y 257.000 clics desde Google.",
+        "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. Hoy llevo Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
       ctaCall: "Pedir una llamada",
       ctaCase: "Ver el caso SEO de Snowy",
       caseLink: "Ver el servicio de SEO técnico",
@@ -928,8 +940,7 @@ export const es: Copy = {
         caption: "Fuente: Google Search Console, 91 días.",
       },
       productionTitle: "En producción",
-      productionText:
-        "Productos que llevo o he llevado, con usuarios reales dentro.",
+      productionText: "Productos que llevo hoy en producción.",
       productionLink: "Ver el caso",
       production: [
         {
@@ -942,7 +953,7 @@ export const es: Copy = {
         },
         {
           name: "EQx",
-          text: "El índice que ordena 151 países por la calidad de sus élites, para una fundación suiza.",
+          text: "Índice anual de la Foundation for Value Creation que mide si las élites de 151 países crean valor o lo extraen.",
           domain: "elitequality.org",
           image: "/images/eqx26/eqx-home.webp",
           alt: "Portada del Elite Quality Index con el mapa mundial",
@@ -950,32 +961,11 @@ export const es: Copy = {
         },
         {
           name: "La Rioja Meteo",
-          text: "El portal meteorológico de referencia en La Rioja desde 2012.",
+          text: "La web y la app del tiempo en La Rioja, con previsión por municipio.",
           domain: "lariojameteo.es",
           image: "/images/lariojameteo-home.webp",
           alt: "Portada de La Rioja Meteo",
           route: "lariojameteo",
-        },
-      ],
-      stackTitle: "Con qué trabajo",
-      stackText:
-        "Lo que uso a diario en proyectos con usuarios reales, no una lista de todo lo que he tocado alguna vez.",
-      stack: [
-        {
-          group: "Frontend",
-          items: "React · Next.js · TypeScript · Tailwind · SSR · SEO técnico",
-        },
-        {
-          group: "Backend",
-          items: "Node · NestJS · Java · Spring Boot · APIs · autenticación",
-        },
-        {
-          group: "Datos e infraestructura",
-          items: "MySQL · PostgreSQL · Redis · Prisma · Docker · AWS · Vercel",
-        },
-        {
-          group: "Agentes e IA",
-          items: "Vercel AI SDK · RAG · MCP · herramientas · evaluaciones",
         },
       ],
       metrics: [
@@ -998,7 +988,7 @@ export const es: Copy = {
       ],
       formTitle: "Primero, una llamada de media hora",
       formText:
-        "Me cuentas qué producto es y qué necesitas. Después te mando una propuesta cerrada por escrito, con el precio incluido. Rellena estos campos y se abre tu correo con la petición ya escrita.",
+        "Me cuentas qué producto es y qué necesita. Después te mando una propuesta por escrito con lo que haría primero y la cuota mensual. Rellena estos campos y se abre tu correo con la petición ya escrita.",
       form: {
         name: "Nombre",
         email: "Correo",
@@ -1141,7 +1131,7 @@ export const es: Copy = {
           "Playa Centro de Guardamar hoy: estado del mar, oleaje y banderas",
         resultSnippet:
           "Hoy en Playa Centro de Guardamar (Guardamar del Segura, Alicante): mar marejadilla, bandera verde prevista por oleaje, olas de 0,5 m, agua a 26°.",
-        badge: "Posición 1,8 · entra el 41 %",
+        badge: "Posición 1,8, entra el 41 %",
         caption:
           "Título y descripción reales de la página. Posición y porcentaje de clics de Search Console, 90 días.",
       },
@@ -1354,31 +1344,11 @@ export const es: Copy = {
         },
         { label: "Alcance", value: "16,8 M de impresiones en 90 días" },
       ],
-      stack: {
-        eyebrow: "Stack",
-        title: "Qué hay debajo.",
-        text: "Las piezas sobre las que funciona Snowy, del render en servidor a los despliegues.",
-        groups: [
-          {
-            label: "Front",
-            items: ["Next.js", "React", "TypeScript", "Tailwind", "MapLibre"],
-          },
-          { label: "Backend", items: ["NestJS", "Prisma", "MySQL", "Redis"] },
-          {
-            label: "Infraestructura",
-            items: ["Docker", "Coolify", "Cloudflare", "VPS propio"],
-          },
-          {
-            label: "IA y datos",
-            items: ["AI SDK", "RAG", "Procesos batch", "GRIB2"],
-          },
-        ],
-      },
       lead: "Snowy es una plataforma meteorológica con previsión, mapas, estaciones, avisos, embalses, calidad del aire y terremotos.",
       detail:
-        "Combina dieciséis modelos meteorológicos en una única previsión que indica cuánta confianza merece, genera su propio radar a partir de los datos de origen y dispone de un asistente que responde con los datos de la red. En los últimos tres meses ha registrado 16,8 millones de impresiones en Google, 257.000 clics y más de 1.400 usuarios registrados.",
+        "Combina los principales modelos meteorológicos en una única previsión que indica cuánta confianza merece, genera su propio radar a partir de los datos de origen y dispone de un asistente que responde con los datos de la red. En los últimos tres meses ha registrado 16,8 millones de impresiones en Google, 257.000 clics y más de 1.400 usuarios registrados.",
       ctaPrimary: "Abrir Snowy",
-      ctaSecondary: "Ver CV",
+      ctaSecondary: "Ver el caso de SEO",
       imageAlts: {
         home: "Modelos meteorológicos de Snowy con el mapa de temperatura del ECMWF sobre España",
         stations: "Mapa de estaciones meteorológicas en Snowy",
@@ -1391,7 +1361,7 @@ export const es: Copy = {
         items: [
           {
             title: "Cada dato dice de qué se fía",
-            text: "La ficha da la temperatura y cuánta confianza merece esa previsión. Si dieciséis modelos no se ponen de acuerdo, se dice.",
+            text: "La ficha da la temperatura y cuánta confianza merece esa previsión. Si los modelos no se ponen de acuerdo, se dice.",
             image: "/images/detalle/ficha.webp",
             alt: "Ficha de estación con temperatura, humedad, viento, índice UV y fiabilidad",
           },
@@ -1416,7 +1386,7 @@ export const es: Copy = {
       },
       convergence: {
         eyebrow: "El problema de fondo",
-        title: "Dieciséis modelos que no coinciden.",
+        title: "Los modelos no siempre coinciden.",
         text: "Cada fuente da un pronóstico distinto para el mismo punto, y cuanto más lejos se mira, más se separan entre sí. Snowy da una sola respuesta y dice cuánto se puede uno fiar de ella.",
         ticks: [
           { at: 0.02, label: "Ahora" },
@@ -1448,127 +1418,15 @@ export const es: Copy = {
           title: "Asistente IA",
           text: "Conversación, voz, herramientas especializadas y respuestas apoyadas en datos meteorológicos.",
         },
-        {
-          title: "Productos derivados",
-          text: "Energy, widgets embebibles, producto de eclipses y nuevas verticales sobre la misma base técnica.",
-        },
       ],
-      modules: {
-        eyebrow: "Módulos",
-        title: "Distintas superficies, una misma arquitectura.",
-        text: "Cada módulo responde a una consulta concreta con sus propias fuentes de datos, y todos comparten la misma base técnica.",
-        items: [
-          {
-            title: "Modelos meteorológicos",
-            text: "Los principales modelos hora a hora, con sus mapas de España, Europa y cada comunidad. Cada secuencia se puede descargar en GIF.",
-            image: "/images/snowy-models.webp",
-            alt: "Secuencia horaria de temperatura a 2 m del modelo ECMWF IFS sobre la Península en Snowy",
-          },
-          {
-            title: "Seguimiento de borrascas",
-            text: "Por dónde irán las borrascas del Atlántico y Europa en los próximos diez días, con su presión mínima en el centro.",
-            image: "/images/snowy-storms.webp",
-            alt: "Mapa de trayectorias de borrascas del ECMWF en Snowy con la lista de sistemas",
-          },
-          {
-            title: "Teleconexiones",
-            text: "La NAO, la AO, la MJO y el resto de índices: dónde están y qué prevé el ensemble para las próximas semanas.",
-            image: "/images/snowy-teleconnections.webp",
-            alt: "Gráfico de la Oscilación del Atlántico Norte observada y prevista por el ensemble GEFS en Snowy",
-          },
-          {
-            title: "Clima histórico",
-            text: "Cómo está cada capital frente a lo normal para la fecha, con las series desde 1950.",
-            image: "/images/snowy-climate.webp",
-            alt: "Mapa de capitales de Snowy frente a la temperatura normal para la fecha",
-          },
-          {
-            title: "Estaciones de esquí",
-            text: "Previsión, parte de nieve y cota de nieve de las estaciones de esquí de España y Andorra.",
-            image: "/images/snowy-ski.webp",
-            alt: "Perfil de la montaña con la cota de nieve en Baqueira Beret en Snowy",
-          },
-          {
-            title: "El tiempo en cada ciudad",
-            text: "La previsión por horas de cada localidad, con la fiabilidad calculada a partir del acuerdo entre modelos.",
-            image: "/images/snowy-station-detail.webp",
-            alt: "Previsión de Snowy para Madrid con la lluvia por horas y la fiabilidad del pronóstico",
-          },
-        ],
-      },
       traction: {
         title: "Crecimiento orgánico, sin inversión en publicidad.",
         text: "En los últimos tres meses: 16,8 millones de impresiones en búsqueda orgánica, 257.000 clics y una posición media de 8.",
       },
-      build: {
-        eyebrow: "Construcción",
-        title: "Cómo está hecho.",
-        text: "Snowy se apoya en una arquitectura desacoplada: Next.js para SSR, SEO y UI; NestJS para negocio y datos; Redis para caché; MySQL para persistencia; y servicios separados cuando radar, CMS o jobs tienen cargas distintas.",
-      },
-      architecture: {
-        layers: [
-          {
-            tag: "Front",
-            name: "Next.js",
-            role: "Render en servidor, SEO e interfaz",
-          },
-          {
-            tag: "Engine",
-            name: "NestJS",
-            role: "Negocio, integraciones y modelo de datos",
-          },
-        ],
-        stores: [
-          {
-            tag: "Caché",
-            name: "Redis",
-            role: "Lo que se pide mucho y cambia poco",
-          },
-          {
-            tag: "Persistencia",
-            name: "MySQL",
-            role: "El estado que tiene que sobrevivir",
-          },
-        ],
-        servicesLabel: "Aparte",
-        services: ["Radar", "CMS", "Jobs"],
-        servicesNote:
-          "Se separan cuando su carga no se parece a la del resto: el radar pinta tiles, los jobs corren a horas fijas.",
-      },
-      capabilities: [
-        {
-          title: "Arquitectura",
-          text: "Ecosistema multi-repo con front Next.js, engine NestJS, CMS Vite, radar Node.js, batch jobs y documentación transversal.",
-        },
-        {
-          title: "SEO técnico",
-          text: "Páginas indexables para ciudades, modelos, herramientas, estaciones, embalses, terremotos, calidad del aire, polen, avisos, WikiMeteo y contenidos especiales.",
-        },
-        {
-          title: "Datos",
-          text: "Unificación de modelos profesionales, estaciones, embalses, terremotos, calidad del aire, polen y fuentes oficiales, unificados en un mismo modelo de datos.",
-        },
-        {
-          title: "Infraestructura",
-          text: "Producción sobre VPS, Docker, Caddy, Cloudflare, GHCR, GitHub Actions, healthchecks, rollback y runbooks operativos.",
-        },
-        {
-          title: "Radar",
-          text: "Mapa interactivo con radar, estaciones, terremotos, calidad del aire, zonas de riesgo y capas ambientales en tiempo real.",
-        },
-        {
-          title: "IA",
-          text: "MeteoAsistente con lenguaje natural, modo voz y herramientas especializadas para convertir datos meteorológicos en decisiones prácticas.",
-        },
-        {
-          title: "B2B",
-          text: "Snowy Energy, widgets embebibles y verticales sectoriales como extensión natural del producto meteorológico principal.",
-        },
-      ],
       seo: {
         eyebrow: "SEO y datos",
-        title: "SEO, datos y rendimiento como decisiones de arquitectura.",
-        text: "El usuario y Google necesitan respuestas rápidas. Por eso el proyecto trabaja con SSR, caché por dominio, modelo interno de datos, IndexNow, revalidación y abstracción de proveedores.",
+        title: "Siete organismos oficiales, un mismo modelo de datos.",
+        text: "Cada fuente publica sus datos a su manera. Snowy los pasa a un modelo interno común y calcula de antemano lo más costoso, para que cada página cargue rápido y Google pueda indexarla.",
         sourcesTitle: "Fuentes integradas",
         sources: [
           {
@@ -1614,28 +1472,46 @@ export const es: Copy = {
             campo: "aire",
           },
         ],
-        sourcesText:
-          "El objetivo es unificar proveedores heterogéneos en un modelo consistente, precalcular lo costoso y responder muy rápido al usuario final.",
       },
-      b2b: {
-        eyebrow: "B2B dentro de Snowy",
-        title: "Energy, widgets y verticales sectoriales.",
-        text: "La misma base de datos, mapas, predicciones e IA permite construir productos derivados: forecasting energético, widgets embebibles y herramientas para casos concretos.",
-        lines: [
+      models: {
+        title: "Modelos, de los mapas a la estratosfera",
+        text: "Es la sección que más ha crecido en Snowy. Lleva los modelos profesionales a mapas y gráficas que se entienden sin ser meteorólogo, y todo se puede descargar y compartir.",
+        items: [
           {
-            title: "Snowy Energy",
-            url: "https://snowy.es/productos/energia",
-            text: "Forecasting renovable, simulador y dashboard para energía solar como vertical B2B dentro del ecosistema Snowy.",
+            key: "maps",
+            name: "Mapas",
+            text: "Doce modelos hora a hora sobre España, Europa y cada comunidad, con valores por ciudad, anomalías frente al clima de referencia, globo y vista en 3D.",
+            alt: "Mapa de temperatura a 2 metros del modelo ECMWF IFS sobre España en snowy.es",
           },
           {
-            title: "Widgets B2B",
-            url: "https://snowy.es/productos/widgets",
-            text: "SDK embebible para integrar datos meteorológicos, mapas, herramientas o asistente IA en webs de terceros.",
+            key: "satellite",
+            name: "Satélite",
+            text: "Las imágenes de Meteosat de las últimas 12 horas, con los rayos en directo encima, y las imágenes diarias de alta resolución de la NASA.",
+            alt: "Imagen en color de Meteosat sobre la península ibérica de noche en snowy.es",
           },
           {
-            title: "Eclipses",
-            url: "https://snowy.es/eclipse-2027",
-            text: "Producto de contenido y planificación. Se estrenó con el eclipse total de agosto de 2026 y ya está preparado para el de 2027.",
+            key: "point",
+            name: "En un punto",
+            text: "Lo que prevé cada modelo en un lugar concreto, cuánto coinciden entre sí y la cota de nieve calculada a partir del perfil vertical de la atmósfera.",
+            alt: "Previsión de los próximos siete días en Madrid con varios modelos en snowy.es",
+          },
+          {
+            key: "vortex",
+            name: "Vórtice polar",
+            text: "La fuerza del vórtice polar frente a lo normal y a su récord, la probabilidad de un calentamiento súbito y lo que prevén los modelos para las semanas siguientes.",
+            alt: "Panel del vórtice polar con el viento a 60 grados norte en snowy.es",
+          },
+          {
+            key: "airMasses",
+            name: "Masas de aire",
+            text: "De dónde viene el aire que hay sobre un lugar y hacia dónde va, con trayectorias a varias alturas calculadas con el ECMWF.",
+            alt: "Trayectorias de las masas de aire que llegan a Logroño en snowy.es",
+          },
+          {
+            key: "teleconnections",
+            name: "Teleconexiones",
+            text: "NAO, AO, PNA, MJO, QBO y ENSO: en qué fase están, qué prevé el ensemble y qué ha supuesto cada fase en la Península.",
+            alt: "Panel de teleconexiones con los índices NAO, AO, PNA, MJO, QBO y ENSO en snowy.es",
           },
         ],
       },
@@ -1667,14 +1543,14 @@ export const es: Copy = {
       },
       metrics: [
         {
-          value: "16",
+          value: "12",
           label: "modelos",
-          detail: "ECMWF, GFS, ICON, ARPEGE, GEM y más",
+          detail: "ECMWF, GFS, ICON, AROME, HARMONIE y más",
         },
         {
-          value: "1.000+",
+          value: "1.800+",
           label: "estaciones",
-          detail: "red oficial y comunidad Snowy",
+          detail: "en directo, red oficial y comunidad",
         },
         {
           value: "370+",
@@ -1774,32 +1650,13 @@ export const es: Copy = {
       description:
         "Caso de proyecto LaRiojaMeteo: la web meteorológica de La Rioja y su app, donde Jorge Carrera Diez es socio y responsable técnico.",
       eyebrow: "Colaboración",
-      heading:
-        "LaRiojaMeteo: la web del tiempo en La Rioja y su app.",
+      heading: "LaRiojaMeteo: la web del tiempo en La Rioja y su app.",
       facts: [
         { label: "Rol", value: "Socio y responsable técnico" },
         { label: "Periodo", value: "Desde 2024" },
         { label: "Ámbito", value: "Web, app, SEO y datos en directo" },
         { label: "Origen", value: "Proyecto en marcha desde 2012" },
       ],
-      stack: {
-        eyebrow: "Stack",
-        title: "La web sobre WordPress y la app con React Native.",
-        text: "La web va sobre WordPress, con un plugin propio para los datos de Snowy y el resto del trabajo puesto en que cargue rápido, se vea bien en móvil y la encuentre Google. La app está hecha con React Native y Expo.",
-        groups: [
-          { label: "Web", items: ["WordPress", "PHP", "MySQL"] },
-          { label: "App", items: ["React Native", "Expo", "TypeScript"] },
-          {
-            label: "Visibilidad",
-            items: ["SEO técnico", "Datos estructurados", "Core Web Vitals"],
-          },
-          {
-            label: "Datos",
-            items: ["Estaciones Snowy", "Webcams", "Embalses"],
-          },
-          { label: "Medición", items: ["Search Console", "Analítica"] },
-        ],
-      },
       lead: "Colaboro como socio y responsable técnico en LaRiojaMeteo, la web meteorológica de referencia en La Rioja y Logroño, y en su app: predicciones, análisis, datos en directo, noticias, guías y comunidad.",
       cta: "Visitar LaRiojaMeteo",
       appCta: "Ver la app en Google Play",
@@ -1873,7 +1730,7 @@ export const es: Copy = {
           },
           {
             title: "Plugin a medida",
-            text: "Un plugin propio de WordPress que incorpora al portal los datos de Snowy (estaciones, embalses y webcams) sin necesidad de copiarlos manualmente en cada entrada.",
+            text: "Un plugin propio que incorpora al portal los datos de Snowy (estaciones, embalses y webcams) sin necesidad de copiarlos manualmente en cada entrada.",
           },
           {
             title: "Rendimiento y móvil",
@@ -1898,32 +1755,6 @@ export const es: Copy = {
           },
         ],
       },
-      history: {
-        eyebrow: "El recorrido",
-        title: "Doce años publicando antes de tocar una línea de código.",
-        text: "Cuando entré, el portal ya tenía lectores y buenas posiciones en Google. Cualquier cambio se hacía sobre algo que funcionaba.",
-        milestones: [
-          {
-            at: 0,
-            year: "2012",
-            title: "Arranca el proyecto",
-            text: "Portal meteorológico de La Rioja, con publicación continua.",
-          },
-          {
-            at: 0.55,
-            year: "2024",
-            title: "Me incorporo",
-            text: "Con más de 130 páginas de archivo y una audiencia ya formada.",
-            own: true,
-          },
-          {
-            at: 1,
-            year: "2026",
-            title: "App en Google Play",
-            text: "La previsión de cada municipio, también en el móvil.",
-          },
-        ],
-      },
       metrics: [
         {
           value: "2012",
@@ -1937,7 +1768,7 @@ export const es: Copy = {
         },
         {
           value: "2024",
-          label: "Jorge se une",
+          label: "Me incorporo",
           detail: "aportación técnica y visión de producto",
         },
         {
@@ -1951,67 +1782,16 @@ export const es: Copy = {
           detail: "lanzamiento de la app",
         },
       ],
-      responsibility: {
-        eyebrow: "Responsabilidad",
-        title:
-          "Un proyecto donde el SEO y la experiencia móvil tienen impacto directo.",
-        text: "LaRiojaMeteo combina tráfico, contenido, visibilidad orgánica y mantenimiento continuo.",
-        items: [
-          "Diseño y desarrollo de la app con React Native y Expo.",
-          "Arquitectura y mantenimiento técnico del sitio web.",
-          "Optimización SEO para mejorar posicionamiento y tráfico orgánico.",
-          "Gestión de contenido multimedia, rendimiento y adaptación móvil.",
-          "Análisis de tráfico y mejora continua de experiencia de usuario.",
-        ],
-      },
-      content: {
-        eyebrow: "Contenido",
-        title: "Un portal con profundidad editorial y datos en tiempo real.",
-        text: "El portal funciona como archivo meteorológico local: análisis, episodios, fenómenos, guías, webcams, estaciones y comunidad.",
-        items: [
-          "Predicciones para La Rioja y Logroño",
-          "Meteoanálisis, nevadas, pluviometría y embalses",
-          "Tiempo real, estaciones Snowy y webcams",
-          "Noticias, astronomía, guías y comunidad meteoaficionada",
-        ],
-      },
-    },
-    blog: {
-      title: "Blog",
-      description:
-        "Artículos de Jorge Carrera Diez sobre desarrollo de software, agentes de IA y los proyectos que tiene en producción.",
-      eyebrow: "Artículos",
-      heading: "Blog",
-      lead: "Cómo trabajo con agentes de IA, decisiones de arquitectura y lo que sale de los proyectos que tengo en producción.",
-      latestLabel: "Último artículo",
-      moreLabel: "Todos los artículos",
-      readLabel: "Leer el artículo",
-      minutesLabel: "min de lectura",
-      backLabel: "Todos los artículos",
-      tocLabel: "En este artículo",
-      shareLabel: "Compartir en X",
-      commentLabel: "Comentar en X",
-      copyLinkLabel: "Copiar enlace",
-      copyCodeLabel: "Copiar",
-      codeCopiedLabel: "Copiado",
-      copiedLabel: "Enlace copiado",
-      closeLabel: "Cerrar",
-      authorRole: "Ingeniero de software",
-      endTitle: "¿Te ha servido?",
-      endText:
-        "En X cuento lo que voy construyendo. Si trabajas con agentes o estás montando algo parecido, me encantará saber cómo lo haces.",
-      endCta: "Seguir en X",
-      feedLabel: "RSS",
     },
     eqx: {
       title: "Elite Quality Index",
       description:
-        "Web oficial del Elite Quality Index (EQx), el índice de la Foundation for Value Creation y la Universidad de St. Gallen que clasifica 151 países según la calidad de sus élites.",
-      eyebrow: "Cliente en Suiza",
-      heading: "Elite Quality Index: la web del índice de 151 países",
-      lead: "El Elite Quality Index (EQx) estudia en qué países las élites hacen crecer la economía y en cuáles se limitan a apropiarse de una parte mayor. Clasifica 151 países según la calidad de los modelos de negocio de sus élites, a partir de 148 indicadores.",
+        "Web oficial del Elite Quality Index (EQx), el índice de la Foundation for Value Creation que clasifica 151 países según si los modelos de negocio de sus élites crean o extraen valor.",
+      eyebrow: "Foundation for Value Creation",
+      heading: "Elite Quality Index (EQx)",
+      lead: "El Elite Quality Index (EQx) es un índice internacional de economía política que mide la propensión de las élites de cada país a crear valor en lugar de extraerlo. No evalúa a las élites de forma directa, sino sus modelos de negocio: clasifica 151 países a partir de 148 indicadores.",
       detail:
-        "Es un índice de la Foundation for Value Creation, con dirección académica de la Universidad de St. Gallen. Se publica una vez al año y la edición de 2026 es la séptima. La web oficial permite consultar y comparar sus resultados.",
+        "Es un proyecto de la Foundation for Value Creation, con sede en Suiza, desarrollado bajo la dirección académica de tres institutos de la Universidad de St. Gallen. Se publica cada año y la edición de 2026 es la séptima. La web oficial permite consultar y comparar sus resultados.",
       ctaPrimary: "Ver elitequality.org",
       ctaSecondary: "Informes oficiales",
       facts: [],
@@ -2049,25 +1829,8 @@ export const es: Copy = {
           },
         ],
       },
-      products: {
-        title: "Otros productos de la fundación",
-        items: [
-          {
-            name: "Web del Value Creation Rating",
-            tech: "Astro · React",
-            text: "La web oficial del rating de empresas de la fundación, con la ficha de cada empresa, un comparador y la matriz de valor sostenible.",
-            href: "/proyectos/vcr",
-          },
-          {
-            name: "self-VCr",
-            hidden: true,
-            tech: "Next.js · PostgreSQL",
-            text: "La plataforma en la que las empresas realizan su autoevaluación: responden el cuestionario, obtienen su rating y descargan el informe oficial en PDF.",
-          },
-        ],
-      },
       credits: {
-        title: "Un proyecto transversal",
+        title: "Créditos",
         items: [
           {
             role: "Dirección del índice",
@@ -2092,27 +1855,23 @@ export const es: Copy = {
         items: [
           { label: "elitequality.org, la web oficial", href: site.eqx },
           { label: "Informes oficiales del EQx", href: site.eqxReports },
-          { label: "El índice en la Universidad de St. Gallen", href: site.eqxIndex },
+          {
+            label: "El índice en la Universidad de St. Gallen",
+            href: site.eqxIndex,
+          },
           { label: "Value Creation Rating", href: site.vcr },
-        ],
-      },
-      stack: {
-        title: "Tecnologías",
-        groups: [
-          { label: "Webs", items: ["Astro", "React", "TypeScript", "D3"] },
-          { label: "Calidad y entrega", items: ["Vitest", "Playwright", "GitHub Actions"] },
         ],
       },
     },
     vcr: {
       title: "Value Creation Rating",
       description:
-        "Web oficial del Value Creation Rating (VCr), el rating de la Foundation for Value Creation y la Universidad de St. Gallen que evalúa a las 1.000 mayores empresas cotizadas del mundo.",
-      eyebrow: "Cliente en Suiza",
-      heading: "Value Creation Rating: del estudio académico a la web",
+        "Web oficial del Value Creation Rating (VCr), el rating de la Foundation for Value Creation que evalúa a las 1.000 mayores empresas cotizadas del mundo.",
+      eyebrow: "Foundation for Value Creation",
+      heading: "Value Creation Rating (VCr)",
       lead: "El Value Creation Rating (VCr) mide si una empresa crea más valor del que extrae. La edición de 2026 evalúa a las 1.000 mayores empresas cotizadas del mundo y, para cada una, pone en relación el valor que crea y el que transfiere a sus grupos de interés con el valor que obtiene de ellos de forma extractiva.",
       detail:
-        "Es un estudio de la Foundation for Value Creation y la Universidad de St. Gallen. El informe se publica una vez al año, en otoño, y la edición de 2026 es la tercera. La web oficial permite consultar y comparar sus resultados.",
+        "Es un proyecto de la Foundation for Value Creation, con sede en Suiza, desarrollado bajo la dirección académica de tres institutos de la Universidad de St. Gallen. El informe se publica cada año y la edición de 2026 es la tercera. La web oficial permite consultar y comparar sus resultados.",
       ctaPrimary: "Ver valuecreation.org",
       ctaSecondary: "Informes oficiales",
       facts: [],
@@ -2135,7 +1894,7 @@ export const es: Copy = {
             key: "scorecard",
             name: "Fichas de empresa",
             text: "Cada empresa tiene su ficha. En ella se le asigna una de las nueve clases del rating, de V1 a Z2, en una escala comparable a la de las calificaciones crediticias, y su VCr se compara con los valores de referencia de su sector y de su país.",
-            alt: "Ficha de Rtx Corporation en valuecreation.org, con su clase V4 y su VCr de 1,04",
+            alt: "Ficha de RTX Corporation en valuecreation.org, con su clase V4 y su VCr de 1,04",
             mobileAlt: "La misma ficha en un móvil",
           },
           {
@@ -2154,7 +1913,7 @@ export const es: Copy = {
         ],
       },
       credits: {
-        title: "Un proyecto transversal",
+        title: "Créditos",
         items: [
           {
             role: "Metodología",
@@ -2184,53 +1943,79 @@ export const es: Copy = {
           { label: "Elite Quality Index", href: site.eqx },
         ],
       },
-      stack: {
-        title: "Tecnologías",
-        groups: [
-          { label: "Web", items: ["Astro", "React", "TypeScript", "SVG"] },
-          { label: "Calidad y entrega", items: ["Vitest", "Playwright", "Azure"] },
-        ],
-      },
     },
   },
   radarScrub: {
     eyebrow: "Datos en vivo",
     title: "Precipitación, en directo.",
     caption:
-      "Radar de precipitación de Snowy, media hora por paso, sobre las 1.862 estaciones que reportan en directo.",
+      "Radar de precipitación de Snowy, media hora por paso, sobre las más de 1.800 estaciones que reportan en directo.",
     imageAlt:
       "Secuencia del radar de lluvia de Snowy sobre la península, con las estaciones meteorológicas en vivo",
   },
   stickyShowcase: {
     eyebrow: "Snowy",
     title: "Del dato disperso a una herramienta útil.",
-    imageAlt: "Modelos meteorológicos de Snowy con el mapa de temperatura del ECMWF sobre España",
+    imageAlt:
+      "Modelos meteorológicos de Snowy con el mapa de temperatura del ECMWF sobre España",
     steps: [
       {
         title: "Reunir fuentes muy distintas",
         text: "Datos públicos de organismos oficiales, estaciones meteorológicas de particulares y valores que Snowy calcula a partir de los modelos. El trabajo consiste en ordenarlos y presentarlos de forma que ayuden a decidir en el día a día.",
-        image: "/images/snowy-home.webp",
-        imageAlt:
-          "Modelos meteorológicos de Snowy con el mapa de temperatura del ECMWF sobre España",
+        image: "/images/snowy-stations-map.webp",
+        imageAlt: "Mapa de las estaciones meteorológicas en directo de Snowy",
       },
       {
         title: "Snowy Developer, los datos por API",
-        text: "Con esos datos, Snowy se ha convertido en una de las cuentas de referencia de la meteorología en España. Snowy Developer es el portal que los ofrece a quien quiera integrarlos en sus propios servicios, con documentación pública y una demostración en vivo sin registro.",
+        text: "Snowy Developer es el portal que ofrece esos datos a quien quiera integrarlos en sus propios servicios, con documentación pública y una demostración en vivo sin registro.",
         image: "/images/snowy-developers.webp",
         imageAlt: "Portal Snowy Developer: la API meteorológica de Snowy",
       },
     ],
   },
   bigStat: {
-    eyebrow: "Snowy, últimos 90 días",
     value: 16830175,
-    label: "impresiones en búsqueda orgánica, sin inversión en publicidad.",
+    label:
+      "impresiones en búsqueda orgánica para Snowy en los últimos 90 días, sin inversión en publicidad.",
     support: [
       { value: "257.000", label: "visitas desde búsqueda" },
       { value: "8,1", label: "posición media en Google" },
       { value: "1.400+", label: "usuarios registrados" },
     ],
+    link: "Ver el caso de Snowy",
   },
+  situations: {
+    title: "En qué puedo ayudarte",
+    lead: "Trabajo con empresas y fundaciones que tienen o quieren lanzar un producto digital y no tienen un responsable técnico propio. Suelen llamarme en uno de estos tres momentos.",
+    items: [
+      {
+        title: "Tienes una idea y necesitas la primera versión",
+        text: "Decidimos juntos qué entra en la primera versión, la construyo y la publico con el despliegue, la analítica y el SEO preparados desde el primer día.",
+        example: "Así nacieron Snowy y la app de La Rioja Meteo.",
+      },
+      {
+        title: "Tienes un producto en marcha y nadie técnico a cargo",
+        text: "Me hago cargo de la parte técnica: resuelvo lo urgente, ordeno lo que frena el producto y sigo a cargo cada mes, con avances que puedes ver.",
+        example:
+          "Así llevo los productos digitales del Elite Quality Index y del Value Creation Rating.",
+      },
+      {
+        title: "Quieres aprovechar la IA en tu producto o en tu equipo",
+        text: "Integro agentes de IA en las tareas donde ahorran horas, con revisión y pruebas antes de que nada llegue a producción. Tu equipo se queda con el método.",
+        example: "Así desarrollo cada día mis propios productos.",
+      },
+    ],
+  },
+  founder: {
+    title: "Quién está detrás",
+    photoAlt: "Jorge Carrera Diez",
+    paragraphs: [
+      "Soy Jorge Carrera Diez, ingeniero informático por la Universidad de La Rioja y colegiado. Llevo más de cinco años construyendo software en producción, y he liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
+      "Hoy soy el responsable técnico de los productos digitales del Elite Quality Index y del Value Creation Rating. Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
+    ],
+    cv: "Ver CV",
+  },
+
   enVivo: {
     eyebrow: "Ahora mismo",
     reportando: "estaciones reportando ahora mismo, repartidas en",
@@ -2243,9 +2028,9 @@ export const es: Copy = {
     enlace: "Abrir el mapa",
   },
   caseCta: {
-    title: "¿Te encaja algo de esto?",
-    text: "Trabajo en remoto y horario europeo. Si tienes algo entre manos, cuéntamelo y te digo con franqueza si soy la persona.",
-    cta: "Escribirme",
+    title: "¿Tienes un producto entre manos?",
+    text: "Cuéntame qué producto es y en qué punto está. Te digo si puedo ayudarte y cómo empezaría.",
+    cta: "Pedir una llamada",
     ctaSecondary: "Ver todos los proyectos",
   },
 };

@@ -2,7 +2,6 @@ import Image from "next/image";
 import type { CSSProperties } from "react";
 import { Reveal, Section, SectionHeader } from "@/components/ui";
 import { getCopy } from "@/content";
-import { site } from "@/content/site";
 import type { Locale } from "@/i18n/config";
 
 export function CurrentRoleSection({ locale }: { locale: Locale }) {
@@ -15,8 +14,6 @@ export function CurrentRoleSection({ locale }: { locale: Locale }) {
         <SectionHeader
           title={role.homeTitle}
           text={role.homeText}
-          accent="Lumyna"
-          accentHref={site.lumyna}
         />
       </Reveal>
 

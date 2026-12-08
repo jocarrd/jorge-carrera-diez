@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { JsonLd } from "@/components/JsonLd";
 import { ProductionStrip } from "@/components/services/ProductionStrip";
+import { SituationsSection } from "@/components/home/SituationsSection";
 import { ServiceStats } from "@/components/services/ServiceStats";
 import {
   ButtonLink,
@@ -44,38 +45,21 @@ export function ServicesView({ locale }: { locale: Locale }) {
         <ServiceStats locale={locale} />
       </PageHero>
 
-      <Section className="section-band">
-        <SectionHeader
-          title={contact.servicesTitle}
-          text={contact.servicesText}
-        />
-        <RevealChildren as="ul" className="svc-bento">
-          {contact.services.map((service, index) => {
-            return (
-              <li
-                key={service.title}
-                className={`svc-card${index < 2 ? " svc-card--big on-dark" : ""}`}
-              >
-                <div className="svc-card-body">
-                  <h3 className="svc-card-title">{service.title}</h3>
-                  <p className="svc-card-text">{service.text}</p>
-                  {service.route ? (
-                    <Link
-                      href={routePath(locale, service.route)}
-                      className="area-link"
-                    >
-                      {page.caseLink}
-                      <span aria-hidden className="ml-1">
-                        &rsaquo;
-                      </span>
-                    </Link>
-                  ) : null}
-                </div>
-              </li>
-            );
-          })}
-        </RevealChildren>
-      </Section>
+      <SituationsSection
+        locale={locale}
+        className="section-band"
+        footer={
+          <p className="svc-note">
+            {contact.seoNote}{" "}
+            <Link href={routePath(locale, "seoService")} className="area-link">
+              {page.caseLink}
+              <span aria-hidden className="ml-1">
+                &rsaquo;
+              </span>
+            </Link>
+          </p>
+        }
+      />
 
       <Section>
         <SectionHeader
@@ -100,22 +84,15 @@ export function ServicesView({ locale }: { locale: Locale }) {
             </li>
           ))}
         </RevealChildren>
-      </Section>
-
-      <Section>
-        <SectionHeader title={page.stackTitle} text={page.stackText} />
-        <RevealChildren className="mt-10 grid gap-x-10 gap-y-9 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
-          {page.stack.map((row) => (
-            <div key={row.group} className="area">
-              <h3 className="area-title">{row.group}</h3>
-              <ul className="stack-chips">
-                {row.items.split(/,\s*|\s·\s/).map((tech) => (
-                  <li key={tech}>{tech.replace(/\.$/, "")}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </RevealChildren>
+        <div className="svc-review">
+          <div>
+            <h3 className="svc-review-title">{contact.review.title}</h3>
+            <p className="svc-review-text">{contact.review.text}</p>
+          </div>
+          <ButtonLink href="#llamada" variant="secondary">
+            {contact.review.cta}
+          </ButtonLink>
+        </div>
       </Section>
 
       <section id="llamada" className="svc-contact on-dark scroll-mt-20">

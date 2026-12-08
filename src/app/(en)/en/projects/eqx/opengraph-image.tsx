@@ -11,6 +11,6 @@ export default async function OpenGraphImage() {
   return renderOpenGraphImage(locale, {
     eyebrow: "EQx · Switzerland",
     tagline:
-      "Digital products of the Elite Quality Index, for the Swiss foundation that publishes it.",
+      "Digital products of the Elite Quality Index, for the Foundation for Value Creation.",
   });
 }

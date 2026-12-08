@@ -1,11 +1,10 @@
 import Image from "next/image";
-import { CaseCta, CaseHero, CaseStack } from "@/components/case";
-import { ProductTour } from "@/components/projects/ProductTour";
+import { CaseCta, CaseHero } from "@/components/case";
+import { ShotGrid } from "@/components/projects/ShotGrid";
 import {
   BrowserFrame,
   ButtonLink,
   DeviceFrame,
-  Reveal,
   Section,
   SectionHeader,
   TiltOnScroll,
@@ -49,6 +48,7 @@ export function EqxView({ locale }: { locale: Locale }) {
   return (
     <main>
       <CaseHero
+        tint="#19b3a6"
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
@@ -88,40 +88,14 @@ export function EqxView({ locale }: { locale: Locale }) {
 
       <Section>
         <SectionHeader title={copy.tools.title} text={copy.tools.text} />
-        <ProductTour
-          label={domainOf(site.eqx)}
-          tools={copy.tools.items.map((tool) => ({
-            ...tool,
-            ...SHOTS[tool.key],
-          }))}
-        />
-      </Section>
-
-      <Section className="section-band">
-        <SectionHeader title={copy.products.title} />
-        <div className="mt-10 grid gap-x-10 gap-y-10 md:grid-cols-2">
-          {copy.products.items
-            .filter((item) => !item.hidden)
-            .map((item, index) => (
-            <Reveal key={item.name} delay={index * 70}>
-              <div className="area">
-                <h3 className="area-title">
-                  {item.href ? (
-                    <a
-                      href={item.href}
-                      className="underline-offset-4 hover:underline"
-                    >
-                      {item.name}
-                    </a>
-                  ) : (
-                    item.name
-                  )}
-                </h3>
-                <p className="area-text">{item.text}</p>
-                <p className="area-tech">{item.tech}</p>
-              </div>
-            </Reveal>
-          ))}
+        <div className="mt-12">
+          <ShotGrid
+            label={domainOf(site.eqx)}
+            shots={copy.tools.items.map((tool) => ({
+              ...tool,
+              ...SHOTS[tool.key],
+            }))}
+          />
         </div>
       </Section>
 
@@ -132,7 +106,11 @@ export function EqxView({ locale }: { locale: Locale }) {
             <li key={credit.role} className="vcr-credit">
               <p className="vcr-credit-who">
                 {credit.href ? (
-                  <a href={credit.href} target="_blank" rel="noopener noreferrer">
+                  <a
+                    href={credit.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     {credit.who}
                   </a>
                 ) : (
@@ -159,9 +137,7 @@ export function EqxView({ locale }: { locale: Locale }) {
         </ul>
       </Section>
 
-      <CaseStack title={copy.stack.title} groups={copy.stack.groups} />
-
-      <CaseCta locale={locale} />
+      <CaseCta locale={locale} tint="#19b3a6" />
     </main>
   );
 }

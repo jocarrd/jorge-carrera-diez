@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Mark } from "@/components/brand/Mark";
 import { LocaleSwitch } from "@/components/layout/LocaleSwitch";
 import { ThemeSwitch } from "@/components/layout/ThemeSwitch";
 import { getCopy, site } from "@/content";
@@ -107,11 +106,10 @@ export function Header({ locale }: { locale: Locale }) {
       <div className="header-bar contenedor mx-auto w-full max-w-[1120px] px-[22px] sm:px-8">
         <Link
           href={routePath(locale, "home")}
-          className="flex min-h-11 items-center gap-3"
+          className="flex min-h-11 items-center"
           aria-label={copy.homeAriaLabel}
           onClick={closeMenu}
         >
-          <Mark className="h-7 w-7 shrink-0" />
           <span className="whitespace-nowrap text-sm font-semibold tracking-[-0.01em] text-[var(--foreground)]">
             Jorge Carrera Diez
           </span>

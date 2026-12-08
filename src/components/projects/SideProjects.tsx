@@ -25,9 +25,6 @@ export function SideProjects({ locale }: { locale: Locale }) {
                 <span className="max-w-[40rem] text-[1.0625rem] leading-[1.5] text-[var(--muted)]">
                   {project.description}
                 </span>
-                <span className="font-mono text-[12px] leading-[1.6] text-[var(--muted)]">
-                  {project.stack.join(", ")}
-                </span>
                 <span className="text-[15px] font-medium text-[var(--accent-text)] group-hover:underline">
                   {project.host} ↗
                 </span>

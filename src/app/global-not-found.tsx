@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "./globals.css";
 import { NotFoundContent } from "@/components/layout/NotFoundContent";
-import { Mark } from "@/components/brand/Mark";
 import { site } from "@/content";
 import { fontClass } from "@/lib/fonts";
 
@@ -22,7 +21,6 @@ export default function GlobalNotFound() {
       <body className="min-h-full not-found-page">
         <header>
           <Link href="/" className="not-found-brand" aria-label={site.name}>
-            <Mark />
             <span>{site.name}</span>
           </Link>
         </header>

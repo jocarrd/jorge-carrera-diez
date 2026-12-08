@@ -70,6 +70,9 @@ function FeatureCard({
           <p className="proj-feature-text mt-4 max-w-[46ch] text-[17px] leading-[1.5]">
             {project.description}
           </p>
+          <p className="proj-feature-role mt-3 max-w-[46ch] text-[15px] leading-[1.5]">
+            {project.impact}
+          </p>
 
           {project.metrics?.length ? (
             <dl className="mt-8 grid max-w-[34rem] grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-4">
@@ -88,10 +91,6 @@ function FeatureCard({
               ))}
             </dl>
           ) : null}
-
-          <p className="proj-feature-stack mt-7 font-mono text-[12px] leading-[1.6]">
-            {project.stack.slice(0, 7).join(", ")}
-          </p>
 
           <div className="mt-8">
             <ButtonLink

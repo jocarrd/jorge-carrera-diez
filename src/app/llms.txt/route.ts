@@ -5,7 +5,6 @@ import { allPathsFor, routeKeys, routePath } from "@/i18n/routes";
 const routeLabels: Record<string, string> = {
   home: "Inicio / Home",
   projects: "Proyectos / Projects",
-  blog: "Blog — artículos / articles",
   snowy: "Snowy — plataforma meteorológica / weather platform",
   snowySeo: "Snowy — caso de SEO técnico / technical SEO case study",
   eqx: "EQx — Elite Quality Index, cliente en Suiza / client in Switzerland",
