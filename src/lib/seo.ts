@@ -53,9 +53,6 @@ export function createMetadata({
       title: resolvedTitle,
       description: resolvedDescription,
     },
-    icons: {
-      icon: "/icon.svg",
-    },
   };
 }
 
@@ -105,7 +102,6 @@ export function createPageMetadata({
       description,
       ...(image ? { images: [absolute(image)] } : {}),
     },
-    icons: { icon: "/icon.svg" },
   };
 }
 

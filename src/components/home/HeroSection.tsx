@@ -1,11 +1,55 @@
 import Image from "next/image";
-import { ButtonLink, Container } from "@/components/ui";
-import { CapabilityCards } from "@/components/home/CapabilityCards";
-import { ClientsStrip } from "@/components/home/ClientsStrip";
+import { ArrowLink, ButtonLink, Container } from "@/components/ui";
+import { HeroLight } from "@/components/home/HeroLight";
 import { HeroShowcase } from "@/components/home/HeroShowcase";
 import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath } from "@/i18n/routes";
+
+const PROOF_LOGOS = [
+  {
+    src: "/images/logos/elite-quality-index.svg",
+    alt: "Elite Quality Index",
+    w: 762,
+    h: 219,
+    size: "is-tall",
+  },
+  {
+    src: "/images/logos/value-creation-rating.svg",
+    alt: "Value Creation Rating",
+    w: 970,
+    h: 249,
+    size: "is-tall",
+  },
+  {
+    src: "/images/logos/university-of-st-gallen.svg",
+    alt: "Universidad de St. Gallen",
+    w: 496,
+    h: 103,
+    size: "is-mid",
+  },
+  {
+    src: "/images/logos/inditex.png",
+    alt: "Inditex",
+    w: 579,
+    h: 120,
+    size: "is-short",
+  },
+  {
+    src: "/images/logos/openbank.png",
+    alt: "Openbank",
+    w: 539,
+    h: 120,
+    size: "is-mid",
+  },
+  {
+    src: "/images/logos/vidacaixa.png",
+    alt: "VidaCaixa",
+    w: 140,
+    h: 120,
+    size: "is-tall",
+  },
+];
 
 export function HeroSection({ locale }: { locale: Locale }) {
   const copy = getCopy(locale);
@@ -14,71 +58,57 @@ export function HeroSection({ locale }: { locale: Locale }) {
     <>
       <section className="hero-ed on-dark">
         <Container className="hero-ed-inner">
-          <div className="hero-ed-top rise rise-1">
-            <p className="hero-ed-badge">
-              <span aria-hidden className="hero-ed-dot" />
-              {copy.profile.availability}
-            </p>
-            <p className="hero-ed-role">{copy.profile.positioning}</p>
-          </div>
-
-          <div className="hero-ed-stage" aria-hidden>
-            <p className="hero-ed-word hero-ed-word--back">FDE</p>
-            <Image
-              src="/images/jorge-recorte.webp"
-              alt=""
-              width={1032}
-              height={1248}
-              priority
-              sizes="(max-width: 639px) 78vw, 460px"
-              className="hero-ed-photo rise rise-2"
-            />
-            <div className="hero-ed-front">
-              <p className="hero-ed-kicker">Forward Deployed</p>
-              <p className="hero-ed-word hero-ed-word--front">Engineer</p>
-            </div>
-          </div>
-
-          <div className="hero-ed-bottom rise rise-4">
-            <div className="hero-ed-copy">
+          <div className="hero-ed-grid">
+            <div className="hero-ed-copy rise rise-1">
               <h1 className="hero-ed-title">
                 <span className="sr-only">{site.name}. </span>
                 {copy.profile.tagline.join(" ")}
               </h1>
               <p className="hero-ed-sub">{copy.profile.taglineSub}</p>
+              <div className="hero-ed-actions">
+                <ButtonLink href={`${routePath(locale, "services")}#llamada`}>
+                  {copy.hero.ctaPrimary}
+                </ButtonLink>
+                <ArrowLink href="#proyectos">
+                  {copy.hero.ctaSecondary}
+                </ArrowLink>
+              </div>
             </div>
 
-            <div className="hero-ed-paths">
-              <div className="hero-ed-path">
-                <p>{copy.hero.paths.team.question}</p>
-                <ButtonLink href={routePath(locale, "cv")}>
-                  {copy.hero.paths.team.label}
-                </ButtonLink>
-              </div>
-              <div className="hero-ed-path">
-                <p>{copy.hero.paths.product.question}</p>
-                <ButtonLink
-                  href={routePath(locale, "services")}
-                  variant="secondary"
-                  tone="dark"
-                >
-                  {copy.hero.paths.product.label}
-                </ButtonLink>
-              </div>
+            <div className="hero-ed-stage rise rise-2" aria-hidden>
+              <HeroLight />
+              <Image
+                src="/images/jorge-recorte.webp"
+                alt=""
+                width={1032}
+                height={1248}
+                priority
+                sizes="(max-width: 1023px) 70vw, 440px"
+                className="hero-ed-photo"
+              />
             </div>
+          </div>
+
+          <div className="hero-proof rise rise-4">
+            <p className="hero-proof-text">{copy.hero.proof}</p>
+            <ul className="hero-proof-logos">
+              {PROOF_LOGOS.map((logo) => (
+                <li key={logo.src}>
+                  <Image
+                    src={logo.src}
+                    alt={logo.alt}
+                    width={logo.w}
+                    height={logo.h}
+                    className={`hero-proof-logo ${logo.size}`}
+                  />
+                </li>
+              ))}
+            </ul>
           </div>
         </Container>
       </section>
 
       <HeroShowcase />
-
-      <ClientsStrip
-        label={copy.profile.clientsLabel}
-        now={copy.profile.clientsNow}
-        clientsLabel={copy.profile.clientsOf}
-      />
-
-      <CapabilityCards locale={locale} />
     </>
   );
 }

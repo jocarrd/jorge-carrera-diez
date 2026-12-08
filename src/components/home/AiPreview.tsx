@@ -1,7 +1,6 @@
-import { ButtonLink, Reveal, Section, SectionHeader } from "@/components/ui";
+import { Reveal, Section, SectionHeader } from "@/components/ui";
 import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
-import { blogPostPath } from "@/i18n/routes";
 
 export function AiPreview({ locale }: { locale: Locale }) {
   const content = getCopy(locale);
@@ -35,8 +34,18 @@ export function AiPreview({ locale }: { locale: Locale }) {
                 </tr>
               </thead>
               {[
-                { root: copy.trees.code, kind: copy.trees.kinds[0], items: copy.trees.codeItems, tone: "code" },
-                { root: copy.trees.docs, kind: copy.trees.kinds[1], items: copy.trees.docsItems, tone: "docs" },
+                {
+                  root: copy.trees.code,
+                  kind: copy.trees.kinds[0],
+                  items: copy.trees.codeItems,
+                  tone: "code",
+                },
+                {
+                  root: copy.trees.docs,
+                  kind: copy.trees.kinds[1],
+                  items: copy.trees.docsItems,
+                  tone: "docs",
+                },
               ].map((group) => (
                 <tbody key={group.root} data-tone={group.tone}>
                   <tr className="crux-db-group">
@@ -69,12 +78,6 @@ export function AiPreview({ locale }: { locale: Locale }) {
           </li>
         ))}
       </ul>
-
-      <div className="mt-8">
-        <ButtonLink href={blogPostPath(locale, "crux")}>
-          {content.pages.blog.readLabel}
-        </ButtonLink>
-      </div>
     </Section>
   );
 }

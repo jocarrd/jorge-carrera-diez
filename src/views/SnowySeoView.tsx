@@ -23,6 +23,7 @@ export function SnowySeoView({ locale }: { locale: Locale }) {
   return (
     <main>
       <CaseHero
+        tint="#3b7bff"
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}

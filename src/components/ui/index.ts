@@ -1,3 +1,4 @@
+export { ArrowLink } from "./ArrowLink";
 export { BrowserFrame } from "./BrowserFrame";
 export { ButtonLink } from "./ButtonLink";
 export { Container } from "./Container";

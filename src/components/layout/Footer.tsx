@@ -6,14 +6,15 @@ export function Footer({ locale }: { locale: Locale }) {
   const copy = getCopy(locale);
 
   const links = [
-    {
-      label: copy.pages.services.title,
-      href: routePath(locale, "services"),
-      external: false,
-    },
+    ...copy.nav.items
+      .filter((item) => item.key === "services" || item.key === "projects")
+      .map((item) => ({
+        label: item.label,
+        href: routePath(locale, item.key),
+        external: false,
+      })),
     { label: "LinkedIn", href: site.linkedin, external: true },
     { label: "GitHub", href: site.github, external: true },
-    { label: "Snowy", href: site.snowy, external: true },
     {
       label: copy.footer.contact,
       href: `mailto:${site.email}`,

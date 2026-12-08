@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { CaseCta, CaseHero, CaseStack } from "@/components/case";
+import { CaseCta, CaseHero } from "@/components/case";
 import {
   BrowserFrame,
   ButtonLink,
@@ -9,7 +9,7 @@ import {
   TiltOnScroll,
 } from "@/components/ui";
 import { BookToWeb } from "@/components/projects/BookToWeb";
-import { ProductTour } from "@/components/projects/ProductTour";
+import { ShotGrid } from "@/components/projects/ShotGrid";
 import { domainOf, getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 
@@ -43,6 +43,7 @@ export function VcrView({ locale }: { locale: Locale }) {
   return (
     <main>
       <CaseHero
+        tint="#3c63c9"
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
@@ -99,13 +100,15 @@ export function VcrView({ locale }: { locale: Locale }) {
             }}
           />
         </div>
-        <ProductTour
-          label={domainOf(site.vcr)}
-          tools={copy.tools.items.map((tool) => ({
-            ...tool,
-            ...SHOTS[tool.key],
-          }))}
-        />
+        <div className="mt-12">
+          <ShotGrid
+            label={domainOf(site.vcr)}
+            shots={copy.tools.items.map((tool) => ({
+              ...tool,
+              ...SHOTS[tool.key],
+            }))}
+          />
+        </div>
       </Section>
 
       <Section className="section-band">
@@ -115,7 +118,11 @@ export function VcrView({ locale }: { locale: Locale }) {
             <li key={credit.role} className="vcr-credit">
               <p className="vcr-credit-who">
                 {credit.href ? (
-                  <a href={credit.href} target="_blank" rel="noopener noreferrer">
+                  <a
+                    href={credit.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     {credit.who}
                   </a>
                 ) : (
@@ -142,9 +149,7 @@ export function VcrView({ locale }: { locale: Locale }) {
         </ul>
       </Section>
 
-      <CaseStack title={copy.stack.title} groups={copy.stack.groups} />
-
-      <CaseCta locale={locale} />
+      <CaseCta locale={locale} tint="#3c63c9" />
     </main>
   );
 }

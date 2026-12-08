@@ -7,6 +7,7 @@ type PageHeroProps = {
   lead?: string;
   detail?: string;
   actions?: ReactNode;
+  visual?: ReactNode;
   children?: ReactNode;
 };
 
@@ -15,11 +16,21 @@ export function PageHero({
   lead,
   detail,
   actions,
+  visual,
   children,
 }: PageHeroProps) {
   return (
-    <section className="page-hero on-dark">
-      <Container>
+    <section
+      className={
+        visual ? "page-hero page-hero--sky on-dark" : "page-hero on-dark"
+      }
+    >
+      {visual ? (
+        <div className="page-hero-sky" aria-hidden>
+          {visual}
+        </div>
+      ) : null}
+      <Container className="page-hero-inner">
         <h1 className="page-hero-title rise rise-2">{title}</h1>
         {lead || detail ? (
           <div className="page-hero-copy rise rise-3">

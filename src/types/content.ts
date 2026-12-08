@@ -134,17 +134,11 @@ export type CaseFact = {
   value: string;
 };
 
-export type CaseStackGroup = {
-  label: string;
-  items: string[];
-};
-
 export type CaseIntro = {
   eyebrow: string;
   heading: string;
   lead: string;
   facts: CaseFact[];
-  stack: SectionCopy & { groups: CaseStackGroup[] };
 };
 
 export type Copy = {
@@ -191,7 +185,6 @@ export type Copy = {
       text: string;
       stack: string[];
     }[];
-    availability: string;
     clientsLabel: string;
     clientsNow: string;
     clientsOf: string;
@@ -203,11 +196,11 @@ export type Copy = {
   hero: {
     paths: {
       team: { question: string; label: string };
-      product: { question: string; label: string };
     };
     ctaPrimary: string;
     ctaSecondary: string;
     ctaContact: string;
+    proof: string;
     cycle: {
       label: string;
       state: string;
@@ -264,9 +257,15 @@ export type Copy = {
     principlesTitle: string;
     principles: TitledText[];
   };
+  process: {
+    title: string;
+    text: string;
+    steps: { title: string; text: string }[];
+  };
   snowyShowcase: {
     title: string;
     lead: string;
+    closing: string;
     ctaPrimary: string;
     ctaSecondary: string;
     imageAlt: string;
@@ -282,7 +281,6 @@ export type Copy = {
     snowy: string;
     experience: string;
     about: string;
-    blog: string;
     contact: string;
   };
   contactCta: {
@@ -348,9 +346,8 @@ export type Copy = {
       stepsTitle: string;
       stepsText: string;
       steps: TitledText[];
-      servicesTitle: string;
-      servicesText: string;
-      services: (TitledText & { route?: "seoService" })[];
+      seoNote: string;
+      review: { title: string; text: string; cta: string };
       clientsTitle: string;
       clientsText: string;
       clients: TitledText[];
@@ -374,9 +371,6 @@ export type Copy = {
       heading: string;
       lead: string;
       detail: string;
-      stackTitle: string;
-      stackText: string;
-      stack: { group: string; items: string }[];
       metrics: {
         value: number;
         suffix?: string;
@@ -509,22 +503,7 @@ export type Copy = {
           note: string;
         };
         features: TitledText[];
-        modules: {
-          eyebrow: string;
-          title: string;
-          text: string;
-          items: { title: string; text: string; image: string; alt: string }[];
-        };
         traction: SectionCopy;
-        build: SectionCopy;
-        architecture: {
-          layers: { tag: string; name: string; role: string }[];
-          stores: { tag: string; name: string; role: string }[];
-          servicesLabel: string;
-          services: string[];
-          servicesNote: string;
-        };
-        capabilities: Capability[];
         seo: SectionCopy & {
           sourcesTitle: string;
           sources: {
@@ -533,9 +512,10 @@ export type Copy = {
             aporta: string;
             campo: string;
           }[];
-          sourcesText: string;
         };
-        b2b: SectionCopy & { lines: (TitledText & { url?: string })[] };
+        models: SectionCopy & {
+          items: { key: string; name: string; text: string; alt: string }[];
+        };
         press: SectionCopy & {
           openDataLabel: string;
           openDataTag: string;
@@ -578,45 +558,8 @@ export type Copy = {
           items: TitledText[];
           shots: { image: string; title: string; alt: string }[];
         };
-        history: {
-          eyebrow: string;
-          title: string;
-          text: string;
-          milestones: {
-            at: number;
-            year: string;
-            title: string;
-            text?: string;
-            own?: boolean;
-          }[];
-        };
         metrics: Metric[];
-        responsibility: SectionCopy & { items: string[] };
-        content: SectionCopy & { items: string[] };
       };
-    blog: PageMeta & {
-      eyebrow: string;
-      heading: string;
-      lead: string;
-      latestLabel: string;
-      moreLabel: string;
-      readLabel: string;
-      minutesLabel: string;
-      backLabel: string;
-      tocLabel: string;
-      shareLabel: string;
-      commentLabel: string;
-      copyLinkLabel: string;
-      copyCodeLabel: string;
-      codeCopiedLabel: string;
-      copiedLabel: string;
-      closeLabel: string;
-      authorRole: string;
-      endTitle: string;
-      endText: string;
-      endCta: string;
-      feedLabel: string;
-    };
     eqx: PageMeta &
       CaseIntro & {
         detail: string;
@@ -629,15 +572,6 @@ export type Copy = {
             name: string;
             text: string;
             alt: string;
-          }[];
-        };
-        products: SectionCopy & {
-          items: {
-            name: string;
-            tech: string;
-            text: string;
-            href?: string;
-            hidden?: boolean;
           }[];
         };
         credits: SectionCopy & {
@@ -686,10 +620,21 @@ export type Copy = {
     steps: (TitledText & { image: string; imageAlt: string })[];
   };
   bigStat: {
-    eyebrow: string;
     value: number;
     label: string;
     support: Metric[];
+    link: string;
+  };
+  situations: {
+    title: string;
+    lead: string;
+    items: { title: string; text: string; example: string }[];
+  };
+  founder: {
+    title: string;
+    photoAlt: string;
+    paragraphs: string[];
+    cv: string;
   };
   enVivo: {
     eyebrow: string;

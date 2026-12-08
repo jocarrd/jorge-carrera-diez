@@ -1,17 +1,15 @@
 import Image from "next/image";
-import { CaseCta, CaseHero, CaseStack } from "@/components/case";
+import { CaseCta, CaseHero } from "@/components/case";
 import {
   BrowserFrame,
   ButtonLink,
   DeviceFrame,
   MetricCard,
   Rail,
-  Reveal,
   Section,
   SectionHeader,
   TiltOnScroll,
 } from "@/components/ui";
-import { Timeline } from "@/components/visual/Timeline";
 import { domainOf, getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 
@@ -38,6 +36,7 @@ export function LariojaMeteoView({ locale }: { locale: Locale }) {
   return (
     <main>
       <CaseHero
+        tint="#f0a02c"
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
@@ -130,56 +129,7 @@ export function LariojaMeteoView({ locale }: { locale: Locale }) {
         </div>
       </Section>
 
-      <Section>
-        <SectionHeader title={copy.history.title} text={copy.history.text} />
-        <div className="mt-14">
-          <Timeline milestones={copy.history.milestones} />
-        </div>
-      </Section>
-
-      <Section className="section-band">
-        <SectionHeader
-          title={copy.responsibility.title}
-          text={copy.responsibility.text}
-        />
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
-          {copy.responsibility.items.map((item, index) => (
-            <Reveal key={item} delay={index * 60}>
-              <div className="area h-full">
-                <p className="area-text mt-0">{item}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <SectionHeader
-            title={copy.content.title}
-            text={copy.content.text}
-            align="left"
-          />
-          <ul className="divide-y divide-[var(--line)] border-y border-[var(--line)]">
-            {copy.content.items.map((section) => (
-              <li
-                key={section}
-                className="py-4 text-base leading-relaxed text-[var(--muted)] sm:leading-7"
-              >
-                {section}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </Section>
-
-      <CaseStack
-        title={copy.stack.title}
-        text={copy.stack.text}
-        groups={copy.stack.groups}
-      />
-
-      <CaseCta locale={locale} />
+      <CaseCta locale={locale} tint="#f0a02c" />
     </main>
   );
 }

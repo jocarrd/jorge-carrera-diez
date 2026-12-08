@@ -1,17 +1,19 @@
-import { CountUp, Container, Reveal } from "@/components/ui";
+import { ArrowLink, CountUp, Container, Reveal } from "@/components/ui";
 import { DatoEnVivo } from "./DatoEnVivo";
+import { StarField } from "@/components/visual/CaseSky";
 import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
+import { routePath } from "@/i18n/routes";
 
 export function BigStat({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).bigStat;
 
   return (
-    <section className="section-dark border-t border-white/[0.08] py-20 sm:py-28 lg:py-32">
+    <section className="section-dark night-join py-20 sm:py-28 lg:py-32">
+      <StarField className="star-field" />
       <Container>
         <Reveal>
-          <p className="t-eyebrow">{copy.eyebrow}</p>
-          <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-16">
+          <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-12">
             <div>
               <p className="text-[3.5rem] font-light leading-none tracking-[-0.06em] text-white sm:text-[6rem] lg:text-[7.5rem]">
                 <CountUp to={copy.value} />
@@ -21,7 +23,7 @@ export function BigStat({ locale }: { locale: Locale }) {
               </p>
             </div>
 
-            <dl className="grid grid-cols-3 gap-5 sm:gap-8 lg:w-[32rem]">
+            <dl className="grid grid-cols-3 gap-5 sm:gap-8 lg:w-[26rem]">
               {copy.support.map((dato) => (
                 <div
                   key={dato.label}
@@ -39,6 +41,9 @@ export function BigStat({ locale }: { locale: Locale }) {
                 </div>
               ))}
             </dl>
+          </div>
+          <div className="mt-10">
+            <ArrowLink href={routePath(locale, "snowy")}>{copy.link}</ArrowLink>
           </div>
         </Reveal>
 

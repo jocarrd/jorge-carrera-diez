@@ -6,6 +6,7 @@ type SectionProps = {
   className?: string;
   id?: string;
   ritmo?: "normal" | "amplio";
+  backdrop?: ReactNode;
 };
 
 const RITMO = {
@@ -18,9 +19,14 @@ export function Section({
   className = "",
   id,
   ritmo = "normal",
+  backdrop,
 }: SectionProps) {
   return (
-    <section id={id} className={`${RITMO[ritmo]} ${className}`}>
+    <section
+      id={id}
+      className={`${RITMO[ritmo]} ${backdrop ? "has-backdrop" : ""} ${className}`}
+    >
+      {backdrop}
       <Container>{children}</Container>
     </section>
   );

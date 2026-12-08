@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { CaseCta, CaseHero } from "@/components/case";
+import { ShotGrid } from "@/components/projects/ShotGrid";
 import {
   BrowserFrame,
   ButtonLink,
@@ -10,14 +11,20 @@ import {
 } from "@/components/ui";
 import { RadarScrub } from "@/components/home/RadarScrub";
 import { StickyShowcase } from "@/components/home/StickyShowcase";
-import { ArchitectureStack } from "@/components/visual/ArchitectureStack";
-import { CapabilityRail } from "@/components/visual/CapabilityRail";
 import { SourceGrid } from "@/components/visual/SourceGrid";
 import { SpreadCone } from "@/components/visual/SpreadCone";
-import { SurfaceFolder } from "@/components/visual/SurfaceFolder";
-import { domainOf, getCopy, site } from "@/content";
+import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath } from "@/i18n/routes";
+
+const MODEL_SHOTS: Record<string, string> = {
+  maps: "mapas",
+  satellite: "satelite",
+  point: "punto",
+  vortex: "vortice",
+  airMasses: "masas",
+  teleconnections: "teleconexiones",
+};
 
 export function SnowyView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.snowy;
@@ -25,6 +32,7 @@ export function SnowyView({ locale }: { locale: Locale }) {
   return (
     <main>
       <CaseHero
+        tint="#3b7bff"
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
@@ -33,7 +41,10 @@ export function SnowyView({ locale }: { locale: Locale }) {
         actions={
           <>
             <ButtonLink href={site.snowy}>{copy.ctaPrimary}</ButtonLink>
-            <ButtonLink href={routePath(locale, "cv")} variant="secondary">
+            <ButtonLink
+              href={routePath(locale, "snowySeo")}
+              variant="secondary"
+            >
               {copy.ctaSecondary}
             </ButtonLink>
           </>
@@ -75,23 +86,33 @@ export function SnowyView({ locale }: { locale: Locale }) {
       <Section className="section-band">
         <SectionHeader title={copy.product.title} text={copy.product.text} />
         <div className="mt-12">
-          <CapabilityRail items={copy.features} label={copy.product.title} />
+          <div className="grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
+            {copy.features.map((item) => (
+              <div key={item.title} className="area">
+                <h3 className="area-title">{item.title}</h3>
+                <p className="area-text">{item.text}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </Section>
 
-      <section className="overflow-x-clip py-16 sm:py-24 lg:py-28">
-        <div className="mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <h2 className="t-section">{copy.modules.title}</h2>
-            <p className="mt-4 text-base leading-relaxed text-[var(--muted)] sm:mt-5 sm:leading-7">
-              {copy.modules.text}
-            </p>
-          </div>
-          <div className="mt-10">
-            <SurfaceFolder items={copy.modules.items} />
-          </div>
+      <Section>
+        <SectionHeader title={copy.models.title} text={copy.models.text} />
+        <div className="mt-12">
+          <ShotGrid
+            label={site.snowyDomain}
+            shots={copy.models.items.map((item) => ({
+              ...item,
+              src: `/images/snowy/modelos/${MODEL_SHOTS[item.key]}.webp`,
+              width: 1920,
+              height: 1200,
+            }))}
+          />
         </div>
-      </section>
+      </Section>
+
+      <RadarScrub locale={locale} />
 
       <Section>
         <SectionHeader title={copy.traction.title} text={copy.traction.text} />
@@ -107,93 +128,17 @@ export function SnowyView({ locale }: { locale: Locale }) {
         </div>
       </Section>
 
-      <Section className="section-band">
-        <SectionHeader title={copy.build.title} text={copy.build.text} />
-        <div className="mt-10">
-          <ArchitectureStack
-            layers={copy.architecture.layers}
-            stores={copy.architecture.stores}
-            servicesLabel={copy.architecture.servicesLabel}
-            services={copy.architecture.services}
-            servicesNote={copy.architecture.servicesNote}
-          />
-        </div>
-
-        <div className="mt-10 grid gap-x-10 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
-          {copy.stack.groups.map((group) => (
-            <div key={group.label}>
-              <p className="label-ed text-[var(--muted)]">
-                {group.label}
-              </p>
-              <p className="mt-2 text-base leading-[1.6] text-[var(--foreground)]">
-                {group.items.join(", ")}
-              </p>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-12 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
-          {copy.capabilities.map((item) => (
-            <div key={item.title} className="area">
-              <h2 className="area-title">{item.title}</h2>
-              <p className="area-text">{item.text}</p>
-            </div>
-          ))}
-        </div>
-      </Section>
-
-      <Section className="section-band">
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <SectionHeader
-            title={copy.seo.title}
-            text={copy.seo.text}
-            align="left"
-          />
-          <div>
-            <h2 className="t-card">{copy.seo.sourcesTitle}</h2>
-            <SourceGrid sources={copy.seo.sources} className="mt-6" />
-            <p className="mt-6 text-base leading-[1.6] text-[var(--muted)]">
-              {copy.seo.sourcesText}
-            </p>
-          </div>
-        </div>
-      </Section>
-
-      <Section className="section-band">
-        <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr]">
-          <SectionHeader
-            title={copy.b2b.title}
-            text={copy.b2b.text}
-            align="left"
-          />
-          <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-1 lg:gap-y-7">
-            {copy.b2b.lines.map((line) => (
-              <div key={line.title} className="area">
-                <h2 className="area-title">{line.title}</h2>
-                <p className="area-text">{line.text}</p>
-                {line.url ? (
-                  <a
-                    href={line.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="area-link"
-                  >
-                    {domainOf(line.url)}
-                    <span aria-hidden className="ml-1">
-                      &rsaquo;
-                    </span>
-                  </a>
-                ) : null}
-              </div>
-            ))}
-          </div>
-        </div>
-      </Section>
-
-      <RadarScrub locale={locale} />
       <StickyShowcase locale={locale} />
 
       <Section>
+        <SectionHeader title={copy.seo.title} text={copy.seo.text} />
+        <div className="mt-10">
+          <h3 className="t-card">{copy.seo.sourcesTitle}</h3>
+          <SourceGrid sources={copy.seo.sources} className="mt-6" />
+        </div>
+      </Section>
+
+      <Section className="section-band">
         <SectionHeader title={copy.press.title} text={copy.press.text} />
         <div className="mt-10 grid gap-5 lg:grid-cols-2">
           {copy.press.proof.map((item) => {
@@ -285,7 +230,7 @@ export function SnowyView({ locale }: { locale: Locale }) {
         </div>
       </Section>
 
-      <CaseCta locale={locale} />
+      <CaseCta locale={locale} tint="#3b7bff" />
     </main>
   );
 }

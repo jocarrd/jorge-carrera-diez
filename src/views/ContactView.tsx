@@ -28,10 +28,6 @@ export function ContactView({ locale }: { locale: Locale }) {
 
       <section className="contact-ed on-dark">
         <Container>
-          <p className="hero-ed-badge rise rise-1">
-            <span aria-hidden className="hero-ed-dot" />
-            {content.profile.availability}
-          </p>
           <h1 className="contact-ed-title rise rise-2">
             <span
               className="cta-ed-fill"
