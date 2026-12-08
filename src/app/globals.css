@@ -27,6 +27,9 @@
   --ink-dark-muted: #a0a0a0;
 
   --sky-card: #0b0b0c;
+  --edge-lit:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.07);
   --sky-card-edge: #1d1d1f;
   --sky-card-text: #f4f4f5;
   --sky-card-muted: #b9b9bd;
@@ -190,6 +193,9 @@ a {
 
   color: var(--on-dark);
   isolation: isolate;
+  box-shadow:
+    var(--edge-lit),
+    0 30px 60px -36px rgba(0, 0, 0, 0.55);
   transition: transform var(--dur-media) var(--ease);
 }
 
@@ -866,6 +872,9 @@ a {
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-card-lg);
+  box-shadow:
+    var(--edge-lit),
+    0 40px 80px -48px rgba(0, 0, 0, 0.6);
   padding: 2.5rem 1.75rem;
 }
 
@@ -3186,7 +3195,7 @@ a {
 }
 
 .hero-ed {
-  background: var(--ink-dark);
+  background-color: var(--ink-dark);
   color: var(--on-dark);
   overflow: hidden;
 }
@@ -3514,8 +3523,29 @@ a {
   }
 }
 
+.page-hero,
+.hero-ed,
+.contact-ed {
+  background-image:
+    radial-gradient(
+      60% 140px at 50% 100%,
+      rgba(212, 255, 58, 0.07),
+      transparent 72%
+    ),
+    radial-gradient(
+      90% 60% at 50% 0%,
+      rgba(255, 255, 255, 0.035),
+      transparent 70%
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='18' cy='26' r='.8' opacity='.45'/%3E%3Ccircle cx='112' cy='14' r='.6' opacity='.3'/%3E%3Ccircle cx='206' cy='58' r='1' opacity='.5'/%3E%3Ccircle cx='70' cy='104' r='.6' opacity='.25'/%3E%3Ccircle cx='168' cy='142' r='.7' opacity='.35'/%3E%3Ccircle cx='30' cy='190' r='.6' opacity='.3'/%3E%3Ccircle cx='236' cy='212' r='.6' opacity='.25'/%3E%3Ccircle cx='128' cy='238' r='.9' opacity='.4'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:
+    100% 100%,
+    100% 100%,
+    260px 260px;
+}
+
 .page-hero {
-  background: var(--ink-dark);
+  background-color: var(--ink-dark);
   color: var(--on-dark);
   padding: 3rem 0 3.5rem;
 }
@@ -3635,7 +3665,7 @@ a {
 }
 
 .contact-ed {
-  background: var(--ink-dark);
+  background-color: var(--ink-dark);
   color: var(--on-dark);
   padding: 2.5rem 0 3rem;
 }
@@ -3719,7 +3749,7 @@ a {
   background: #0b0d10;
   color: #f2f4f7;
   box-shadow:
-    0 0 0 1px rgba(255, 255, 255, 0.1),
+    var(--edge-lit),
     0 30px 60px -30px rgba(0, 0, 0, 0.8);
   transition:
     transform 0.4s var(--ease),
@@ -4241,17 +4271,26 @@ a {
   }
 
   .svc-steps::before {
-    top: 0.45rem;
+    top: calc(0.45rem - 7px);
     right: 0;
     bottom: auto;
     left: 0;
     width: auto;
-    height: 2px;
-    background: linear-gradient(
-      90deg,
-      var(--accent),
-      color-mix(in srgb, var(--accent) 15%, transparent)
-    );
+    height: 9px;
+    background:
+      linear-gradient(
+          90deg,
+          var(--accent),
+          color-mix(in srgb, var(--accent) 15%, transparent)
+        )
+        bottom / 100% 2px no-repeat,
+      repeating-linear-gradient(
+          90deg,
+          color-mix(in srgb, var(--accent) 55%, transparent) 0 1px,
+          transparent 1px 16px
+        )
+        bottom / 100% 7px no-repeat;
+    mask-image: linear-gradient(90deg, #000 70%, transparent);
   }
 
   .svc-step-dot {
@@ -4275,7 +4314,9 @@ a {
   border-radius: 1.5rem;
   padding: 1.5rem;
   background: var(--ink-dark-panel);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+  box-shadow:
+    var(--edge-lit),
+    0 30px 60px -36px rgba(0, 0, 0, 0.7);
 }
 
 @media (min-width: 1024px) {
@@ -5176,18 +5217,28 @@ a {
   }
 
   .process-ed-steps::before {
-    top: 0.32rem;
+    top: calc(0.32rem - 8px);
     right: 0;
     bottom: auto;
     left: 0;
     width: auto;
-    height: 1px;
-    background: linear-gradient(
-      90deg,
-      rgb(255 255 255 / 0.28),
-      rgb(255 255 255 / 0.18) 80%,
-      transparent
-    );
+    height: 9px;
+    background:
+      linear-gradient(rgb(255 255 255 / 0.28), rgb(255 255 255 / 0.28)) bottom /
+        100% 1px no-repeat,
+      repeating-linear-gradient(
+          90deg,
+          rgb(255 255 255 / 0.3) 0 1px,
+          transparent 1px 64px
+        )
+        bottom / 100% 9px no-repeat,
+      repeating-linear-gradient(
+          90deg,
+          rgb(255 255 255 / 0.16) 0 1px,
+          transparent 1px 16px
+        )
+        bottom / 100% 5px no-repeat;
+    mask-image: linear-gradient(90deg, #000 78%, transparent);
   }
 
   .process-ed-node {
@@ -5950,7 +6001,33 @@ a {
   align-content: start;
 }
 
+.founder-frame {
+  position: relative;
+  width: fit-content;
+}
+
+.founder-frame::after {
+  --c: color-mix(in srgb, var(--foreground) 40%, transparent);
+  --l: 14px;
+  position: absolute;
+  inset: -10px;
+  background:
+    linear-gradient(var(--c), var(--c)) top left / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) top left / 1px var(--l),
+    linear-gradient(var(--c), var(--c)) top right / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) top right / 1px var(--l),
+    linear-gradient(var(--c), var(--c)) bottom left / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) bottom left / 1px var(--l),
+    linear-gradient(var(--c), var(--c)) bottom right / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) bottom right / 1px var(--l);
+  background-repeat: no-repeat;
+  pointer-events: none;
+  content: "";
+}
+
 .founder-photo {
+  display: block;
+  box-shadow: 0 30px 60px -34px rgba(0, 0, 0, 0.55);
   width: 14rem;
   height: auto;
   border-radius: 20px;
