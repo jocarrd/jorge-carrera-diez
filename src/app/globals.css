@@ -3534,6 +3534,12 @@ a {
   mask-image: linear-gradient(#000 0%, #000 55%, transparent 92%);
 }
 
+@media (min-width: 640px) {
+  .hero-telemetry {
+    height: 230px;
+  }
+}
+
 .hero-sky-horizon {
   position: absolute;
   right: 0;
@@ -3600,6 +3606,117 @@ a {
   content: "";
 }
 
+.hero-telemetry {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  overflow: visible;
+}
+
+.hero-telemetry-grid line {
+  stroke: rgba(255, 255, 255, 0.05);
+}
+
+.hero-telemetry-grid {
+  mask-image: linear-gradient(transparent, #000 60%);
+}
+
+.hero-telemetry-area {
+  fill: url(#hero-telemetry-area);
+}
+
+.hero-telemetry-line,
+.hero-telemetry-glow {
+  fill: none;
+  stroke: url(#hero-telemetry-line);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hero-telemetry-line {
+  stroke-width: 2;
+}
+
+.hero-telemetry-glow {
+  stroke-width: 7;
+  opacity: 0.45;
+  filter: blur(5px);
+}
+
+.hero-telemetry-late circle {
+  fill: #d4ff3a;
+}
+
+.hero-telemetry-drop {
+  stroke: rgba(212, 255, 58, 0.45);
+  stroke-dasharray: 3 5;
+}
+
+.hero-telemetry-pulse {
+  opacity: 0.18;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.hero-telemetry-late .hero-telemetry-live {
+  fill: #fff;
+  filter: drop-shadow(0 0 6px #d4ff3a);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-telemetry-line,
+  .hero-telemetry-glow {
+    stroke-dasharray: 1;
+    animation: hero-draw 2.4s var(--ease) 0.3s both;
+  }
+
+  .hero-telemetry-late {
+    animation: hero-fade 0.8s var(--ease) 2s both;
+  }
+
+  .hero-telemetry-pulse {
+    animation: hero-pulse 2s ease-out 2.4s infinite;
+  }
+}
+
+@keyframes hero-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes hero-pulse {
+  from {
+    opacity: 0.4;
+    transform: scale(0.4);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(1.8);
+  }
+}
+
+.hero-radar {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
 .page-hero,
 .hero-ed,
 .contact-ed {
@@ -3614,8 +3731,8 @@ a {
 }
 
 .page-hero-title {
-  background: linear-gradient(180deg, #fff 40%, rgba(255, 255, 255, 0.7))
-    0 0.04em / 100% 0.98em repeat-y;
+  background: linear-gradient(180deg, #fff 40%, rgba(255, 255, 255, 0.7)) 0
+    0.04em / 100% 0.98em repeat-y;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -3625,7 +3742,7 @@ a {
   overflow: hidden;
   background-color: var(--ink-dark);
   color: var(--on-dark);
-  padding: 3.5rem 0 4.5rem;
+  padding: 3.5rem 0 9rem;
 }
 
 .page-hero-title {
@@ -3698,7 +3815,7 @@ a {
 
 @media (min-width: 640px) {
   .page-hero {
-    padding: 5.5rem 0 7rem;
+    padding: 5.5rem 0 13rem;
   }
 
   .page-hero-lead {

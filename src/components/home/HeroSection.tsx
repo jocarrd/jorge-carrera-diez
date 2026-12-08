@@ -58,7 +58,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
   return (
     <>
       <section className="hero-ed on-dark">
-        <HeroSky horizon={false} />
+        <HeroSky art="none" />
         <Container className="hero-ed-inner">
           <div className="hero-ed-grid">
             <div className="hero-ed-copy rise rise-1">

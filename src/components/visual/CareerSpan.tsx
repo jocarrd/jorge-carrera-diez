@@ -67,10 +67,16 @@ export function CareerSpan({
           const empresa = group[0].company.replace(/ \(.*\)$/, "");
           const clientes = group
             .map((item) => item.client?.split(",")[0])
-            .filter((client): client is string => Boolean(client) && client !== group[0].company);
+            .filter(
+              (client): client is string =>
+                Boolean(client) && client !== group[0].company,
+            );
 
           return (
-            <li key={`${group[0].company}-${group[0].start}`} className="span-row">
+            <li
+              key={`${group[0].company}-${group[0].start}`}
+              className="span-row"
+            >
               <span
                 className={`span-bar ${enCurso ? "is-live" : ""}`}
                 style={{ left: `${izquierda}%`, width: `${ancho}%` }}
@@ -83,7 +89,9 @@ export function CareerSpan({
                           key={item.start}
                           aria-hidden
                           className="span-cut"
-                          style={{ left: `${((acaba - corte) / (acaba - ini)) * 100}%` }}
+                          style={{
+                            left: `${((acaba - corte) / (acaba - ini)) * 100}%`,
+                          }}
                         />
                       );
                     })

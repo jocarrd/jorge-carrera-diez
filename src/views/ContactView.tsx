@@ -28,7 +28,7 @@ export function ContactView({ locale }: { locale: Locale }) {
       <JsonLd data={contactPageJsonLd(locale)} />
 
       <section className="contact-ed on-dark">
-        <HeroSky />
+        <HeroSky art="radar" />
         <Container>
           <h1 className="page-hero-title rise rise-2">{copy.title}</h1>
 
