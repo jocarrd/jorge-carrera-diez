@@ -20,10 +20,7 @@ export function Section({
   ritmo = "normal",
 }: SectionProps) {
   return (
-    <section
-      id={id}
-      className={`${RITMO[ritmo]} ${className}`}
-    >
+    <section id={id} className={`${RITMO[ritmo]} ${className}`}>
       <Container>{children}</Container>
     </section>
   );

@@ -5,6 +5,7 @@ import { HeroShowcase } from "@/components/home/HeroShowcase";
 import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath } from "@/i18n/routes";
+import { HeroSky } from "@/components/visual/HeroSky";
 
 const PROOF_LOGOS = [
   {
@@ -57,6 +58,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
   return (
     <>
       <section className="hero-ed on-dark">
+        <HeroSky horizon={false} />
         <Container className="hero-ed-inner">
           <div className="hero-ed-grid">
             <div className="hero-ed-copy rise rise-1">
