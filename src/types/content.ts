@@ -346,7 +346,6 @@ export type Copy = {
       stepsTitle: string;
       stepsText: string;
       steps: TitledText[];
-      seoNote: string;
       review: { title: string; text: string; cta: string };
       clientsTitle: string;
       clientsText: string;
@@ -379,7 +378,6 @@ export type Copy = {
       }[];
       ctaCall: string;
       ctaCase: string;
-      caseLink: string;
       chart: ChartCopy;
       productionTitle: string;
       productionText: string;
@@ -628,7 +626,14 @@ export type Copy = {
   situations: {
     title: string;
     lead: string;
-    items: { title: string; text: string; example: string }[];
+    items: {
+      title: string;
+      text: string;
+      example: string;
+      route: RouteKey;
+      hash?: string;
+      sky: "growth" | "trails" | "signals" | "radar";
+    }[];
   };
   founder: {
     title: string;
