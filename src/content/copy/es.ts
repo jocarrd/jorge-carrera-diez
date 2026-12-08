@@ -481,6 +481,10 @@ export const es: Copy = {
     cta: "Pedir una llamada",
   },
   footer: {
+    casesLabel: "Casos",
+    pagesLabel: "Páginas",
+    profilesLabel: "Perfiles",
+    rights: "Todos los derechos reservados.",
     tagline: "Productos tecnológicos, de la primera versión a producción.",
     contact: "Contacto",
   },
@@ -870,8 +874,6 @@ export const es: Copy = {
           text: "Lo que haría, cada cuánto verás avances y la cuota mensual, antes de empezar.",
         },
       ],
-      seoNote:
-        "El SEO técnico y la búsqueda con IA van incluidos en los tres casos. También lo hago como encargo aparte.",
       review: {
         title: "Empezar por una revisión técnica",
         text: "Si el producto ya existe, puedo empezar por una revisión cerrada: miro el código, la infraestructura y el SEO, y te entrego por escrito qué está bien, qué es urgente y qué haría primero. Después decides si seguimos con la cuota mensual.",
@@ -929,7 +931,6 @@ export const es: Copy = {
         "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. Hoy llevo Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
       ctaCall: "Pedir una llamada",
       ctaCase: "Ver el caso SEO de Snowy",
-      caseLink: "Ver el servicio de SEO técnico",
       chart: {
         title: "Clics diarios desde Google en Snowy",
         ariaLabel:
@@ -1986,23 +1987,37 @@ export const es: Copy = {
   },
   situations: {
     title: "En qué puedo ayudarte",
-    lead: "Trabajo con empresas y fundaciones que tienen o quieren lanzar un producto digital y no tienen un responsable técnico propio. Suelen llamarme en uno de estos tres momentos.",
+    lead: "Trabajo con empresas y fundaciones que tienen o quieren lanzar un producto digital y no tienen un responsable técnico propio. Suelen llamarme en uno de estos momentos.",
     items: [
       {
         title: "Tienes una idea y necesitas la primera versión",
         text: "Decidimos juntos qué entra en la primera versión, la construyo y la publico con el despliegue, la analítica y el SEO preparados desde el primer día.",
-        example: "Así nacieron Snowy y la app de La Rioja Meteo.",
+        example: "Así nacieron Snowy y la app de La Rioja Meteo",
+        route: "snowy",
+        sky: "growth",
       },
       {
         title: "Tienes un producto en marcha y nadie técnico a cargo",
         text: "Me hago cargo de la parte técnica: resuelvo lo urgente, ordeno lo que frena el producto y sigo a cargo cada mes, con avances que puedes ver.",
         example:
-          "Así llevo los productos digitales del Elite Quality Index y del Value Creation Rating.",
+          "Así llevo los productos digitales del Elite Quality Index y del Value Creation Rating",
+        route: "eqx",
+        sky: "trails",
       },
       {
         title: "Quieres aprovechar la IA en tu producto o en tu equipo",
         text: "Integro agentes de IA en las tareas donde ahorran horas, con revisión y pruebas antes de que nada llegue a producción. Tu equipo se queda con el método.",
-        example: "Así desarrollo cada día mis propios productos.",
+        example: "Así desarrollo cada día mis propios productos",
+        route: "experience",
+        hash: "#ia",
+        sky: "signals",
+      },
+      {
+        title: "Quieres que te encuentren en Google y en la IA",
+        text: "Reviso el SEO técnico de tu web y la dejo lista para Google y para los buscadores con IA. Va incluido en los otros tres casos y también lo hago como encargo aparte.",
+        example: "Ver el servicio de SEO técnico",
+        route: "seoService",
+        sky: "radar",
       },
     ],
   },
@@ -2010,8 +2025,14 @@ export const es: Copy = {
     title: "Quién está detrás",
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
-      "Soy Jorge Carrera Diez, ingeniero informático por la Universidad de La Rioja y colegiado. Llevo más de cinco años construyendo software en producción, y he liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
-      "Hoy soy el responsable técnico de los productos digitales del Elite Quality Index y del Value Creation Rating. Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
+      {
+        lead: "Soy Jorge Carrera Diez, ingeniero informático por la Universidad de La Rioja y colegiado.",
+        text: "Llevo más de cinco años construyendo software en producción, y he liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
+      },
+      {
+        lead: "Hoy soy el responsable técnico de los productos digitales del Elite Quality Index y del Value Creation Rating.",
+        text: "Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
+      },
     ],
     cv: "Ver CV",
   },

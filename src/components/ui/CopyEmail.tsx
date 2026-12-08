@@ -20,7 +20,7 @@ export function CopyEmail({ email, label }: { email: string; label: string }) {
       type="button"
       onClick={copy}
       aria-label={`${label}: ${email}`}
-      className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[var(--line-strong)] px-5 text-[15px] text-[var(--foreground)] transition-colors hover:bg-[var(--panel)]"
+      className="boton boton-contorno"
     >
       <span>{copied ? label : email}</span>
       <svg
@@ -33,7 +33,7 @@ export function CopyEmail({ email, label }: { email: string; label: string }) {
         strokeLinecap="round"
         strokeLinejoin="round"
         aria-hidden
-        className="shrink-0 text-[var(--muted)]"
+        className="shrink-0 opacity-60"
       >
         {copied ? (
           <path d="M20 6 9 17l-5-5" />

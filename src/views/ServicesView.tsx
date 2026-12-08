@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { JsonLd } from "@/components/JsonLd";
 import { ProductionStrip } from "@/components/services/ProductionStrip";
@@ -45,21 +44,7 @@ export function ServicesView({ locale }: { locale: Locale }) {
         <ServiceStats locale={locale} />
       </PageHero>
 
-      <SituationsSection
-        locale={locale}
-        className="section-band"
-        footer={
-          <p className="svc-note">
-            {contact.seoNote}{" "}
-            <Link href={routePath(locale, "seoService")} className="area-link">
-              {page.caseLink}
-              <span aria-hidden className="ml-1">
-                &rsaquo;
-              </span>
-            </Link>
-          </p>
-        }
-      />
+      <SituationsSection locale={locale} className="section-band" />
 
       <Section>
         <SectionHeader

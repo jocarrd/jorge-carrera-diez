@@ -1,5 +1,7 @@
 import type { RouteKey } from "@/i18n/routes";
 
+export type SkyKind = "growth" | "trails" | "signals" | "radar";
+
 export type ExperienceItem = {
   company: string;
   role: string;
@@ -291,6 +293,10 @@ export type Copy = {
     cta: string;
   };
   footer: {
+    casesLabel: string;
+    pagesLabel: string;
+    profilesLabel: string;
+    rights: string;
     tagline: string;
     contact: string;
   };
@@ -346,7 +352,6 @@ export type Copy = {
       stepsTitle: string;
       stepsText: string;
       steps: TitledText[];
-      seoNote: string;
       review: { title: string; text: string; cta: string };
       clientsTitle: string;
       clientsText: string;
@@ -379,7 +384,6 @@ export type Copy = {
       }[];
       ctaCall: string;
       ctaCase: string;
-      caseLink: string;
       chart: ChartCopy;
       productionTitle: string;
       productionText: string;
@@ -628,12 +632,19 @@ export type Copy = {
   situations: {
     title: string;
     lead: string;
-    items: { title: string; text: string; example: string }[];
+    items: {
+      title: string;
+      text: string;
+      example: string;
+      route: RouteKey;
+      hash?: string;
+      sky: SkyKind;
+    }[];
   };
   founder: {
     title: string;
     photoAlt: string;
-    paragraphs: string[];
+    paragraphs: { lead: string; text: string }[];
     cv: string;
   };
   enVivo: {

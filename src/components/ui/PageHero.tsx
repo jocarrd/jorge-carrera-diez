@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { HeroSky } from "@/components/visual/HeroSky";
 import { Container } from "./Container";
 
 type PageHeroProps = {
@@ -29,7 +30,9 @@ export function PageHero({
         <div className="page-hero-sky" aria-hidden>
           {visual}
         </div>
-      ) : null}
+      ) : (
+        <HeroSky />
+      )}
       <Container className="page-hero-inner">
         <h1 className="page-hero-title rise rise-2">{title}</h1>
         {lead || detail ? (

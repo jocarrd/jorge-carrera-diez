@@ -8,6 +8,7 @@ import {
   SectionHeader,
 } from "@/components/ui";
 import { TerminalCta } from "@/components/home/TerminalCta";
+import { HeroSky } from "@/components/visual/HeroSky";
 import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath } from "@/i18n/routes";
@@ -27,15 +28,9 @@ export function ContactView({ locale }: { locale: Locale }) {
       <JsonLd data={contactPageJsonLd(locale)} />
 
       <section className="contact-ed on-dark">
+        <HeroSky art="radar" />
         <Container>
-          <h1 className="contact-ed-title rise rise-2">
-            <span
-              className="cta-ed-fill"
-              style={{ backgroundImage: "url(/images/textura-lima.webp)" }}
-            >
-              {copy.title}
-            </span>
-          </h1>
+          <h1 className="page-hero-title rise rise-2">{copy.title}</h1>
 
           <div className="contact-ed-grid rise rise-3">
             <div>

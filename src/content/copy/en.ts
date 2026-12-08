@@ -486,6 +486,10 @@ export const en: Copy = {
     cta: "Book a call",
   },
   footer: {
+    casesLabel: "Cases",
+    pagesLabel: "Pages",
+    profilesLabel: "Profiles",
+    rights: "All rights reserved.",
     tagline: "Technology products, from the first version to production.",
     contact: "Contact",
   },
@@ -875,8 +879,6 @@ export const en: Copy = {
           text: "What I would do, how often you will see progress and the monthly fee, before we start.",
         },
       ],
-      seoNote:
-        "Technical SEO and AI search are included in all three. I also take it on as a separate job.",
       review: {
         title: "Start with a technical review",
         text: "If the product already exists, I can start with a fixed-scope review: I look at the code, the infrastructure and the SEO, and give you in writing what is fine, what is urgent and what I would do first. Then you decide whether we continue with the monthly fee.",
@@ -934,7 +936,6 @@ export const en: Copy = {
         "Five years on production systems for Inditex, Openbank and VidaCaixa. Today I run Snowy, which gathered 16.8 million impressions and 257,000 clicks from Google in three months, La Rioja Meteo and the digital products of the Elite Quality Index and the Value Creation Rating.",
       ctaCall: "Book a call",
       ctaCase: "Read the Snowy SEO case",
-      caseLink: "See the technical SEO service",
       chart: {
         title: "Daily clicks from Google on Snowy",
         ariaLabel:
@@ -1980,23 +1981,37 @@ export const en: Copy = {
   },
   situations: {
     title: "How I can help",
-    lead: "I work with companies and foundations that have, or want to launch, a digital product and have no technical lead of their own. They usually call me at one of these three moments.",
+    lead: "I work with companies and foundations that have, or want to launch, a digital product and have no technical lead of their own. They usually call me at one of these moments.",
     items: [
       {
         title: "You have an idea and need the first version",
         text: "We decide together what goes into the first version, I build it and launch it with deployment, analytics and SEO in place from day one.",
-        example: "That is how Snowy and the La Rioja Meteo app started.",
+        example: "That is how Snowy and the La Rioja Meteo app started",
+        route: "snowy",
+        sky: "growth",
       },
       {
         title: "You have a live product and nobody technical in charge",
         text: "I take over the technical side: I fix what is urgent, sort out what slows the product down and stay in charge every month, with progress you can see.",
         example:
-          "That is how I run the digital products of the Elite Quality Index and the Value Creation Rating.",
+          "That is how I run the digital products of the Elite Quality Index and the Value Creation Rating",
+        route: "eqx",
+        sky: "trails",
       },
       {
         title: "You want to use AI in your product or your team",
         text: "I bring AI agents into the tasks where they save hours, with review and tests before anything reaches production. Your team keeps the method.",
-        example: "It is how I build my own products every day.",
+        example: "It is how I build my own products every day",
+        route: "experience",
+        hash: "#ia",
+        sky: "signals",
+      },
+      {
+        title: "You want to be found on Google and in AI search",
+        text: "I review your site's technical SEO and get it ready for Google and for AI search engines. It is included in the other three and I also take it on as a separate job.",
+        example: "See the technical SEO service",
+        route: "seoService",
+        sky: "radar",
       },
     ],
   },
@@ -2004,8 +2019,14 @@ export const en: Copy = {
     title: "Who is behind it",
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
-      "I am Jorge Carrera Diez, a chartered computer engineer from the University of La Rioja. I have spent more than five years building software in production, and I have led the technical side of projects for Inditex, Openbank and VidaCaixa.",
-      "Today I am the technical lead for the digital products of the Elite Quality Index and the Value Creation Rating. I work directly with each client: the person you talk to is the one who decides and builds.",
+      {
+        lead: "I am Jorge Carrera Diez, a chartered computer engineer from the University of La Rioja.",
+        text: "I have spent more than five years building software in production, and I have led the technical side of projects for Inditex, Openbank and VidaCaixa.",
+      },
+      {
+        lead: "Today I am the technical lead for the digital products of the Elite Quality Index and the Value Creation Rating.",
+        text: "I work directly with each client: the person you talk to is the one who decides and builds.",
+      },
     ],
     cv: "See CV",
   },
