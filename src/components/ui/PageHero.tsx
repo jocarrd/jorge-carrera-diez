@@ -1,5 +1,4 @@
-import type { ReactNode } from "react";
-import { HeroSky } from "@/components/visual/HeroSky";
+import type { CSSProperties, ReactNode } from "react";
 import { Container } from "./Container";
 
 type PageHeroProps = {
@@ -8,7 +7,7 @@ type PageHeroProps = {
   lead?: string;
   detail?: string;
   actions?: ReactNode;
-  visual?: ReactNode;
+  tint?: string;
   children?: ReactNode;
 };
 
@@ -17,22 +16,16 @@ export function PageHero({
   lead,
   detail,
   actions,
-  visual,
+  tint,
   children,
 }: PageHeroProps) {
   return (
     <section
       className={
-        visual ? "page-hero page-hero--sky on-dark" : "page-hero on-dark"
+        tint ? "page-hero page-hero--case on-dark" : "page-hero on-dark"
       }
+      style={tint ? ({ "--case-tint": tint } as CSSProperties) : undefined}
     >
-      {visual ? (
-        <div className="page-hero-sky" aria-hidden>
-          {visual}
-        </div>
-      ) : (
-        <HeroSky />
-      )}
       <Container className="page-hero-inner">
         <h1 className="page-hero-title rise rise-2">{title}</h1>
         {lead || detail ? (

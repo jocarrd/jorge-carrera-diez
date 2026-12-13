@@ -3,12 +3,10 @@ import { BookingLink } from "@/components/contact/BookingLink";
 import { JsonLd } from "@/components/JsonLd";
 import { ProductionStrip } from "@/components/services/ProductionStrip";
 import { SituationsSection } from "@/components/home/SituationsSection";
-import { ServiceStats } from "@/components/services/ServiceStats";
 import {
   ButtonLink,
   Container,
   PageHero,
-  RevealChildren,
   Section,
   SectionHeader,
 } from "@/components/ui";
@@ -45,9 +43,7 @@ export function ServicesView({ locale }: { locale: Locale }) {
             </ButtonLink>
           </>
         }
-      >
-        <ServiceStats locale={locale} />
-      </PageHero>
+      />
 
       <SituationsSection locale={locale} className="section-band" />
 
@@ -64,16 +60,6 @@ export function ServicesView({ locale }: { locale: Locale }) {
       </Section>
 
       <Section className="section-band">
-        <SectionHeader title={contact.stepsTitle} text={contact.stepsText} />
-        <RevealChildren as="ol" className="svc-steps">
-          {contact.steps.map((step) => (
-            <li key={step.title} className="svc-step">
-              <span aria-hidden className="svc-step-dot" />
-              <h3 className="svc-step-title">{step.title}</h3>
-              <p className="svc-step-text">{step.text}</p>
-            </li>
-          ))}
-        </RevealChildren>
         <div className="svc-review">
           <div>
             <h3 className="svc-review-title">{contact.review.title}</h3>
@@ -88,15 +74,11 @@ export function ServicesView({ locale }: { locale: Locale }) {
         </div>
       </Section>
 
-      <section id="llamada" className="svc-contact on-dark scroll-mt-20">
+      <section id="llamada" className="closing scroll-mt-20">
         <Container>
-          <div className="svc-contact-grid">
-            <div>
-              <SectionHeader title={page.formTitle} text={page.formText} />
-            </div>
-            <div className="svc-contact-card">
-              <BookingCard locale={locale} />
-            </div>
+          <div className="closing-grid">
+            <h2 className="closing-title">{page.formTitle}</h2>
+            <BookingCard locale={locale} />
           </div>
         </Container>
       </section>

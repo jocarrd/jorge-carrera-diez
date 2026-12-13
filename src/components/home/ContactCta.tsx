@@ -1,4 +1,4 @@
-import { HorizonCta } from "@/components/home/HorizonCta";
+import { ClosingCta } from "@/components/home/ClosingCta";
 import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
 
@@ -7,7 +7,7 @@ export function ContactCta({ locale }: { locale: Locale }) {
   const cta = copy.contactCta;
 
   return (
-    <HorizonCta
+    <ClosingCta
       id="contacto"
       title={cta.title}
       text={cta.text}
@@ -17,7 +17,6 @@ export function ContactCta({ locale }: { locale: Locale }) {
         newTabLabel: copy.booking.newTab,
       }}
       emailLabel={copy.footer.contact}
-      showLinks
     />
   );
 }

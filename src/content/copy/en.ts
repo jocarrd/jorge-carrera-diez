@@ -6,7 +6,7 @@ export const en: Copy = {
     siteTitle:
       "Jorge Carrera Diez, software engineer: I build technology products and keep them running in production",
     description:
-      "I take care of the technical side of digital products, from the first version to maintenance. I run Snowy, La Rioja Meteo and the digital products of the Elite Quality Index and the Value Creation Rating.",
+      "I take care of the technical side of digital products, from the first version to maintenance. Case studies: Snowy, La Rioja Meteo, Elite Quality Index and Value Creation Rating.",
     location: "Logroño, La Rioja, Spain",
     jobTitle: "Forward Deployed Engineer and full stack engineer",
     universityLabel: "University of La Rioja",
@@ -194,23 +194,6 @@ export const en: Copy = {
     homeTitle: "I currently work as a Forward Deployed Engineer at Lumyna.",
     homeText:
       "Since November 2026 I build software for Lumyna's clients and for its own products. It is the same work I do for my own clients: I start with the people who will use it and stay until it works in production.",
-    fronts: [
-      {
-        label: "client",
-        title: "With the client",
-        text: "I sit down with their team to understand how they work and turn that process into requirements.",
-      },
-      {
-        label: "delivery",
-        title: "Build and deploy",
-        text: "I build the tool and get it running in their environment.",
-      },
-      {
-        label: "production",
-        title: "After delivery",
-        text: "I stay in charge once they use it, and every change is documented.",
-      },
-    ],
     eyebrow: "Current role",
     title:
       "Forward Deployed Engineer at Lumyna and technical lead of the Elite Quality Index.",
@@ -371,22 +354,21 @@ export const en: Copy = {
   },
   process: {
     title: "How I work",
-    text: "One technical lead from the first conversation through to maintenance.",
     steps: [
       {
-        title: "A half-hour call",
+        title: "First, a half-hour call.",
         text: "You tell me what the product is, where it stands and what it needs.",
       },
       {
-        title: "A written proposal",
+        title: "Then I send you a written proposal.",
         text: "What I would do first, by when and the monthly fee, before we start.",
       },
       {
-        title: "Progress every week",
-        text: "You see the changes in a staging environment before they reach your users.",
+        title: "Every week you see progress.",
+        text: "You try the changes before they reach your users.",
       },
       {
-        title: "Production and maintenance",
+        title: "And once it is live, I stay in charge.",
         text: "I make sure it keeps working, update what goes stale and improve it with usage data.",
       },
     ],
@@ -394,7 +376,7 @@ export const en: Copy = {
   snowyShowcase: {
     title: "A weather platform in production.",
     closing: "Does your product face a similar challenge?",
-    lead: "Snowy is a complex product covering multi-model forecasts, radar, weather stations, alerts, climate history and an AI assistant. Over the last three months it had 16.8 million impressions on Google and 257,000 clicks, and it has more than 1,400 registered users.",
+    lead: "Snowy is a complex product covering multi-model forecasts, radar, weather stations, alerts, climate history and an AI assistant. Between June and September 2026 it had 16.8 million impressions on Google and 257,000 clicks, and it has more than 1,400 registered users.",
     ctaPrimary: "See the engineering case",
     ctaSecondary: "Open Snowy",
     gallery: [
@@ -465,8 +447,8 @@ export const en: Copy = {
   },
   projectsPreview: {
     eyebrow: "Products",
-    title: "Products I run in production.",
-    text: "Four products people use every day. In all of them I make the technical decisions, build them and maintain them.",
+    title: "Success stories",
+    text: "Four products I have built and people use every day. Each case tells what it is and what my part was.",
   },
   sectionLabels: {
     work: "What I do for your product",
@@ -504,8 +486,6 @@ export const en: Copy = {
     ],
   },
   contactCta: {
-    terminalCommand: "contact --with jorge",
-    terminalHint: "Click to open your email",
     title: "Do you have a product in the works?",
     text: "Tell me what the product is and where it stands. I will tell you whether I can help and how I would start.",
     cta: "Book a call",
@@ -739,13 +719,7 @@ export const en: Copy = {
       description:
         "Weather platform with real-time data, maps, radar, stations and an AI assistant.",
       impact:
-        "My part: I built all of it, from the radar to the deployments, and have maintained it since it first shipped.",
-      metrics: [
-        { value: "12", label: "weather models" },
-        { value: "1,800+", label: "live stations" },
-        { value: "374", label: "reservoirs tracked" },
-        { value: "1,400+", label: "registered users" },
-      ],
+        "My part: I built all of it, from the radar to the deployments, and it has been in production since 2025.",
       stack: [
         "Next.js",
         "React",
@@ -771,12 +745,6 @@ export const en: Copy = {
         "Elite Quality Index: the Foundation for Value Creation index ranking 151 countries by whether their elites' business models create or extract value.",
       impact:
         "My part: the architecture, the data, the four tools and the deployment, on top of the design by MUTU Design.",
-      metrics: [
-        { value: "151", label: "countries ranked" },
-        { value: "148", label: "indicators" },
-        { value: "12", label: "pillars across 4 areas" },
-        { value: "7th", label: "annual edition" },
-      ],
       stack: [
         "Astro",
         "React",
@@ -798,12 +766,6 @@ export const en: Copy = {
         "Value Creation Rating: the Foundation for Value Creation rating of whether the 1,000 largest listed firms create more value than they extract.",
       impact:
         "My part: I built the official website of the rating on top of the design by MUTU Design, with the firm scorecards, the comparison tool and the value matrix.",
-      metrics: [
-        { value: "1,000", label: "listed firms" },
-        { value: "10", label: "sectors" },
-        { value: "123", label: "metrics" },
-        { value: "9", label: "rating classes" },
-      ],
       stack: ["Astro", "React", "TypeScript", "SVG", "Azure"],
     },
     {
@@ -823,13 +785,7 @@ export const en: Copy = {
       description:
         "La Rioja's weather site and its app: audience, content, SEO, community and editorial distribution for La Rioja and Logroño.",
       impact:
-        "My part: since 2024 I run the technical side of the website, the plugin that brings in Snowy's data and the Google Play app.",
-      metrics: [
-        { value: "2012", label: "project origin" },
-        { value: "2024", label: "I join" },
-        { value: "130+", label: "archive pages" },
-        { value: "2026", label: "app on Google Play" },
-      ],
+        "My part: the technical side of the website, the plugin that brings in Snowy's data and the Google Play app.",
       stack: ["SEO", "WordPress", "React Native", "Performance", "UX"],
     },
   ],
@@ -846,7 +802,7 @@ export const en: Copy = {
       description:
         "Projects by Jorge Carrera Diez: Snowy, the EQx Elite Quality Index, the Value Creation Rating website and LaRiojaMeteo. Product, architecture, data, SEO and infrastructure.",
       eyebrow: "Projects",
-      heading: "Products I run in production.",
+      heading: "Success stories",
       text: "Snowy is my own weather platform for all of Spain. The Elite Quality Index and the Value Creation Rating are the digital products of a foundation with academic direction from the University of St. Gallen. La Rioja Meteo is the weather website and app for La Rioja.",
       sideTitle: "Side projects",
       sideText:
@@ -884,26 +840,12 @@ export const en: Copy = {
         "Contact Jorge Carrera Diez, software engineer: I build technology products and keep them running in production.",
       lead: "I build technology products and keep them running in production, whether they already exist or start from zero.",
       detail:
-        "Write to me with what you have and where it stands. I answer personally.",
+        "Pick a time for a call, or write to me with what you have and where it stands. I answer myself.",
       availabilityLabel: "how we start",
       availabilityText:
         "We talk for half an hour and then I send you, in writing, what I would do first, how often you will see progress and the monthly fee.",
       stepsTitle: "How we start",
       stepsText: "One conversation and a written proposal, before we start.",
-      steps: [
-        {
-          title: "A half-hour call",
-          text: "You tell me what the product is, where it stands and what it needs.",
-        },
-        {
-          title: "We scope the work",
-          text: "What comes first and what can wait. If it does not fit, I tell you on that call.",
-        },
-        {
-          title: "A written proposal",
-          text: "What I would do, how often you will see progress and the monthly fee, before we start.",
-        },
-      ],
       review: {
         title: "Start with a technical review",
         text: "If the product already exists, I can start with a fixed-scope review: I look at the code, the infrastructure and the SEO, and give you in writing what is fine, what is urgent and what I would do first. Then you decide whether we continue with the monthly fee.",
@@ -957,7 +899,7 @@ export const en: Copy = {
       heading: "I take care of the technical side of your product",
       lead: "I decide how it is built, develop it and answer when something fails, from the first version until people use it every day.",
       detail:
-        "Five years on production systems for Inditex, Openbank and VidaCaixa. Today I run Snowy, which gathered 16.8 million impressions and 257,000 clicks from Google in three months, La Rioja Meteo and the digital products of the Elite Quality Index and the Value Creation Rating.",
+        "Five years on production systems for Inditex, Openbank and VidaCaixa. I built Snowy, which gathered 16.8 million impressions and 257,000 clicks from Google in three months, La Rioja Meteo and the digital products of the Elite Quality Index and the Value Creation Rating.",
       ctaCall: "Book a call",
       ctaCase: "Read the Snowy SEO case",
       chart: {
@@ -969,8 +911,9 @@ export const en: Copy = {
         endLabel: "24 Sep",
         caption: "Source: Google Search Console, 91 days.",
       },
-      productionTitle: "In production",
-      productionText: "Products I run in production today.",
+      productionTitle: "Success stories",
+      productionText:
+        "Open them and try them: they are public and people use them every day.",
       productionLink: "See the case",
       production: [
         {
@@ -998,27 +941,7 @@ export const en: Copy = {
           route: "lariojameteo",
         },
       ],
-      metrics: [
-        {
-          value: 16830175,
-          label: "organic impressions",
-          detail: "on Snowy, over the last 90 days",
-        },
-        {
-          value: 257346,
-          label: "clicks from search",
-          detail: "over that same period",
-        },
-        {
-          value: 1400,
-          suffix: "+",
-          label: "registered users",
-          detail: "on Snowy",
-        },
-      ],
       formTitle: "First, a half-hour call",
-      formText:
-        "You tell me what the product is and what it needs. Afterwards I send you a written proposal with what I would do first and the monthly fee.",
     },
     seoService: {
       title: "Technical SEO consultant: audit and implementation",
@@ -1249,7 +1172,7 @@ export const en: Copy = {
       heading: "Snowy's technical SEO: 257,000 clicks in 90 days",
       lead: "16.8 million impressions on Google in three months, without spending a euro on advertising. This is the technical work behind it, and the same work I apply when I review another website.",
       detail:
-        "Snowy is a weather platform built with Next.js. I lead its development, and the technical SEO comes with it. Figures are from Search Console, 26 June to 24 September 2026.",
+        "Snowy is a weather platform built with Next.js. I built it, and the technical SEO comes with it. Figures are from Search Console, 26 June to 24 September 2026.",
       facts: [
         { label: "Impressions", value: "16.8 M" },
         { label: "Clicks", value: "257,346" },
@@ -1358,7 +1281,7 @@ export const en: Copy = {
       ],
       lead: "Snowy is a weather platform for forecasts, maps, stations, alerts, reservoirs, air quality, earthquakes and smart tools, in a fast experience aimed at real decisions.",
       detail:
-        "It combines the main weather models into a single forecast that states how much confidence it deserves, generates its own radar from the source data and has an assistant that answers with the network's data. Over the last three months it has recorded 16.8 million impressions on Google, 257,000 clicks and more than 1,400 registered users.",
+        "It combines the main weather models into a single forecast that states how much confidence it deserves, generates its own radar from the source data and has an assistant that answers with the network's data. Between June and September 2026 it recorded 16.8 million impressions on Google, 257,000 clicks and more than 1,400 registered users.",
       ctaPrimary: "Open Snowy",
       ctaSecondary: "See the SEO case",
       imageAlts: {
@@ -1980,65 +1903,48 @@ export const en: Copy = {
       },
     ],
   },
-  bigStat: {
-    value: 16830175,
-    label:
-      "organic search impressions for Snowy in the last 90 days, with no ad spend.",
-    support: [
-      { value: "257,000", label: "visits from search" },
-      { value: "8.1", label: "average position on Google" },
-      { value: "1,400+", label: "registered users" },
-    ],
-    link: "See the Snowy case",
+  eclipse: {
+    title: "On eclipse day, 27,351 visits from Google.",
+    text: "Snowy's pages for each city had been ready for weeks when 12 August 2026 arrived. Between June and September, Snowy got 257,000 visits from search, with no ad spend.",
+    link: "How the SEO of Snowy was done",
   },
   situations: {
     title: "How I can help",
-    lead: "I work with companies and foundations that have, or want to launch, a digital product and have no technical lead of their own. They usually call me at one of these moments.",
+    lead: "I work with companies and foundations that have, or want to launch, a digital product and have no technical lead of their own. They usually arrive with one of these four sentences.",
     items: [
       {
-        title: "You have an idea and need the first version",
+        title: "I have an idea and need the first version",
         text: "We decide together what goes into the first version, I build it and launch it with deployment, analytics and SEO in place from day one.",
         example: "That is how Snowy and the La Rioja Meteo app started",
         route: "snowy",
-        sky: "growth",
       },
       {
-        title: "You have a live product and nobody technical in charge",
+        title: "My product works, but nobody technical is in charge",
         text: "I take over the technical side: I fix what is urgent, sort out what slows the product down and stay in charge every month, with progress you can see.",
-        example:
-          "That is how I run the digital products of the Elite Quality Index and the Value Creation Rating",
+        example: "That is how it went with the Elite Quality Index",
         route: "eqx",
-        sky: "trails",
       },
       {
-        title: "You want to use AI in your product or your team",
+        title: "I want to use AI and don't know where to start",
         text: "I bring AI agents into the tasks where they save hours, with review and tests before anything reaches production. Your team keeps the method.",
-        example: "It is how I build my own products every day",
+        example: "How I work with AI agents",
         route: "experience",
         hash: "#ia",
-        sky: "signals",
       },
       {
-        title: "You want to be found on Google and in AI search",
+        title: "People can't find me on Google or in AI search",
         text: "I review your site's technical SEO and get it ready for Google and for AI search engines. It is included in the other three and I also take it on as a separate job.",
         example: "See the technical SEO service",
         route: "seoService",
-        sky: "radar",
       },
     ],
   },
   founder: {
-    title: "Who is behind it",
+    title: "I am Jorge, and I run the technical side myself",
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
-      {
-        lead: "I am Jorge Carrera Diez, a chartered computer engineer from the University of La Rioja.",
-        text: "I have spent more than five years building software in production, and I have led the technical side of projects for Inditex, Openbank and VidaCaixa.",
-      },
-      {
-        lead: "Today I am the technical lead for the digital products of the Elite Quality Index and the Value Creation Rating.",
-        text: "I work directly with each client: the person you talk to is the one who decides and builds.",
-      },
+      "I am a chartered computer engineer from the University of La Rioja, and I have spent more than five years building software in production. I have led the technical side of projects for Inditex, Openbank and VidaCaixa.",
+      "I have also built the digital products of the Elite Quality Index and the Value Creation Rating. I work directly with each client: the person you talk to is the one who decides and builds.",
     ],
     cv: "See CV",
   },
@@ -2050,8 +1956,7 @@ export const en: Copy = {
     minimaLabel: "lowest",
     maximaLabel: "highest",
     leidoLabel: "read at",
-    texto:
-      "These numbers are not written into the page: the Snowy API just served them, the same one explained below.",
+    texto: "Live data from the Snowy API.",
     enlace: "Open the map",
   },
   caseCta: {

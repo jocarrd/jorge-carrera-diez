@@ -77,11 +77,6 @@ export function Rail({ children, label, className = "" }: RailProps) {
     <div className={className}>
       {hasControls ? (
         <div className="mb-5 flex items-center justify-end gap-3">
-          <p className="rail-counter font-mono text-xs tabular-nums">
-            {String(index + 1).padStart(2, "0")}
-            <span className="rail-counter-sep mx-1">/</span>
-            {String(count).padStart(2, "0")}
-          </p>
           <div className="rail-controls gap-2">
             <RailButton
               direction="prev"

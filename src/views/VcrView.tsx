@@ -149,7 +149,7 @@ export function VcrView({ locale }: { locale: Locale }) {
         </ul>
       </Section>
 
-      <CaseCta locale={locale} tint="#3c63c9" />
+      <CaseCta locale={locale} />
     </main>
   );
 }

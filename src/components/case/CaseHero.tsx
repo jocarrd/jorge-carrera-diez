@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import { PageHero, Reveal } from "@/components/ui";
-import { CaseSky } from "@/components/visual/CaseSky";
 import type { CaseFact } from "@/types/content";
 
 type CaseHeroProps = {
@@ -29,7 +28,7 @@ export function CaseHero({
       lead={lead}
       detail={detail}
       actions={actions}
-      visual={tint ? <CaseSky tint={tint} /> : undefined}
+      tint={tint}
     >
       {facts.length > 0 ? (
         <Reveal>

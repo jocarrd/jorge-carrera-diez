@@ -1,11 +1,8 @@
 import { BookingLink } from "@/components/contact/BookingLink";
 import Image from "next/image";
 import { ArrowLink, Container, DeviceFrame } from "@/components/ui";
-import { HeroLight } from "@/components/home/HeroLight";
-import { HeroShowcase } from "@/components/home/HeroShowcase";
 import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
-import { HeroSky } from "@/components/visual/HeroSky";
 
 const HERO_SCREENS = [
   { src: "/images/cards/snowy-modelos.webp", side: "is-left" },
@@ -63,7 +60,6 @@ export function HeroSection({ locale }: { locale: Locale }) {
   return (
     <>
       <section className="hero-ed on-dark">
-        <HeroSky art="none" />
         <Container className="hero-ed-inner">
           <div className="hero-ed-grid">
             <div className="hero-ed-copy rise rise-1">
@@ -85,7 +81,6 @@ export function HeroSection({ locale }: { locale: Locale }) {
             </div>
 
             <div className="hero-ed-stage rise rise-2" aria-hidden>
-              <HeroLight />
               {HERO_SCREENS.map((screen) => (
                 <div
                   key={screen.src}
@@ -100,7 +95,7 @@ export function HeroSection({ locale }: { locale: Locale }) {
                 width={1032}
                 height={1248}
                 priority
-                sizes="(max-width: 1023px) 70vw, 440px"
+                sizes="(max-width: 1023px) 70vw, 520px"
                 className="hero-ed-photo"
               />
             </div>
@@ -124,8 +119,6 @@ export function HeroSection({ locale }: { locale: Locale }) {
           </div>
         </Container>
       </section>
-
-      <HeroShowcase />
     </>
   );
 }

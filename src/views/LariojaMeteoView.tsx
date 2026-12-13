@@ -129,7 +129,7 @@ export function LariojaMeteoView({ locale }: { locale: Locale }) {
         </div>
       </Section>
 
-      <CaseCta locale={locale} tint="#f0a02c" />
+      <CaseCta locale={locale} />
     </main>
   );
 }

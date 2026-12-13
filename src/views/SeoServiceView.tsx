@@ -76,7 +76,7 @@ export function SeoServiceView({ locale }: { locale: Locale }) {
 
       <Section className="section-band">
         <SectionHeader title={copy.search.title} text={copy.search.text} />
-        <div className="mt-10 grid gap-12 sm:mt-14 lg:grid-cols-2 lg:items-center">
+        <div className="mt-10 grid grid-cols-1 gap-12 sm:mt-14 lg:grid-cols-2 lg:items-center">
           <div>
             <SearchMockup
               query={copy.search.query}

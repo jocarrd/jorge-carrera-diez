@@ -1,14 +1,14 @@
-import { HorizonCta } from "@/components/home/HorizonCta";
+import { ClosingCta } from "@/components/home/ClosingCta";
 import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath } from "@/i18n/routes";
 
-export function CaseCta({ locale, tint }: { locale: Locale; tint?: string }) {
+export function CaseCta({ locale }: { locale: Locale }) {
   const content = getCopy(locale);
   const copy = content.caseCta;
 
   return (
-    <HorizonCta
+    <ClosingCta
       title={copy.title}
       text={copy.text}
       primary={{
@@ -21,7 +21,6 @@ export function CaseCta({ locale, tint }: { locale: Locale; tint?: string }) {
         label: copy.ctaSecondary,
       }}
       emailLabel={content.footer.contact}
-      tint={tint}
     />
   );
 }

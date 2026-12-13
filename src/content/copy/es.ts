@@ -6,7 +6,7 @@ export const es: Copy = {
     siteTitle:
       "Jorge Carrera Diez, ingeniero de software: construyo productos tecnológicos y los mantengo en producción",
     description:
-      "Me encargo de la parte técnica de productos digitales, de la primera versión al mantenimiento. Llevo Snowy, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
+      "Me encargo de la parte técnica de productos digitales, de la primera versión al mantenimiento. Casos: Snowy, La Rioja Meteo, Elite Quality Index y Value Creation Rating.",
     location: "Logroño, La Rioja, España",
     jobTitle: "Forward Deployed Engineer e ingeniero full stack",
     universityLabel: site.university,
@@ -188,23 +188,6 @@ export const es: Copy = {
     homeTitle: "Actualmente trabajo como Forward Deployed Engineer en Lumyna.",
     homeText:
       "Desde noviembre de 2026 construyo software para los clientes de Lumyna y para sus productos propios. Es el mismo trabajo que hago para mis clientes: empiezo con quien lo va a usar y sigo hasta que funciona en producción.",
-    fronts: [
-      {
-        label: "cliente",
-        title: "Con el cliente",
-        text: "Me siento con su equipo para entender cómo trabaja y convertir ese proceso en requisitos.",
-      },
-      {
-        label: "entrega",
-        title: "Desarrollo y despliegue",
-        text: "Construyo la herramienta y la pongo en marcha en su entorno.",
-      },
-      {
-        label: "producción",
-        title: "Después de entregar",
-        text: "Sigo a cargo cuando ya la usan, y cada cambio queda documentado.",
-      },
-    ],
     eyebrow: "Rol actual",
     title:
       "Forward Deployed Engineer en Lumyna y responsable técnico del Elite Quality Index.",
@@ -365,22 +348,21 @@ export const es: Copy = {
   },
   process: {
     title: "Cómo trabajo",
-    text: "Un mismo responsable técnico desde la primera conversación hasta el mantenimiento.",
     steps: [
       {
-        title: "Una llamada de media hora",
+        title: "Primero, una llamada de media hora.",
         text: "Me cuentas qué producto es, en qué punto está y qué necesita.",
       },
       {
-        title: "Una propuesta por escrito",
+        title: "Después te mando una propuesta por escrito.",
         text: "Qué haría primero, en qué plazo y la cuota mensual, antes de empezar.",
       },
       {
-        title: "Avances cada semana",
-        text: "Ves los cambios en un entorno de pruebas antes de que lleguen a tus usuarios.",
+        title: "Cada semana ves los avances.",
+        text: "Pruebas los cambios antes de que lleguen a tus usuarios.",
       },
       {
-        title: "Producción y mantenimiento",
+        title: "Y cuando sale, sigo a cargo.",
         text: "Vigilo que funcione, actualizo lo que caduca y lo mejoro con los datos de uso.",
       },
     ],
@@ -388,7 +370,7 @@ export const es: Copy = {
   snowyShowcase: {
     title: "Una plataforma meteorológica en producción.",
     closing: "¿Tu producto tiene un reto parecido?",
-    lead: "Snowy es un producto complejo que abarca previsión con varios modelos, radar, estaciones, avisos, clima histórico y un asistente con IA. En los últimos tres meses ha tenido 16,8 millones de impresiones en Google y 257.000 clics, y tiene más de 1.400 usuarios registrados.",
+    lead: "Snowy es un producto complejo que abarca previsión con varios modelos, radar, estaciones, avisos, clima histórico y un asistente con IA. Entre junio y septiembre de 2026 tuvo 16,8 millones de impresiones en Google y 257.000 clics, y tiene más de 1.400 usuarios registrados.",
     ctaPrimary: "Ver caso técnico",
     ctaSecondary: "Abrir Snowy",
     gallery: [
@@ -460,8 +442,8 @@ export const es: Copy = {
   },
   projectsPreview: {
     eyebrow: "Productos",
-    title: "Productos que llevo en producción.",
-    text: "Cuatro productos que la gente usa cada día. En todos decido la parte técnica, los desarrollo y los mantengo.",
+    title: "Casos de éxito",
+    text: "Cuatro productos que he construido y que la gente usa cada día. En cada caso cuento qué es y cuál fue mi parte.",
   },
   sectionLabels: {
     work: "Qué hago por tu producto",
@@ -499,8 +481,6 @@ export const es: Copy = {
     ],
   },
   contactCta: {
-    terminalCommand: "contactar --con jorge",
-    terminalHint: "Pulsa para abrir tu correo",
     title: "¿Tienes un producto entre manos?",
     text: "Cuéntame qué producto es y en qué punto está. Te digo si puedo ayudarte y cómo empezaría.",
     cta: "Reservar una llamada",
@@ -733,13 +713,7 @@ export const es: Copy = {
       description:
         "Plataforma meteorológica con datos en tiempo real, mapas, radar, estaciones y un asistente con IA.",
       impact:
-        "Mi parte: lo he construido entero, del radar a los despliegues, y lo mantengo desde que salió a producción.",
-      metrics: [
-        { value: "12", label: "modelos meteorológicos" },
-        { value: "1.800+", label: "estaciones en vivo" },
-        { value: "374", label: "embalses monitorizados" },
-        { value: "1.400+", label: "usuarios registrados" },
-      ],
+        "Mi parte: lo he construido entero, del radar a los despliegues, y está en producción desde 2025.",
       stack: [
         "Next.js",
         "React",
@@ -765,12 +739,6 @@ export const es: Copy = {
         "Elite Quality Index: el índice de la Foundation for Value Creation que clasifica 151 países según si los modelos de negocio de sus élites crean o extraen valor.",
       impact:
         "Mi parte: la arquitectura, los datos, las cuatro herramientas y el despliegue, sobre el diseño de MUTU Design.",
-      metrics: [
-        { value: "151", label: "países en el ranking" },
-        { value: "148", label: "indicadores" },
-        { value: "12", label: "pilares en 4 áreas" },
-        { value: "7ª", label: "edición anual" },
-      ],
       stack: [
         "Astro",
         "React",
@@ -792,12 +760,6 @@ export const es: Copy = {
         "Value Creation Rating: el rating de la Foundation for Value Creation que mide si las 1.000 mayores empresas cotizadas crean más valor del que extraen.",
       impact:
         "Mi parte: construí la web oficial del rating sobre el diseño de MUTU Design, con las fichas de empresa, el comparador y la matriz de valor.",
-      metrics: [
-        { value: "1.000", label: "empresas cotizadas" },
-        { value: "10", label: "sectores" },
-        { value: "123", label: "métricas" },
-        { value: "9", label: "clases de rating" },
-      ],
       stack: ["Astro", "React", "TypeScript", "SVG", "Azure"],
     },
     {
@@ -817,13 +779,7 @@ export const es: Copy = {
       description:
         "La web meteorológica de La Rioja y su app: audiencia, contenido, SEO, comunidad y distribución editorial para La Rioja y Logroño.",
       impact:
-        "Mi parte: desde 2024 llevo la parte técnica de la web, el plugin que trae los datos de Snowy y la app de Google Play.",
-      metrics: [
-        { value: "2012", label: "origen del proyecto" },
-        { value: "2024", label: "me incorporo" },
-        { value: "130+", label: "páginas de archivo" },
-        { value: "2026", label: "app en Google Play" },
-      ],
+        "Mi parte: la parte técnica de la web, el plugin que trae los datos de Snowy y la app de Google Play.",
       stack: ["SEO", "WordPress", "React Native", "Rendimiento", "UX"],
     },
   ],
@@ -840,7 +796,7 @@ export const es: Copy = {
       description:
         "Proyectos de Jorge Carrera Diez: Snowy, el Elite Quality Index de EQx, la web del Value Creation Rating y LaRiojaMeteo. Producto, arquitectura, datos, SEO e infraestructura.",
       eyebrow: "Proyectos",
-      heading: "Productos que llevo en producción.",
+      heading: "Casos de éxito",
       text: "Snowy es una plataforma meteorológica propia para toda España. El Elite Quality Index y el Value Creation Rating son los productos digitales de una fundación con dirección académica de la Universidad de St. Gallen. La Rioja Meteo es la web y la app del tiempo de La Rioja.",
       sideTitle: "Proyectos personales",
       sideText:
@@ -878,27 +834,13 @@ export const es: Copy = {
         "Contacto con Jorge Carrera Diez, ingeniero de software: construyo productos tecnológicos y los mantengo en producción.",
       lead: "Construyo productos tecnológicos y los mantengo en producción, tanto si ya existen como si empiezan de cero.",
       detail:
-        "Escríbeme con lo que tienes y en qué punto está. Te contesto personalmente.",
+        "Elige hora para una llamada o escríbeme con lo que tienes y en qué punto está. Te contesto yo.",
       availabilityLabel: "cómo empezamos",
       availabilityText:
         "Hablamos media hora y después te mando por escrito qué haría primero, cada cuánto verás avances y la cuota mensual.",
       stepsTitle: "Cómo empezamos",
       stepsText:
         "Una conversación y una propuesta por escrito, antes de empezar.",
-      steps: [
-        {
-          title: "Una llamada de media hora",
-          text: "Me cuentas qué producto es, en qué punto está y qué necesita.",
-        },
-        {
-          title: "Acotamos el encargo",
-          text: "Qué entra primero y qué puede esperar. Si no encaja, te lo digo en esa llamada.",
-        },
-        {
-          title: "Propuesta por escrito",
-          text: "Lo que haría, cada cuánto verás avances y la cuota mensual, antes de empezar.",
-        },
-      ],
       review: {
         title: "Empezar por una revisión técnica",
         text: "Si el producto ya existe, puedo empezar por una revisión cerrada: miro el código, la infraestructura y el SEO, y te entrego por escrito qué está bien, qué es urgente y qué haría primero. Después decides si seguimos con la cuota mensual.",
@@ -952,7 +894,7 @@ export const es: Copy = {
       heading: "Me encargo de la parte técnica de tu producto",
       lead: "Decido cómo se construye, lo desarrollo y respondo cuando algo falla, desde la primera versión hasta que lo usa gente cada día.",
       detail:
-        "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. Hoy llevo Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
+        "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. He construido Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
       ctaCall: "Reservar una llamada",
       ctaCase: "Ver el caso SEO de Snowy",
       chart: {
@@ -964,8 +906,9 @@ export const es: Copy = {
         endLabel: "24 sep",
         caption: "Fuente: Google Search Console, 91 días.",
       },
-      productionTitle: "En producción",
-      productionText: "Productos que llevo hoy en producción.",
+      productionTitle: "Casos de éxito",
+      productionText:
+        "Ábrelos y pruébalos: son públicos y los usa gente cada día.",
       productionLink: "Ver el caso",
       production: [
         {
@@ -993,27 +936,7 @@ export const es: Copy = {
           route: "lariojameteo",
         },
       ],
-      metrics: [
-        {
-          value: 16830175,
-          label: "impresiones orgánicas",
-          detail: "en Snowy, los últimos 90 días",
-        },
-        {
-          value: 257346,
-          label: "clics desde búsqueda",
-          detail: "en ese mismo periodo",
-        },
-        {
-          value: 1400,
-          suffix: "+",
-          label: "usuarios registrados",
-          detail: "en Snowy",
-        },
-      ],
       formTitle: "Primero, una llamada de media hora",
-      formText:
-        "Me cuentas qué producto es y qué necesita. Después te mando una propuesta por escrito con lo que haría primero y la cuota mensual.",
     },
     seoService: {
       title: "Consultor SEO técnico: auditoría e implementación",
@@ -1244,7 +1167,7 @@ export const es: Copy = {
       heading: "SEO técnico de Snowy: 257.000 clics en 90 días",
       lead: "16,8 millones de impresiones en Google en tres meses, sin un euro en publicidad. Este es el trabajo técnico que hay detrás, y es el mismo que aplico cuando reviso otra web.",
       detail:
-        "Snowy es una plataforma meteorológica en Next.js. Llevo su desarrollo, y el SEO técnico va dentro. Las cifras son de Search Console, del 26 de junio al 24 de septiembre de 2026.",
+        "Snowy es una plataforma meteorológica en Next.js. La he construido yo, y el SEO técnico va dentro. Las cifras son de Search Console, del 26 de junio al 24 de septiembre de 2026.",
       facts: [
         { label: "Impresiones", value: "16,8 M" },
         { label: "Clics", value: "257.346" },
@@ -1359,7 +1282,7 @@ export const es: Copy = {
       ],
       lead: "Snowy es una plataforma meteorológica con previsión, mapas, estaciones, avisos, embalses, calidad del aire y terremotos.",
       detail:
-        "Combina los principales modelos meteorológicos en una única previsión que indica cuánta confianza merece, genera su propio radar a partir de los datos de origen y dispone de un asistente que responde con los datos de la red. En los últimos tres meses ha registrado 16,8 millones de impresiones en Google, 257.000 clics y más de 1.400 usuarios registrados.",
+        "Combina los principales modelos meteorológicos en una única previsión que indica cuánta confianza merece, genera su propio radar a partir de los datos de origen y dispone de un asistente que responde con los datos de la red. Entre junio y septiembre de 2026 registró 16,8 millones de impresiones en Google, 257.000 clics y más de 1.400 usuarios registrados.",
       ctaPrimary: "Abrir Snowy",
       ctaSecondary: "Ver el caso de SEO",
       imageAlts: {
@@ -1434,7 +1357,7 @@ export const es: Copy = {
       ],
       traction: {
         title: "Crecimiento orgánico, sin inversión en publicidad.",
-        text: "En los últimos tres meses: 16,8 millones de impresiones en búsqueda orgánica, 257.000 clics y una posición media de 8.",
+        text: "Entre junio y septiembre de 2026: 16,8 millones de impresiones en búsqueda orgánica, 257.000 clics y una posición media de 8.",
       },
       seo: {
         eyebrow: "SEO y datos",
@@ -1986,65 +1909,48 @@ export const es: Copy = {
       },
     ],
   },
-  bigStat: {
-    value: 16830175,
-    label:
-      "impresiones en búsqueda orgánica para Snowy en los últimos 90 días, sin inversión en publicidad.",
-    support: [
-      { value: "257.000", label: "visitas desde búsqueda" },
-      { value: "8,1", label: "posición media en Google" },
-      { value: "1.400+", label: "usuarios registrados" },
-    ],
-    link: "Ver el caso de Snowy",
+  eclipse: {
+    title: "El día del eclipse, 27.351 visitas desde Google.",
+    text: "Las páginas de Snowy para cada ciudad llevaban semanas preparadas cuando llegó el 12 de agosto de 2026. Entre junio y septiembre, Snowy sumó 257.000 visitas desde el buscador, sin pagar publicidad.",
+    link: "Cómo se trabajó el SEO de Snowy",
   },
   situations: {
     title: "En qué puedo ayudarte",
-    lead: "Trabajo con empresas y fundaciones que tienen o quieren lanzar un producto digital y no tienen un responsable técnico propio. Suelen llamarme en uno de estos momentos.",
+    lead: "Trabajo con empresas y fundaciones que tienen o quieren lanzar un producto digital y no tienen un responsable técnico propio. Suelen llegar con una de estas cuatro frases.",
     items: [
       {
-        title: "Tienes una idea y necesitas la primera versión",
+        title: "Tengo una idea y necesito la primera versión",
         text: "Decidimos juntos qué entra en la primera versión, la construyo y la publico con el despliegue, la analítica y el SEO preparados desde el primer día.",
         example: "Así nacieron Snowy y la app de La Rioja Meteo",
         route: "snowy",
-        sky: "growth",
       },
       {
-        title: "Tienes un producto en marcha y nadie técnico a cargo",
+        title: "Mi producto funciona, pero nadie técnico está a cargo",
         text: "Me hago cargo de la parte técnica: resuelvo lo urgente, ordeno lo que frena el producto y sigo a cargo cada mes, con avances que puedes ver.",
-        example:
-          "Así llevo los productos digitales del Elite Quality Index y del Value Creation Rating",
+        example: "Así fue con el Elite Quality Index",
         route: "eqx",
-        sky: "trails",
       },
       {
-        title: "Quieres aprovechar la IA en tu producto o en tu equipo",
+        title: "Quiero usar IA y no sé por dónde empezar",
         text: "Integro agentes de IA en las tareas donde ahorran horas, con revisión y pruebas antes de que nada llegue a producción. Tu equipo se queda con el método.",
-        example: "Así desarrollo cada día mis propios productos",
+        example: "Cómo trabajo con agentes de IA",
         route: "experience",
         hash: "#ia",
-        sky: "signals",
       },
       {
-        title: "Quieres que te encuentren en Google y en la IA",
+        title: "No me encuentran en Google ni en la IA",
         text: "Reviso el SEO técnico de tu web y la dejo lista para Google y para los buscadores con IA. Va incluido en los otros tres casos y también lo hago como encargo aparte.",
         example: "Ver el servicio de SEO técnico",
         route: "seoService",
-        sky: "radar",
       },
     ],
   },
   founder: {
-    title: "Quién está detrás",
+    title: "Soy Jorge, y la parte técnica la llevo yo",
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
-      {
-        lead: "Soy Jorge Carrera Diez, ingeniero informático por la Universidad de La Rioja y colegiado.",
-        text: "Llevo más de cinco años construyendo software en producción, y he liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
-      },
-      {
-        lead: "Hoy soy el responsable técnico de los productos digitales del Elite Quality Index y del Value Creation Rating.",
-        text: "Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
-      },
+      "Soy ingeniero informático por la Universidad de La Rioja, colegiado, y llevo más de cinco años construyendo software en producción. He liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
+      "También he construido los productos digitales del Elite Quality Index y del Value Creation Rating. Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
     ],
     cv: "Ver CV",
   },
@@ -2056,8 +1962,7 @@ export const es: Copy = {
     minimaLabel: "mínima",
     maximaLabel: "máxima",
     leidoLabel: "leído",
-    texto:
-      "Estos números no están escritos en la página: los acaba de servir la API de Snowy, la misma que se explica más abajo.",
+    texto: "Son datos en directo de la API de Snowy.",
     enlace: "Abrir el mapa",
   },
   caseCta: {

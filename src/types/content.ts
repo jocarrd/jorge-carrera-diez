@@ -1,7 +1,5 @@
 import type { RouteKey } from "@/i18n/routes";
 
-export type SkyKind = "growth" | "trails" | "signals" | "radar";
-
 export type ExperienceItem = {
   company: string;
   role: string;
@@ -37,7 +35,6 @@ export type Project = {
   description: string;
   impact: string;
   stack: string[];
-  metrics?: Metric[];
   logo?: string;
   image?: string;
   imageMobile?: string;
@@ -216,7 +213,6 @@ export type Copy = {
     signals: TitledText[];
     homeTitle: string;
     homeText: string;
-    fronts: { label: string; title: string; text: string }[];
   };
   ai: {
     titleAccent: string;
@@ -261,7 +257,6 @@ export type Copy = {
   };
   process: {
     title: string;
-    text: string;
     steps: { title: string; text: string }[];
   };
   snowyShowcase: {
@@ -297,8 +292,6 @@ export type Copy = {
     facts: TitledText[];
   };
   contactCta: {
-    terminalCommand: string;
-    terminalHint: string;
     title: string;
     text: string;
     cta: string;
@@ -362,7 +355,6 @@ export type Copy = {
       availabilityText: string;
       stepsTitle: string;
       stepsText: string;
-      steps: TitledText[];
       review: { title: string; text: string; cta: string };
       clientsTitle: string;
       clientsText: string;
@@ -386,12 +378,6 @@ export type Copy = {
       heading: string;
       lead: string;
       detail: string;
-      metrics: {
-        value: number;
-        suffix?: string;
-        label: string;
-        detail: string;
-      }[];
       ctaCall: string;
       ctaCase: string;
       chart: ChartCopy;
@@ -407,7 +393,6 @@ export type Copy = {
         route: "snowy" | "eqx" | "lariojameteo";
       }[];
       formTitle: string;
-      formText: string;
     };
     seoService: PageMeta & {
       eyebrow: string;
@@ -621,12 +606,7 @@ export type Copy = {
     imageAlt: string;
     steps: (TitledText & { image: string; imageAlt: string })[];
   };
-  bigStat: {
-    value: number;
-    label: string;
-    support: Metric[];
-    link: string;
-  };
+  eclipse: { title: string; text: string; link: string };
   situations: {
     title: string;
     lead: string;
@@ -636,13 +616,12 @@ export type Copy = {
       example: string;
       route: RouteKey;
       hash?: string;
-      sky: SkyKind;
     }[];
   };
   founder: {
     title: string;
     photoAlt: string;
-    paragraphs: { lead: string; text: string }[];
+    paragraphs: string[];
     cv: string;
   };
   enVivo: {

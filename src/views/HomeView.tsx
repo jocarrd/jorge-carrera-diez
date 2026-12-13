@@ -1,5 +1,5 @@
 import { JsonLd } from "@/components/JsonLd";
-import { BigStat } from "@/components/home/BigStat";
+import { EclipseSection } from "@/components/home/EclipseSection";
 import { ContactCta } from "@/components/home/ContactCta";
 import { CurrentRoleSection } from "@/components/home/CurrentRoleSection";
 import { FounderSection } from "@/components/home/FounderSection";
@@ -21,7 +21,7 @@ export function HomeView({ locale }: { locale: Locale }) {
       <TestimonialSection locale={locale} />
       <SituationsSection locale={locale} />
       <ProcessSection locale={locale} />
-      <BigStat locale={locale} />
+      <EclipseSection locale={locale} />
       <FounderSection locale={locale} />
       <CurrentRoleSection locale={locale} />
       <ContactCta locale={locale} />

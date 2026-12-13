@@ -137,7 +137,7 @@ export function EqxView({ locale }: { locale: Locale }) {
         </ul>
       </Section>
 
-      <CaseCta locale={locale} tint="#19b3a6" />
+      <CaseCta locale={locale} />
     </main>
   );
 }

@@ -230,7 +230,7 @@ export function SnowyView({ locale }: { locale: Locale }) {
         </div>
       </Section>
 
-      <CaseCta locale={locale} tint="#3b7bff" />
+      <CaseCta locale={locale} />
     </main>
   );
 }
