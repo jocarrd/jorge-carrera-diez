@@ -6,7 +6,7 @@ export const es: Copy = {
     siteTitle:
       "Jorge Carrera Diez, ingeniero de software: construyo productos tecnológicos y los mantengo en producción",
     description:
-      "Me encargo de la parte técnica de productos digitales, de la primera versión al mantenimiento. Llevo Snowy, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
+      "Me encargo de la parte técnica de productos digitales, de la primera versión al mantenimiento. Casos: Snowy, La Rioja Meteo, Elite Quality Index y Value Creation Rating.",
     location: "Logroño, La Rioja, España",
     jobTitle: "Forward Deployed Engineer e ingeniero full stack",
     universityLabel: site.university,
@@ -134,7 +134,7 @@ export const es: Copy = {
       },
       { text: "Elite Quality Index", href: site.eqxIndex, external: true },
       {
-        text: " de la Universidad de St. Gallen. En paralelo desarrollo Snowy, una plataforma meteorológica con usuarios reales que uso para trabajar producto, datos e infraestructura de punta a punta.",
+        text: " de la Universidad de St. Gallen. También soy el fundador de Snowy, una plataforma meteorológica con usuarios reales, y cofundador y CTO de La Rioja Meteo.",
       },
     ],
     visualStats: [
@@ -185,26 +185,6 @@ export const es: Copy = {
     },
   },
   currentRole: {
-    homeTitle: "Actualmente trabajo como Forward Deployed Engineer en Lumyna.",
-    homeText:
-      "Desde noviembre de 2026 construyo software para los clientes de Lumyna y para sus productos propios. Es el mismo trabajo que hago para mis clientes: empiezo con quien lo va a usar y sigo hasta que funciona en producción.",
-    fronts: [
-      {
-        label: "cliente",
-        title: "Con el cliente",
-        text: "Me siento con su equipo para entender cómo trabaja y convertir ese proceso en requisitos.",
-      },
-      {
-        label: "entrega",
-        title: "Desarrollo y despliegue",
-        text: "Construyo la herramienta y la pongo en marcha en su entorno.",
-      },
-      {
-        label: "producción",
-        title: "Después de entregar",
-        text: "Sigo a cargo cuando ya la usan, y cada cambio queda documentado.",
-      },
-    ],
     eyebrow: "Rol actual",
     title:
       "Forward Deployed Engineer en Lumyna y responsable técnico del Elite Quality Index.",
@@ -365,22 +345,21 @@ export const es: Copy = {
   },
   process: {
     title: "Cómo trabajo",
-    text: "Un mismo responsable técnico desde la primera conversación hasta el mantenimiento.",
     steps: [
       {
-        title: "Una llamada de media hora",
+        title: "Primero, una llamada de media hora.",
         text: "Me cuentas qué producto es, en qué punto está y qué necesita.",
       },
       {
-        title: "Una propuesta por escrito",
+        title: "Después te mando una propuesta por escrito.",
         text: "Qué haría primero, en qué plazo y la cuota mensual, antes de empezar.",
       },
       {
-        title: "Avances cada semana",
-        text: "Ves los cambios en un entorno de pruebas antes de que lleguen a tus usuarios.",
+        title: "Cada semana ves los avances.",
+        text: "Pruebas los cambios antes de que lleguen a tus usuarios.",
       },
       {
-        title: "Producción y mantenimiento",
+        title: "Y cuando sale, sigo a cargo.",
         text: "Vigilo que funcione, actualizo lo que caduca y lo mejoro con los datos de uso.",
       },
     ],
@@ -388,7 +367,7 @@ export const es: Copy = {
   snowyShowcase: {
     title: "Una plataforma meteorológica en producción.",
     closing: "¿Tu producto tiene un reto parecido?",
-    lead: "Snowy es un producto complejo que abarca previsión con varios modelos, radar, estaciones, avisos, clima histórico y un asistente con IA. En los últimos tres meses ha tenido 16,8 millones de impresiones en Google y 257.000 clics, y tiene más de 1.400 usuarios registrados.",
+    lead: "Snowy es un producto complejo que abarca previsión con varios modelos, radar, estaciones, avisos, clima histórico y un asistente con IA. Entre junio y septiembre de 2026 tuvo 16,8 millones de impresiones en Google y 257.000 clics, y tiene más de 1.400 usuarios registrados.",
     ctaPrimary: "Ver caso técnico",
     ctaSecondary: "Abrir Snowy",
     gallery: [
@@ -460,8 +439,8 @@ export const es: Copy = {
   },
   projectsPreview: {
     eyebrow: "Productos",
-    title: "Productos que llevo en producción.",
-    text: "Cuatro productos que la gente usa cada día. En todos decido la parte técnica, los desarrollo y los mantengo.",
+    title: "Casos de éxito",
+    text: "Cuatro productos que he construido y que la gente usa cada día. En cada caso cuento qué es y cuál fue mi parte.",
   },
   sectionLabels: {
     work: "Qué hago por tu producto",
@@ -499,8 +478,6 @@ export const es: Copy = {
     ],
   },
   contactCta: {
-    terminalCommand: "contactar --con jorge",
-    terminalHint: "Pulsa para abrir tu correo",
     title: "¿Tienes un producto entre manos?",
     text: "Cuéntame qué producto es y en qué punto está. Te digo si puedo ayudarte y cómo empezaría.",
     cta: "Reservar una llamada",
@@ -733,13 +710,7 @@ export const es: Copy = {
       description:
         "Plataforma meteorológica con datos en tiempo real, mapas, radar, estaciones y un asistente con IA.",
       impact:
-        "Mi parte: lo he construido entero, del radar a los despliegues, y lo mantengo desde que salió a producción.",
-      metrics: [
-        { value: "12", label: "modelos meteorológicos" },
-        { value: "1.800+", label: "estaciones en vivo" },
-        { value: "374", label: "embalses monitorizados" },
-        { value: "1.400+", label: "usuarios registrados" },
-      ],
+        "Soy su fundador. Lo he construido entero, del radar a los despliegues, y está en producción desde 2025.",
       stack: [
         "Next.js",
         "React",
@@ -765,12 +736,6 @@ export const es: Copy = {
         "Elite Quality Index: el índice de la Foundation for Value Creation que clasifica 151 países según si los modelos de negocio de sus élites crean o extraen valor.",
       impact:
         "Mi parte: la arquitectura, los datos, las cuatro herramientas y el despliegue, sobre el diseño de MUTU Design.",
-      metrics: [
-        { value: "151", label: "países en el ranking" },
-        { value: "148", label: "indicadores" },
-        { value: "12", label: "pilares en 4 áreas" },
-        { value: "7ª", label: "edición anual" },
-      ],
       stack: [
         "Astro",
         "React",
@@ -792,12 +757,6 @@ export const es: Copy = {
         "Value Creation Rating: el rating de la Foundation for Value Creation que mide si las 1.000 mayores empresas cotizadas crean más valor del que extraen.",
       impact:
         "Mi parte: construí la web oficial del rating sobre el diseño de MUTU Design, con las fichas de empresa, el comparador y la matriz de valor.",
-      metrics: [
-        { value: "1.000", label: "empresas cotizadas" },
-        { value: "10", label: "sectores" },
-        { value: "123", label: "métricas" },
-        { value: "9", label: "clases de rating" },
-      ],
       stack: ["Astro", "React", "TypeScript", "SVG", "Azure"],
     },
     {
@@ -817,13 +776,7 @@ export const es: Copy = {
       description:
         "La web meteorológica de La Rioja y su app: audiencia, contenido, SEO, comunidad y distribución editorial para La Rioja y Logroño.",
       impact:
-        "Mi parte: desde 2024 llevo la parte técnica de la web, el plugin que trae los datos de Snowy y la app de Google Play.",
-      metrics: [
-        { value: "2012", label: "origen del proyecto" },
-        { value: "2024", label: "me incorporo" },
-        { value: "130+", label: "páginas de archivo" },
-        { value: "2026", label: "app en Google Play" },
-      ],
+        "Soy cofundador y CTO. He hecho la parte técnica de la web, el plugin que trae los datos de Snowy y la app de Google Play.",
       stack: ["SEO", "WordPress", "React Native", "Rendimiento", "UX"],
     },
   ],
@@ -840,8 +793,8 @@ export const es: Copy = {
       description:
         "Proyectos de Jorge Carrera Diez: Snowy, el Elite Quality Index de EQx, la web del Value Creation Rating y LaRiojaMeteo. Producto, arquitectura, datos, SEO e infraestructura.",
       eyebrow: "Proyectos",
-      heading: "Productos que llevo en producción.",
-      text: "Snowy es una plataforma meteorológica propia para toda España. El Elite Quality Index y el Value Creation Rating son los productos digitales de una fundación con dirección académica de la Universidad de St. Gallen. La Rioja Meteo es la web y la app del tiempo de La Rioja.",
+      heading: "Casos de éxito",
+      text: "Snowy, que he fundado, es una plataforma meteorológica para toda España. El Elite Quality Index y el Value Creation Rating son los productos digitales de una fundación con dirección académica de la Universidad de St. Gallen. La Rioja Meteo, de la que soy cofundador y CTO, es la web y la app del tiempo de La Rioja.",
       sideTitle: "Proyectos personales",
       sideText:
         "Herramientas que construyo por mi cuenta, para resolver un problema propio o probar una idea.",
@@ -878,30 +831,16 @@ export const es: Copy = {
         "Contacto con Jorge Carrera Diez, ingeniero de software: construyo productos tecnológicos y los mantengo en producción.",
       lead: "Construyo productos tecnológicos y los mantengo en producción, tanto si ya existen como si empiezan de cero.",
       detail:
-        "Escríbeme con lo que tienes y en qué punto está. Te contesto personalmente.",
+        "Elige hora para una llamada o escríbeme con lo que tienes y en qué punto está. Te contesto yo.",
       availabilityLabel: "cómo empezamos",
       availabilityText:
         "Hablamos media hora y después te mando por escrito qué haría primero, cada cuánto verás avances y la cuota mensual.",
       stepsTitle: "Cómo empezamos",
       stepsText:
         "Una conversación y una propuesta por escrito, antes de empezar.",
-      steps: [
-        {
-          title: "Una llamada de media hora",
-          text: "Me cuentas qué producto es, en qué punto está y qué necesita.",
-        },
-        {
-          title: "Acotamos el encargo",
-          text: "Qué entra primero y qué puede esperar. Si no encaja, te lo digo en esa llamada.",
-        },
-        {
-          title: "Propuesta por escrito",
-          text: "Lo que haría, cada cuánto verás avances y la cuota mensual, antes de empezar.",
-        },
-      ],
       review: {
         title: "Empezar por una revisión técnica",
-        text: "Si el producto ya existe, puedo empezar por una revisión cerrada: miro el código, la infraestructura y el SEO, y te entrego por escrito qué está bien, qué es urgente y qué haría primero. Después decides si seguimos con la cuota mensual.",
+        text: "Si el producto ya existe, puedo empezar por una revisión cerrada: miro el código y la infraestructura y te entrego por escrito qué está bien, qué es urgente y qué haría primero. Después decides si seguimos con la cuota mensual.",
         cta: "Pedir la revisión",
       },
       clientsTitle: "Dónde he trabajado",
@@ -952,9 +891,9 @@ export const es: Copy = {
       heading: "Me encargo de la parte técnica de tu producto",
       lead: "Decido cómo se construye, lo desarrollo y respondo cuando algo falla, desde la primera versión hasta que lo usa gente cada día.",
       detail:
-        "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. Hoy llevo Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
+        "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. He construido Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
       ctaCall: "Reservar una llamada",
-      ctaCase: "Ver el caso SEO de Snowy",
+      ctaCase: "Ver casos de éxito",
       chart: {
         title: "Clics diarios desde Google en Snowy",
         ariaLabel:
@@ -964,8 +903,9 @@ export const es: Copy = {
         endLabel: "24 sep",
         caption: "Fuente: Google Search Console, 91 días.",
       },
-      productionTitle: "En producción",
-      productionText: "Productos que llevo hoy en producción.",
+      productionTitle: "Casos de éxito",
+      productionText:
+        "Ábrelos y pruébalos: son públicos y los usa gente cada día.",
       productionLink: "Ver el caso",
       production: [
         {
@@ -993,266 +933,24 @@ export const es: Copy = {
           route: "lariojameteo",
         },
       ],
-      metrics: [
-        {
-          value: 16830175,
-          label: "impresiones orgánicas",
-          detail: "en Snowy, los últimos 90 días",
-        },
-        {
-          value: 257346,
-          label: "clics desde búsqueda",
-          detail: "en ese mismo periodo",
-        },
-        {
-          value: 1400,
-          suffix: "+",
-          label: "usuarios registrados",
-          detail: "en Snowy",
-        },
-      ],
       formTitle: "Primero, una llamada de media hora",
-      formText:
-        "Me cuentas qué producto es y qué necesita. Después te mando una propuesta por escrito con lo que haría primero y la cuota mensual.",
-    },
-    seoService: {
-      title: "Consultor SEO técnico: auditoría e implementación",
-      description:
-        "Consultor SEO técnico freelance: auditoría SEO técnica de tu web e implementación de los cambios. Indexación, Core Web Vitals, renderizado de JavaScript y búsqueda con IA, con especialidad en React y Next.js.",
-      eyebrow: "Servicios · SEO técnico",
-      heading: "Consultor SEO técnico",
-      lead: "Reviso el SEO técnico de tu web y la dejo lista para Google y para los buscadores con IA. Como además soy desarrollador, los cambios los puedo implementar yo en tu repositorio.",
-      detail:
-        "Es el trabajo que hay detrás de Snowy, una plataforma de inteligencia meteorológica que sumó 16,8 millones de impresiones y 257.000 clics orgánicos en 90 días. Sirve para cualquier web, y donde más aporto es en productos hechos con React o Next.js.",
-      facts: [
-        { label: "Impresiones en Snowy", value: "16,8 M" },
-        { label: "Clics en 90 días", value: "257.346" },
-        { label: "Posición media", value: "8,1" },
-        { label: "Especialidad", value: "React y Next.js" },
-      ],
-      ctaPrimary: "Reservar una llamada",
-      ctaSecondary: "Ver el caso de Snowy",
-      forWhomTitle: "Cuándo tiene sentido",
-      forWhomText: "Situaciones en las que el problema suele ser técnico.",
-      forWhom: [
-        {
-          title: "Google no enseña tu web",
-          text: "El producto es bueno, pero las páginas no se indexan o salen por debajo de la competencia.",
-        },
-        {
-          title: "Vas a migrar",
-          text: "Cambio de dominio, de CMS o de framework. Un mapa de redirecciones bien hecho evita perder el tráfico que ya tienes.",
-        },
-        {
-          title: "Tu web está hecha en React o Next.js",
-          text: "Si el contenido depende de JavaScript, Google y los bots de IA pueden no ver lo mismo que tus usuarios.",
-        },
-        {
-          title: "Quieres salir en las respuestas de la IA",
-          text: "ChatGPT, Perplexity y los resúmenes de Google citan páginas que pueden leer y que aportan datos propios.",
-        },
-      ],
-      auditTitle: "Qué incluye la auditoría SEO técnica",
-      auditText:
-        "Las áreas que reviso, con los términos que vas a encontrar en el informe.",
-      audit: [
-        {
-          title: "Rastreo e indexación",
-          text: "robots.txt, meta robots, estado de indexación en Search Console, páginas descubiertas sin indexar, soft 404 y códigos de estado.",
-        },
-        {
-          title: "Arquitectura y enlazado interno",
-          text: "Profundidad de clics, páginas huérfanas, parámetros de URL y paginación.",
-        },
-        {
-          title: "Renderizado de JavaScript",
-          text: "Qué ve Googlebot en el HTML inicial y qué ve después de renderizar, y si el canonical y el noindex llegan desde el servidor.",
-        },
-        {
-          title: "Core Web Vitals",
-          text: "LCP, INP y CLS con datos de campo de usuarios reales, además de las pruebas de laboratorio.",
-        },
-        {
-          title: "Duplicados, canonicals y hreflang",
-          text: "Qué versión de cada página cuenta para Google y si las versiones por idioma o país están bien enlazadas.",
-        },
-        {
-          title: "Redirecciones y sitemaps",
-          text: "Cadenas, bucles y 302 que deberían ser 301. Sitemaps XML que solo incluyan URLs indexables y canónicas.",
-        },
-        {
-          title: "Datos estructurados",
-          text: "Que el marcado sea válido y diga lo mismo que la página.",
-        },
-        {
-          title: "Análisis de logs",
-          text: "Qué rastrean de verdad Googlebot, Bingbot y los bots de IA, y con qué frecuencia.",
-        },
-        {
-          title: "Búsqueda con IA",
-          text: "Acceso de los bots de ChatGPT y Perplexity en el robots.txt y en el CDN, contenido disponible sin JavaScript y datos propios que se puedan citar.",
-        },
-        {
-          title: "Migraciones",
-          text: "Mapa de redirecciones URL a URL antes del cambio y seguimiento en Search Console después.",
-        },
-      ],
-      deliverablesTitle: "Qué recibes",
-      deliverablesText:
-        "Un diagnóstico con la causa de cada problema y el orden en que conviene arreglarlo.",
-      deliverables: [
-        {
-          title: "Informe",
-          text: "Cada problema con su causa, dónde aparece y cómo se arregla.",
-        },
-        {
-          title: "Backlog priorizado",
-          text: "Las tareas ordenadas por impacto y esfuerzo, listas para meterlas en el sprint.",
-        },
-        {
-          title: "Sesión de presentación",
-          text: "Repasamos el informe juntos, con tu equipo si lo tienes.",
-        },
-        {
-          title: "Implementación, si la quieres",
-          text: "La hago yo en tu repositorio, con cambios que tu equipo puede revisar, y después lo valido en Search Console y en Bing Webmaster Tools.",
-        },
-      ],
-      jsTitle: "SEO para React y Next.js",
-      jsText: "Donde más se nota que quien revisa también programa.",
-      js: [
-        {
-          title: "Renderizado en servidor",
-          text: "SSR, SSG o ISR según lo que tarda en caducar cada página, para que Google y los bots de IA reciban el contenido en el primer HTML.",
-        },
-        {
-          title: "Rendimiento",
-          text: "Hidratación, peso del JavaScript e imágenes. Es lo primero que miro cuando el LCP o el INP salen mal.",
-        },
-        {
-          title: "Metadatos y enlazado desde el código",
-          text: "Títulos, canonical, hreflang y enlaces con href real generados por el propio producto, sin depender de que alguien los rellene a mano.",
-        },
-      ],
-      search: {
-        title: "Donde Google no tiene respuesta propia",
-        text: "Una página para cada búsqueda concreta. Esta es la que mejor funciona en Snowy.",
-        query: "bandera playa guardamar del segura hoy",
-        domain: "snowy.es",
-        path: "playas › guardamar-centro",
-        resultTitle:
-          "Playa Centro de Guardamar hoy: estado del mar, oleaje y banderas",
-        resultSnippet:
-          "Hoy en Playa Centro de Guardamar (Guardamar del Segura, Alicante): mar marejadilla, bandera verde prevista por oleaje, olas de 0,5 m, agua a 26°.",
-        badge: "Posición 1,8, entra el 41 %",
-        caption:
-          "Título y descripción reales de la página. Posición y porcentaje de clics de Search Console, 90 días.",
-      },
-      chart: {
-        title: "Clics diarios desde Google en Snowy",
-        ariaLabel:
-          "Clics diarios desde Google en Snowy entre el 26 de junio y el 24 de septiembre de 2026, con un máximo de 27.351 el 12 de agosto, día del eclipse.",
-        peakLabel: "27.351 clics el día del eclipse",
-        startLabel: "26 jun",
-        endLabel: "24 sep",
-        caption: "Fuente: Google Search Console, 91 días.",
-      },
-      render: {
-        before: {
-          label: "Web que depende de JavaScript",
-          caption:
-            "El bot recibe una página vacía. El contenido aparece al ejecutar el JavaScript, y los bots de IA no lo ejecutan.",
-        },
-        after: {
-          label: "Snowy, renderizada en el servidor",
-          caption:
-            "Lo que recibió OAI-SearchBot, el bot de búsqueda de ChatGPT, el 26 de septiembre de 2026.",
-        },
-      },
-      vitalsTitle: "Core Web Vitals",
-      vitalsText:
-        "Las tres métricas con las que Google mide la experiencia de carga, con los umbrales que publica.",
-      vitals: [
-        {
-          name: "LCP",
-          full: "Largest Contentful Paint",
-          good: "≤ 2,5 s",
-          poor: "> 4 s",
-          text: "Cuánto tarda en pintarse lo principal de la página.",
-        },
-        {
-          name: "INP",
-          full: "Interaction to Next Paint",
-          good: "≤ 200 ms",
-          poor: "> 500 ms",
-          text: "Cuánto tarda la página en responder cuando tocas algo.",
-        },
-        {
-          name: "CLS",
-          full: "Cumulative Layout Shift",
-          good: "≤ 0,1",
-          poor: "> 0,25",
-          text: "Cuánto se mueve el contenido mientras carga.",
-        },
-      ],
-      vitalsScale: { good: "Bueno", improve: "Mejorable", poor: "Malo" },
-      faqTitle: "Preguntas frecuentes",
-      faqText: "Lo que se suele preguntar antes de encargar una auditoría.",
-      faq: [
-        {
-          question: "¿En qué se diferencia de una agencia de SEO?",
-          answer:
-            "Me centro en la parte técnica y, como soy desarrollador, puedo implementar los cambios en tu código en lugar de dejarte una lista para tu equipo. No hago campañas ni redacción de contenidos.",
-        },
-        {
-          question: "¿Qué es el SEO para IA, o GEO?",
-          answer:
-            "Es preparar tu web para que los buscadores con IA la entiendan y la citen, como los resúmenes de Google o ChatGPT. La base es la misma que la del SEO técnico, con dos añadidos: dejar pasar a sus bots y servir el contenido sin depender de JavaScript.",
-        },
-        {
-          question: "¿Hace falta un llms.txt?",
-          answer:
-            "Google ha dicho que no lo usa y que no hacen falta ficheros especiales para la IA. Se puede publicar, pero no es lo que te va a hacer aparecer. Lo que cuenta es que el contenido sea accesible y aporte datos propios.",
-        },
-        {
-          question: "¿Implementas tú los cambios?",
-          answer:
-            "Si quieres, sí. La auditoría y la implementación se presupuestan por separado, así que puedes encargar solo el diagnóstico.",
-        },
-        {
-          question: "¿Cuánto cuesta?",
-          answer:
-            "Depende del tamaño de la web y de si incluye implementación. Después de una llamada de media hora te mando una propuesta cerrada por escrito.",
-        },
-        {
-          question: "¿Trabajas solo con Next.js?",
-          answer:
-            "No. Reviso cualquier web. React y Next.js son donde más aporto porque es el stack con el que desarrollo a diario.",
-        },
-      ],
-      closingTitle: "¿Revisamos el SEO de tu web?",
-      closingText:
-        "Media hora de llamada para ver tu caso. Después te mando por escrito qué haría y cuánto costaría.",
-      closingCta: "Reservar una llamada",
-      closingSecondary: "Ver servicios",
     },
     snowySeo: {
       title: "Caso técnico: SEO de Snowy",
       description:
-        "El SEO técnico que llevó a Snowy a 16,8 millones de impresiones y 257.000 clics orgánicos en 90 días, medidos en Search Console, y cómo lo aplico a otras webs, también de cara a los buscadores con IA.",
+        "El SEO técnico que llevó a Snowy a 16,8 millones de impresiones y 257.000 clics orgánicos en 90 días, medidos en Search Console, también de cara a los buscadores con IA.",
       eyebrow: "Caso técnico · Snowy",
       heading: "SEO técnico de Snowy: 257.000 clics en 90 días",
-      lead: "16,8 millones de impresiones en Google en tres meses, sin un euro en publicidad. Este es el trabajo técnico que hay detrás, y es el mismo que aplico cuando reviso otra web.",
+      lead: "16,8 millones de impresiones en Google en tres meses, sin un euro en publicidad. Este es el trabajo técnico que hay detrás.",
       detail:
-        "Snowy es una plataforma meteorológica en Next.js. Llevo su desarrollo, y el SEO técnico va dentro. Las cifras son de Search Console, del 26 de junio al 24 de septiembre de 2026.",
+        "Snowy es una plataforma meteorológica en Next.js. Soy su fundador y la he construido yo, SEO técnico incluido. Las cifras son de Search Console, del 26 de junio al 24 de septiembre de 2026.",
       facts: [
         { label: "Impresiones", value: "16,8 M" },
         { label: "Clics", value: "257.346" },
         { label: "Posición media", value: "8,1" },
         { label: "URLs en el sitemap", value: "7.538" },
       ],
-      ctaPrimary: "Revisar el SEO de mi web",
-      ctaSecondary: "Ver el caso de Snowy",
+      ctaPrimary: "Ver el caso de Snowy",
       workTitle: "Qué se hizo",
       workText:
         "El trabajo técnico, de lo que más pesa en el resultado a lo que menos.",
@@ -1308,25 +1006,18 @@ export const es: Copy = {
       ],
       resultNote:
         "La consulta que mejor funciona es «bandera playa Guardamar del Segura hoy»: posición 1,8, y entra el 41 % de quien la ve.",
-      lessonsTitle: "Qué aplico al revisar tu web",
-      lessonsText:
-        "Lo que enseñan estos números antes de tocar una sola página.",
+      lessonsTitle: "Qué aprendí",
+      lessonsText: "Dos decisiones que explican buena parte de estos números.",
       lessons: [
         {
           title: "Ir a las búsquedas que se pueden ganar",
-          text: "Para «el tiempo en…» Google pone su propio panel arriba y esas páginas de Snowy convierten un 0,1 %. Para «bandera playa Guardamar hoy» no lo tiene, y entra el 41 % de quien la ve. Antes de crear páginas miro qué búsquedas tienen hueco de verdad.",
+          text: "Para «el tiempo en…» Google pone su propio panel arriba y esas páginas de Snowy convierten un 0,1 %. Para «bandera playa Guardamar hoy» no lo tiene, y entra el 41 % de quien la ve. Por eso el esfuerzo fue a las búsquedas con hueco de verdad.",
         },
         {
           title: "Llegar antes que el pico",
-          text: "El eclipse trajo 27.351 clics en un solo día porque las páginas de cada ciudad llevaban semanas indexadas cuando llegó la fecha. Lo que tu negocio sabe que va a pasar se prepara con tiempo.",
+          text: "El eclipse trajo 27.351 clics en un solo día porque las páginas de cada ciudad llevaban semanas indexadas cuando llegó la fecha. Las del eclipse de 2027 ya están preparadas.",
         },
       ],
-      closingTitle:
-        "¿Tu web no aparece en Google ni en las respuestas de la IA?",
-      closingText:
-        "Lo vemos en una llamada de media hora y después te mando por escrito qué cambiaría y cuánto costaría.",
-      closingCta: "Reservar una llamada",
-      closingSecondary: "Ver servicios",
       source:
         "Fuente: Google Search Console, propiedad snowy.es, del 26-06-2026 al 24-09-2026. Clics por sección agrupados por URL.",
       chart: {
@@ -1346,26 +1037,28 @@ export const es: Copy = {
       description:
         "Cómo está construida Snowy, plataforma meteorológica en producción: arquitectura, datos en tiempo real, radar, SEO e IA, contado por dentro.",
       eyebrow: "En producción",
-      heading:
-        "Snowy: plataforma meteorológica con mapas, datos en tiempo real e IA.",
+      heading: "Snowy: el tiempo de toda España, en directo",
       facts: [
-        { label: "Rol", value: "Diseño, desarrollo e infraestructura" },
+        {
+          label: "Rol",
+          value: "Fundador: diseño, desarrollo e infraestructura",
+        },
         { label: "Periodo", value: "Desde 2025, en activo" },
         {
           label: "Ámbito",
           value: "Producto completo, de la base de datos al SEO",
         },
-        { label: "Alcance", value: "16,8 M de impresiones en 90 días" },
+        { label: "Red", value: "Más de 1.800 estaciones en directo" },
       ],
       lead: "Snowy es una plataforma meteorológica con previsión, mapas, estaciones, avisos, embalses, calidad del aire y terremotos.",
       detail:
-        "Combina los principales modelos meteorológicos en una única previsión que indica cuánta confianza merece, genera su propio radar a partir de los datos de origen y dispone de un asistente que responde con los datos de la red. En los últimos tres meses ha registrado 16,8 millones de impresiones en Google, 257.000 clics y más de 1.400 usuarios registrados.",
+        "Combina los principales modelos meteorológicos en una única previsión que indica cuánta confianza merece, genera su propio radar a partir de los datos de origen y dispone de un asistente que responde con los datos de la red. Entre junio y septiembre de 2026 registró 16,8 millones de impresiones en Google, 257.000 clics y más de 1.400 usuarios registrados.",
       ctaPrimary: "Abrir Snowy",
       ctaSecondary: "Ver el caso de SEO",
-      imageAlts: {
-        home: "Modelos meteorológicos de Snowy con el mapa de temperatura del ECMWF sobre España",
-        stations: "Mapa de estaciones meteorológicas en Snowy",
-        radar: "Mapa meteorológico de Snowy con radar, avisos y estaciones",
+      shot: {
+        caption:
+          "Las pistas de Formigal en 3D, con sus remontes y sus picos. Imagen PNOA © Instituto Geográfico Nacional, trazado de OpenStreetMap.",
+        alt: "Mapa 3D de Snowy con las pistas de Formigal sobre el relieve del Pirineo",
       },
       details: {
         eyebrow: "Detalles",
@@ -1392,54 +1085,10 @@ export const es: Copy = {
           },
         ],
       },
-      product: {
-        eyebrow: "Producto",
-        title: "Qué es Snowy",
-        text: "Una plataforma meteorológica para España: predicción multi-modelo sobre datos en vivo, con mapas interactivos y un asistente que responde en lenguaje normal.",
-      },
-      convergence: {
-        eyebrow: "El problema de fondo",
-        title: "Los modelos no siempre coinciden.",
-        text: "Cada fuente da un pronóstico distinto para el mismo punto, y cuanto más lejos se mira, más se separan entre sí. Snowy da una sola respuesta y dice cuánto se puede uno fiar de ella.",
-        ticks: [
-          { at: 0.02, label: "Ahora" },
-          { at: 0.42, label: "+3 días" },
-          { at: 0.98, label: "+10 días" },
-        ],
-        spreadLabel: "Dispersión entre modelos",
-        answerLabel: "La respuesta",
-        note: "Esquema del comportamiento, no una medición: lo que se representa es que la incertidumbre crece con el alcance.",
-      },
-      features: [
-        {
-          title: "Predicción multi-modelo",
-          text: "Comparación de modelos meteorológicos, predicción por localidades y herramientas para entender incertidumbre.",
-        },
-        {
-          title: "Mapa meteorológico",
-          text: "Radar, estaciones, avisos, terremotos, calidad del aire y capas ambientales en una interfaz interactiva.",
-        },
-        {
-          title: "Estaciones en vivo",
-          text: "Red de estaciones con datos en vivo e históricos, a la que cualquier usuario puede conectar la suya.",
-        },
-        {
-          title: "Contenido SEO",
-          text: "Páginas indexables para localidades, fenómenos, polen, calidad del aire, embalses y WikiMeteo.",
-        },
-        {
-          title: "Asistente IA",
-          text: "Conversación, voz, herramientas especializadas y respuestas apoyadas en datos meteorológicos.",
-        },
-      ],
-      traction: {
-        title: "Crecimiento orgánico, sin inversión en publicidad.",
-        text: "En los últimos tres meses: 16,8 millones de impresiones en búsqueda orgánica, 257.000 clics y una posición media de 8.",
-      },
       seo: {
         eyebrow: "SEO y datos",
         title: "Siete organismos oficiales, un mismo modelo de datos.",
-        text: "Cada fuente publica sus datos a su manera. Snowy los pasa a un modelo interno común y calcula de antemano lo más costoso, para que cada página cargue rápido y Google pueda indexarla.",
+        text: "Cada fuente publica sus datos a su manera. Snowy los pasa a un modelo interno común y calcula de antemano lo más costoso, para que cada página cargue rápido y Google pueda indexarla. Los mismos datos se ofrecen por API en Snowy Developer.",
         sourcesTitle: "Fuentes integradas",
         sources: [
           {
@@ -1487,8 +1136,8 @@ export const es: Copy = {
         ],
       },
       models: {
-        title: "Modelos, de los mapas a la estratosfera",
-        text: "Es la sección que más ha crecido en Snowy. Lleva los modelos profesionales a mapas y gráficas que se entienden sin ser meteorólogo, y todo se puede descargar y compartir.",
+        title: "Los modelos profesionales, para cualquiera",
+        text: "Doce modelos, el satélite y el seguimiento de borrascas en mapas que se entienden sin ser meteorólogo. Todo se puede descargar y compartir.",
         items: [
           {
             key: "maps",
@@ -1503,30 +1152,24 @@ export const es: Copy = {
             alt: "Imagen en color de Meteosat sobre la península ibérica de noche en snowy.es",
           },
           {
-            key: "point",
-            name: "En un punto",
-            text: "Lo que prevé cada modelo en un lugar concreto, cuánto coinciden entre sí y la cota de nieve calculada a partir del perfil vertical de la atmósfera.",
-            alt: "Previsión de los próximos siete días en Madrid con varios modelos en snowy.es",
-          },
-          {
-            key: "vortex",
-            name: "Vórtice polar",
-            text: "La fuerza del vórtice polar frente a lo normal y a su récord, la probabilidad de un calentamiento súbito y lo que prevén los modelos para las semanas siguientes.",
-            alt: "Panel del vórtice polar con el viento a 60 grados norte en snowy.es",
-          },
-          {
             key: "airMasses",
             name: "Masas de aire",
             text: "De dónde viene el aire que hay sobre un lugar y hacia dónde va, con trayectorias a varias alturas calculadas con el ECMWF.",
             alt: "Trayectorias de las masas de aire que llegan a Logroño en snowy.es",
           },
           {
-            key: "teleconnections",
-            name: "Teleconexiones",
-            text: "NAO, AO, PNA, MJO, QBO y ENSO: en qué fase están, qué prevé el ensemble y qué ha supuesto cada fase en la Península.",
-            alt: "Panel de teleconexiones con los índices NAO, AO, PNA, MJO, QBO y ENSO en snowy.es",
+            key: "storms",
+            name: "Borrascas",
+            text: "Por dónde irán las borrascas del Atlántico y de Europa en los próximos diez días, con la presión que tendrán en su centro.",
+            alt: "Mapa de snowy.es con las trayectorias previstas de las borrascas del Atlántico norte y Europa",
           },
         ],
+      },
+      climate: {
+        title: "Las temperaturas desde 1950, en una imagen",
+        text: "Cada cresta es un año y muestra cómo se repartieron sus días entre más fríos y más cálidos de lo normal. Detrás están las series históricas de toda España; cualquiera puede buscar su pueblo y ver cuánto ha cambiado.",
+        ridgesAlt:
+          "Gráfico de crestas de Snowy con los días de cada año en España desde 1950, del azul al rojo",
       },
       press: {
         eyebrow: "Prensa",
@@ -1554,51 +1197,6 @@ export const es: Copy = {
           },
         ],
       },
-      metrics: [
-        {
-          value: "12",
-          label: "modelos",
-          detail: "ECMWF, GFS, ICON, AROME, HARMONIE y más",
-        },
-        {
-          value: "1.800+",
-          label: "estaciones",
-          detail: "en directo, red oficial y comunidad",
-        },
-        {
-          value: "370+",
-          label: "embalses",
-          detail: "estado y evolución en España",
-        },
-        { value: "1.000+", label: "términos", detail: "WikiMeteo en español" },
-        {
-          value: "20+",
-          label: "herramientas IA",
-          detail: "asistente, voz y decisiones diarias",
-        },
-        {
-          value: "10+",
-          label: "capas de mapa",
-          detail: "radar, estaciones, riesgos y aire",
-        },
-      ],
-      tractionMetrics: [
-        {
-          value: "16,8M",
-          label: "impresiones",
-          detail: "últimos 3 meses en búsqueda orgánica",
-        },
-        {
-          value: "242k",
-          label: "clics",
-          detail: "tráfico captado desde Google en 3 meses",
-        },
-        {
-          value: "1.400+",
-          label: "usuarios registrados",
-          detail: "base propia para comunidad y nuevas funcionalidades",
-        },
-      ],
       mediaMentions: [
         {
           outlet: "El Confidencial",
@@ -1661,24 +1259,29 @@ export const es: Copy = {
     lariojameteo: {
       title: "LaRiojaMeteo",
       description:
-        "Caso de proyecto LaRiojaMeteo: la web meteorológica de La Rioja y su app, donde Jorge Carrera Diez es socio y responsable técnico.",
-      eyebrow: "Colaboración",
+        "Caso de proyecto LaRiojaMeteo: la web meteorológica de La Rioja y su app, de la que Jorge Carrera Diez es cofundador y CTO.",
+      eyebrow: "Cofundador y CTO",
       heading: "LaRiojaMeteo: la web del tiempo en La Rioja y su app.",
       facts: [
-        { label: "Rol", value: "Socio y responsable técnico" },
+        { label: "Rol", value: "Cofundador y CTO" },
         { label: "Periodo", value: "Desde 2024" },
         { label: "Ámbito", value: "Web, app, SEO y datos en directo" },
         { label: "Origen", value: "Proyecto en marcha desde 2012" },
       ],
-      lead: "Colaboro como socio y responsable técnico en LaRiojaMeteo, la web meteorológica de referencia en La Rioja y Logroño, y en su app: predicciones, análisis, datos en directo, noticias, guías y comunidad.",
+      lead: "Soy cofundador y CTO de LaRiojaMeteo, la web meteorológica de referencia en La Rioja y Logroño, y de su app: predicciones, análisis, datos en directo, noticias, guías y comunidad.",
       cta: "Visitar LaRiojaMeteo",
       appCta: "Ver la app en Google Play",
-      imageAlt:
-        "Home de LaRiojaMeteo con portada, categorías y último artículo",
+      shot: {
+        caption:
+          "Lo que ha llovido en La Rioja en 2026, hasta el 13 de diciembre. El mapa se actualiza solo cada hora.",
+        alt: "Mapa de La Rioja Meteo con la precipitación acumulada en 2026 y las veinte estaciones con más lluvia",
+        phoneAlt:
+          "Previsión y mapa de pistas de Valdezcaray en la app de La Rioja Meteo",
+      },
       timeline: {
         eyebrow: "Trayectoria",
-        title: "De blog meteorológico regional a ecosistema con Snowy.",
-        text: "LaRiojaMeteo aporta historia, comunidad, conocimiento local y distribución editorial. Snowy aporta producto, datos, IA e infraestructura.",
+        title: "De blog del tiempo a web y app con datos en directo.",
+        text: "El proyecto empezó en 2012 y desde 2020 se llama La Rioja Meteo. Desde 2024 dirijo la parte técnica. En 2025 lanzamos Snowy, que desde entonces aporta los datos, y en 2026 llegó la app.",
       },
       app: {
         title: "El tiempo de cada municipio de La Rioja, en el móvil.",
@@ -1768,33 +1371,6 @@ export const es: Copy = {
           },
         ],
       },
-      metrics: [
-        {
-          value: "2012",
-          label: "origen",
-          detail: "inicio del proyecto meteorológico original",
-        },
-        {
-          value: "2020",
-          label: "La Rioja Meteo",
-          detail: "evolución hacia la marca actual",
-        },
-        {
-          value: "2024",
-          label: "Me incorporo",
-          detail: "aportación técnica y visión de producto",
-        },
-        {
-          value: "2025",
-          label: "Snowy",
-          detail: "lanzamiento del producto meteorológico avanzado",
-        },
-        {
-          value: "2026",
-          label: "App",
-          detail: "lanzamiento de la app",
-        },
-      ],
     },
     eqx: {
       title: "Elite Quality Index",
@@ -1808,13 +1384,10 @@ export const es: Copy = {
       ctaPrimary: "Ver elitequality.org",
       ctaSecondary: "Informes oficiales",
       facts: [],
-      imageAlts: {
-        home: "Portada de elitequality.org con el mapa mundial del Elite Quality Index",
-        homeMobile: "Portada de elitequality.org en un móvil",
-      },
+      shotCaption: "Puntuación de 151 países en la edición de 2026",
       tools: {
         title: "Del informe a la web",
-        text: "Cuatro herramientas trasladan los resultados del índice a un formato interactivo.",
+        text: "El mapa de la cabecera se puede explorar en la web, con la puntuación del índice y la de sus dos subíndices. La clasificación, el gráfico y el comparador lo completan.",
         items: [
           {
             key: "map",
@@ -1888,10 +1461,6 @@ export const es: Copy = {
       ctaPrimary: "Ver valuecreation.org",
       ctaSecondary: "Informes oficiales",
       facts: [],
-      imageAlts: {
-        home: "Portada de valuecreation.org con la pregunta del rating y sus cifras principales",
-        homeMobile: "Portada de valuecreation.org en un móvil",
-      },
       compare: {
         book: "Informe VCr2026, página 312",
         bookAlt: "Ficha de RTX Corporation en el informe impreso VCr2026",
@@ -1901,7 +1470,7 @@ export const es: Copy = {
       },
       tools: {
         title: "Del informe a la web",
-        text: "Tres herramientas trasladan los resultados del informe a un formato interactivo.",
+        text: "La matriz de la cabecera sitúa hasta tres empresas según el valor que crean y su rentabilidad. Las fichas y el comparador la completan.",
         items: [
           {
             key: "scorecard",
@@ -1966,85 +1535,42 @@ export const es: Copy = {
     imageAlt:
       "Secuencia del radar de lluvia de Snowy sobre la península, con las estaciones meteorológicas en vivo",
   },
-  stickyShowcase: {
-    eyebrow: "Snowy",
-    title: "Del dato disperso a una herramienta útil.",
-    imageAlt:
-      "Modelos meteorológicos de Snowy con el mapa de temperatura del ECMWF sobre España",
-    steps: [
-      {
-        title: "Reunir fuentes muy distintas",
-        text: "Datos públicos de organismos oficiales, estaciones meteorológicas de particulares y valores que Snowy calcula a partir de los modelos. El trabajo consiste en ordenarlos y presentarlos de forma que ayuden a decidir en el día a día.",
-        image: "/images/snowy-stations-map.webp",
-        imageAlt: "Mapa de las estaciones meteorológicas en directo de Snowy",
-      },
-      {
-        title: "Snowy Developer, los datos por API",
-        text: "Snowy Developer es el portal que ofrece esos datos a quien quiera integrarlos en sus propios servicios, con documentación pública y una demostración en vivo sin registro.",
-        image: "/images/snowy-developers.webp",
-        imageAlt: "Portal Snowy Developer: la API meteorológica de Snowy",
-      },
-    ],
-  },
-  bigStat: {
-    value: 16830175,
-    label:
-      "impresiones en búsqueda orgánica para Snowy en los últimos 90 días, sin inversión en publicidad.",
-    support: [
-      { value: "257.000", label: "visitas desde búsqueda" },
-      { value: "8,1", label: "posición media en Google" },
-      { value: "1.400+", label: "usuarios registrados" },
-    ],
-    link: "Ver el caso de Snowy",
+  eclipse: {
+    title: "El día del eclipse, 27.351 visitas desde Google.",
+    text: "Las páginas de Snowy para cada ciudad llevaban semanas preparadas cuando llegó el 12 de agosto de 2026. Entre junio y septiembre, Snowy sumó 257.000 visitas desde el buscador, sin pagar publicidad.",
+    link: "Cómo se trabajó el SEO de Snowy",
   },
   situations: {
     title: "En qué puedo ayudarte",
-    lead: "Trabajo con empresas y fundaciones que tienen o quieren lanzar un producto digital y no tienen un responsable técnico propio. Suelen llamarme en uno de estos momentos.",
+    lead: "Trabajo con empresas y fundaciones que tienen o quieren lanzar un producto digital y no tienen un responsable técnico propio. Suelen llegar con una de estas tres frases.",
     items: [
       {
-        title: "Tienes una idea y necesitas la primera versión",
+        title: "Tengo una idea y necesito la primera versión",
         text: "Decidimos juntos qué entra en la primera versión, la construyo y la publico con el despliegue, la analítica y el SEO preparados desde el primer día.",
         example: "Así nacieron Snowy y la app de La Rioja Meteo",
         route: "snowy",
-        sky: "growth",
       },
       {
-        title: "Tienes un producto en marcha y nadie técnico a cargo",
+        title: "Mi producto funciona, pero nadie técnico está a cargo",
         text: "Me hago cargo de la parte técnica: resuelvo lo urgente, ordeno lo que frena el producto y sigo a cargo cada mes, con avances que puedes ver.",
-        example:
-          "Así llevo los productos digitales del Elite Quality Index y del Value Creation Rating",
+        example: "Así fue con el Elite Quality Index",
         route: "eqx",
-        sky: "trails",
       },
       {
-        title: "Quieres aprovechar la IA en tu producto o en tu equipo",
+        title: "Quiero usar IA y no sé por dónde empezar",
         text: "Integro agentes de IA en las tareas donde ahorran horas, con revisión y pruebas antes de que nada llegue a producción. Tu equipo se queda con el método.",
-        example: "Así desarrollo cada día mis propios productos",
+        example: "Cómo trabajo con agentes de IA",
         route: "experience",
         hash: "#ia",
-        sky: "signals",
-      },
-      {
-        title: "Quieres que te encuentren en Google y en la IA",
-        text: "Reviso el SEO técnico de tu web y la dejo lista para Google y para los buscadores con IA. Va incluido en los otros tres casos y también lo hago como encargo aparte.",
-        example: "Ver el servicio de SEO técnico",
-        route: "seoService",
-        sky: "radar",
       },
     ],
   },
   founder: {
-    title: "Quién está detrás",
+    title: "Soy Jorge, y la parte técnica la llevo yo",
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
-      {
-        lead: "Soy Jorge Carrera Diez, ingeniero informático por la Universidad de La Rioja y colegiado.",
-        text: "Llevo más de cinco años construyendo software en producción, y he liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
-      },
-      {
-        lead: "Hoy soy el responsable técnico de los productos digitales del Elite Quality Index y del Value Creation Rating.",
-        text: "Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
-      },
+      "Soy ingeniero informático por la Universidad de La Rioja, colegiado, y llevo más de cinco años construyendo software en producción. He liderado la parte técnica de proyectos para Inditex, Openbank y VidaCaixa.",
+      "He fundado Snowy y soy cofundador y CTO de La Rioja Meteo. También he construido los productos digitales del Elite Quality Index y del Value Creation Rating. Trabajo directamente con cada cliente: quien habla contigo es quien decide y construye.",
     ],
     cv: "Ver CV",
   },
@@ -2056,8 +1582,7 @@ export const es: Copy = {
     minimaLabel: "mínima",
     maximaLabel: "máxima",
     leidoLabel: "leído",
-    texto:
-      "Estos números no están escritos en la página: los acaba de servir la API de Snowy, la misma que se explica más abajo.",
+    texto: "Son datos en directo de la API de Snowy.",
     enlace: "Abrir el mapa",
   },
   caseCta: {

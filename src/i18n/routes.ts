@@ -13,7 +13,6 @@ export const routeKeys = [
   "cv",
   "contact",
   "services",
-  "seoService",
 ] as const;
 
 export type RouteKey = (typeof routeKeys)[number];
@@ -31,7 +30,6 @@ const paths: Record<Locale, Record<RouteKey, string>> = {
     cv: "/cv",
     contact: "/contacto",
     services: "/servicios",
-    seoService: "/servicios/seo-tecnico",
   },
   en: {
     home: "/en",
@@ -45,7 +43,6 @@ const paths: Record<Locale, Record<RouteKey, string>> = {
     cv: "/en/cv",
     contact: "/en/contact",
     services: "/en/services",
-    seoService: "/en/services/technical-seo",
   },
 };
 

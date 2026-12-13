@@ -10,23 +10,19 @@ export function FounderSection({ locale }: { locale: Locale }) {
   return (
     <Section id="quien">
       <Reveal className="founder">
-        <div className="founder-side">
-          <h2 className="t-section founder-title">{copy.title}</h2>
-          <span className="founder-frame">
-            <Image
-              src="/images/jorge-carrera-diez.webp"
-              alt={copy.photoAlt}
-              width={1122}
-              height={1402}
-              sizes="(min-width: 1024px) 18rem, 14rem"
-              className="founder-photo"
-            />
-          </span>
-        </div>
+        <Image
+          src="/images/jorge-recorte.webp"
+          alt={copy.photoAlt}
+          width={1032}
+          height={1248}
+          sizes="(min-width: 1024px) 26rem, 90vw"
+          className="founder-photo"
+        />
         <div className="founder-body">
+          <h2 className="founder-title">{copy.title}</h2>
           {copy.paragraphs.map((paragraph) => (
-            <p key={paragraph.lead} className="founder-text">
-              <strong>{paragraph.lead}</strong> {paragraph.text}
+            <p key={paragraph} className="founder-text">
+              {paragraph}
             </p>
           ))}
           <div className="founder-actions">

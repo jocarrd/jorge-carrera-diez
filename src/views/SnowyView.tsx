@@ -1,39 +1,60 @@
 import Image from "next/image";
 import { CaseCta, CaseHero } from "@/components/case";
-import { ShotGrid } from "@/components/projects/ShotGrid";
-import {
-  BrowserFrame,
-  ButtonLink,
-  MetricCard,
-  Section,
-  Rail,
-  SectionHeader,
-} from "@/components/ui";
+import { Plates } from "@/components/projects/Plates";
+import { ButtonLink, Section, Rail, SectionHeader } from "@/components/ui";
 import { RadarScrub } from "@/components/home/RadarScrub";
-import { StickyShowcase } from "@/components/home/StickyShowcase";
 import { SourceGrid } from "@/components/visual/SourceGrid";
-import { SpreadCone } from "@/components/visual/SpreadCone";
 import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath } from "@/i18n/routes";
 
-const MODEL_SHOTS: Record<string, string> = {
-  maps: "mapas",
-  satellite: "satelite",
-  point: "punto",
-  vortex: "vortice",
-  airMasses: "masas",
-  teleconnections: "teleconexiones",
+const TINT = "#3b7bff";
+
+type ModelKey = "maps" | "satellite" | "airMasses" | "storms";
+
+const MODEL_SHOTS: Record<
+  ModelKey,
+  { src: string; width: number; height: number }
+> = {
+  maps: {
+    src: "/images/casos/snowy-temperatura.webp",
+    width: 1278,
+    height: 991,
+  },
+  satellite: {
+    src: "/images/casos/snowy-satelite.webp",
+    width: 1348,
+    height: 1050,
+  },
+  airMasses: {
+    src: "/images/casos/snowy-masas.webp",
+    width: 1345,
+    height: 906,
+  },
+  storms: {
+    src: "/images/casos/snowy-borrascas.webp",
+    width: 1252,
+    height: 909,
+  },
 };
+
+const MODEL_COLUMNS: ModelKey[][] = [
+  ["maps", "storms"],
+  ["satellite", "airMasses"],
+];
 
 export function SnowyView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.snowy;
+  const modelPlates = MODEL_COLUMNS.map((keys) =>
+    copy.models.items
+      .filter((item) => keys.includes(item.key))
+      .map((item) => ({ ...item, ...MODEL_SHOTS[item.key] })),
+  );
 
   return (
     <main>
       <CaseHero
-        tint="#3b7bff"
-        eyebrow={copy.eyebrow}
+        tint={TINT}
         heading={copy.heading}
         lead={copy.lead}
         detail={copy.detail}
@@ -49,86 +70,46 @@ export function SnowyView({ locale }: { locale: Locale }) {
             </ButtonLink>
           </>
         }
-      />
-
-      <section className="border-y border-[var(--line)] bg-[var(--panel)] py-10 sm:py-20 lg:py-24">
-        <div className="mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8">
-          <BrowserFrame label={site.snowyDomain}>
-            <Image
-              src="/images/snowy-home.webp"
-              alt={copy.imageAlts.home}
-              width={1365}
-              height={1049}
-              className="h-auto w-full"
-              priority
-            />
-          </BrowserFrame>
-        </div>
-      </section>
-
-      <Section>
-        <SectionHeader
-          title={copy.convergence.title}
-          text={copy.convergence.text}
-        />
-        <div className="mt-12">
-          <SpreadCone
-            ticks={copy.convergence.ticks}
-            spreadLabel={copy.convergence.spreadLabel}
-            answerLabel={copy.convergence.answerLabel}
+        caption={copy.shot.caption}
+        visual={
+          <Image
+            src="/images/casos/snowy-pistas.webp"
+            alt={copy.shot.alt}
+            width={1160}
+            height={1240}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            priority
           />
-          <p className="mt-6 text-[14px] leading-[1.5] text-[var(--muted)]">
-            {copy.convergence.note}
-          </p>
-        </div>
-      </Section>
-
-      <Section className="section-band">
-        <SectionHeader title={copy.product.title} text={copy.product.text} />
-        <div className="mt-12">
-          <div className="grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
-            {copy.features.map((item) => (
-              <div key={item.title} className="area">
-                <h3 className="area-title">{item.title}</h3>
-                <p className="area-text">{item.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </Section>
+        }
+      />
 
       <Section>
         <SectionHeader title={copy.models.title} text={copy.models.text} />
-        <div className="mt-12">
-          <ShotGrid
-            label={site.snowyDomain}
-            shots={copy.models.items.map((item) => ({
-              ...item,
-              src: `/images/snowy/modelos/${MODEL_SHOTS[item.key]}.webp`,
-              width: 1920,
-              height: 1200,
-            }))}
-          />
-        </div>
+        <Plates columns={modelPlates} />
       </Section>
 
       <RadarScrub locale={locale} />
 
       <Section>
-        <SectionHeader title={copy.traction.title} text={copy.traction.text} />
-        <div className="mt-10 grid gap-x-8 gap-y-9 md:grid-cols-3">
-          {copy.tractionMetrics.map((metric) => (
-            <MetricCard key={metric.label} metric={metric} />
-          ))}
-        </div>
-        <div className="mt-9 grid grid-cols-2 gap-x-8 gap-y-9 lg:grid-cols-6">
-          {copy.metrics.map((metric) => (
-            <MetricCard key={metric.label} metric={metric} />
-          ))}
+        <SectionHeader title={copy.climate.title} text={copy.climate.text} />
+        <div className="climate-ridges">
+          <picture>
+            <source
+              media="(max-width: 639px)"
+              srcSet="/images/casos/snowy-crestas-movil.webp"
+              width={780}
+              height={1655}
+            />
+            <img
+              src="/images/snowy-clima-crestas.webp"
+              alt={copy.climate.ridgesAlt}
+              width={2280}
+              height={1580}
+              loading="lazy"
+            />
+          </picture>
         </div>
       </Section>
-
-      <StickyShowcase locale={locale} />
 
       <Section>
         <SectionHeader title={copy.seo.title} text={copy.seo.text} />
@@ -187,10 +168,10 @@ export function SnowyView({ locale }: { locale: Locale }) {
           className="opendata mt-5"
         >
           <Image
-            src="/images/prensa/datos-gob.webp"
+            src="/images/casos/datos-gob.webp"
             alt={copy.press.openDataTitle}
-            width={1200}
-            height={800}
+            width={1130}
+            height={655}
             className="opendata-shot"
             sizes="(min-width: 1024px) 32rem, 100vw"
           />
@@ -230,7 +211,7 @@ export function SnowyView({ locale }: { locale: Locale }) {
         </div>
       </Section>
 
-      <CaseCta locale={locale} tint="#3b7bff" />
+      <CaseCta locale={locale} />
     </main>
   );
 }

@@ -74,24 +74,6 @@ function FeatureCard({
             {project.impact}
           </p>
 
-          {project.metrics?.length ? (
-            <dl className="mt-8 grid max-w-[34rem] grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-4">
-              {project.metrics.slice(0, 4).map((metric) => (
-                <div key={metric.label}>
-                  <dt className="sr-only">{metric.label}</dt>
-                  <dd>
-                    <span className="block text-[1.5rem] font-semibold leading-none tracking-[-0.03em]">
-                      {metric.value}
-                    </span>
-                    <span className="proj-feature-text mt-1.5 block text-[14px] leading-[1.45]">
-                      {metric.label}
-                    </span>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          ) : null}
-
           <div className="mt-8">
             <ButtonLink
               href={routePath(locale, caseRoutes[project.slug])}

@@ -48,7 +48,6 @@ export function ClicksChart({ data, copy, className = "" }: ClicksChartProps) {
           <path d={area} className="clicks-chart-area" />
           <path
             d={line}
-            pathLength={1}
             vectorEffect="non-scaling-stroke"
             className="clicks-chart-line"
           />

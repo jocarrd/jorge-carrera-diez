@@ -1,5 +1,4 @@
-import { Container, Reveal, RevealGroup } from "@/components/ui";
-import { StarField } from "@/components/visual/CaseSky";
+import { Container, Reveal } from "@/components/ui";
 import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
 
@@ -8,22 +7,17 @@ export function ProcessSection({ locale }: { locale: Locale }) {
 
   return (
     <section id="como-trabajo" className="process-ed on-dark scroll-mt-20">
-      <StarField className="star-field" />
       <Container>
-        <Reveal className="process-ed-head">
-          <h2 className="process-ed-title">{process.title}</h2>
-          <p className="process-ed-text">{process.text}</p>
-        </Reveal>
-
-        <RevealGroup delay={90} className="process-ed-steps">
+        <h2 className="t-section">{process.title}</h2>
+        <div className="process-ed-story">
           {process.steps.map((step) => (
-            <div key={step.title} className="process-ed-step">
-              <span aria-hidden className="process-ed-node" />
-              <h3 className="process-ed-step-title">{step.title}</h3>
-              <p className="process-ed-step-text">{step.text}</p>
-            </div>
+            <Reveal key={step.title}>
+              <p>
+                <strong>{step.title}</strong> {step.text}
+              </p>
+            </Reveal>
           ))}
-        </RevealGroup>
+        </div>
       </Container>
     </section>
   );

@@ -13,6 +13,7 @@ export function ProjectsView({ locale }: { locale: Locale }) {
         label={getCopy(locale).sectionLabels.projects}
         title={copy.heading}
         lead={copy.text}
+        aligned
       />
       <Section>
         <div>

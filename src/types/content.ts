@@ -1,7 +1,5 @@
 import type { RouteKey } from "@/i18n/routes";
 
-export type SkyKind = "growth" | "trails" | "signals" | "radar";
-
 export type ExperienceItem = {
   company: string;
   role: string;
@@ -37,7 +35,6 @@ export type Project = {
   description: string;
   impact: string;
   stack: string[];
-  metrics?: Metric[];
   logo?: string;
   image?: string;
   imageMobile?: string;
@@ -214,9 +211,6 @@ export type Copy = {
   currentRole: SectionCopy & {
     paragraphs: RichSegment[][];
     signals: TitledText[];
-    homeTitle: string;
-    homeText: string;
-    fronts: { label: string; title: string; text: string }[];
   };
   ai: {
     titleAccent: string;
@@ -261,7 +255,6 @@ export type Copy = {
   };
   process: {
     title: string;
-    text: string;
     steps: { title: string; text: string }[];
   };
   snowyShowcase: {
@@ -297,8 +290,6 @@ export type Copy = {
     facts: TitledText[];
   };
   contactCta: {
-    terminalCommand: string;
-    terminalHint: string;
     title: string;
     text: string;
     cta: string;
@@ -362,7 +353,6 @@ export type Copy = {
       availabilityText: string;
       stepsTitle: string;
       stepsText: string;
-      steps: TitledText[];
       review: { title: string; text: string; cta: string };
       clientsTitle: string;
       clientsText: string;
@@ -386,12 +376,6 @@ export type Copy = {
       heading: string;
       lead: string;
       detail: string;
-      metrics: {
-        value: number;
-        suffix?: string;
-        label: string;
-        detail: string;
-      }[];
       ctaCall: string;
       ctaCase: string;
       chart: ChartCopy;
@@ -407,61 +391,6 @@ export type Copy = {
         route: "snowy" | "eqx" | "lariojameteo";
       }[];
       formTitle: string;
-      formText: string;
-    };
-    seoService: PageMeta & {
-      eyebrow: string;
-      heading: string;
-      lead: string;
-      detail: string;
-      facts: CaseFact[];
-      ctaPrimary: string;
-      ctaSecondary: string;
-      forWhomTitle: string;
-      forWhomText: string;
-      forWhom: TitledText[];
-      auditTitle: string;
-      auditText: string;
-      audit: TitledText[];
-      deliverablesTitle: string;
-      deliverablesText: string;
-      deliverables: TitledText[];
-      jsTitle: string;
-      jsText: string;
-      js: TitledText[];
-      search: {
-        title: string;
-        text: string;
-        query: string;
-        domain: string;
-        path: string;
-        resultTitle: string;
-        resultSnippet: string;
-        badge: string;
-        caption: string;
-      };
-      chart: ChartCopy;
-      render: {
-        before: { label: string; caption: string };
-        after: { label: string; caption: string };
-      };
-      vitalsTitle: string;
-      vitalsText: string;
-      vitals: {
-        name: string;
-        full: string;
-        good: string;
-        poor: string;
-        text: string;
-      }[];
-      vitalsScale: { good: string; improve: string; poor: string };
-      faqTitle: string;
-      faqText: string;
-      faq: { question: string; answer: string }[];
-      closingTitle: string;
-      closingText: string;
-      closingCta: string;
-      closingSecondary: string;
     };
     snowySeo: PageMeta & {
       eyebrow: string;
@@ -470,7 +399,6 @@ export type Copy = {
       detail: string;
       facts: CaseFact[];
       ctaPrimary: string;
-      ctaSecondary: string;
       workTitle: string;
       workText: string;
       work: TitledText[];
@@ -481,10 +409,6 @@ export type Copy = {
       lessonsTitle: string;
       lessonsText: string;
       lessons: TitledText[];
-      closingTitle: string;
-      closingText: string;
-      closingCta: string;
-      closingSecondary: string;
       source: string;
       chart: ChartCopy;
       phoneAlt: string;
@@ -494,18 +418,6 @@ export type Copy = {
         detail: string;
         ctaPrimary: string;
         ctaSecondary: string;
-        product: SectionCopy;
-        convergence: {
-          eyebrow: string;
-          title: string;
-          text: string;
-          ticks: { at: number; label: string }[];
-          spreadLabel: string;
-          answerLabel: string;
-          note: string;
-        };
-        features: TitledText[];
-        traction: SectionCopy;
         seo: SectionCopy & {
           sourcesTitle: string;
           sources: {
@@ -516,7 +428,12 @@ export type Copy = {
           }[];
         };
         models: SectionCopy & {
-          items: { key: string; name: string; text: string; alt: string }[];
+          items: {
+            key: "maps" | "satellite" | "airMasses" | "storms";
+            name: string;
+            text: string;
+            alt: string;
+          }[];
         };
         press: SectionCopy & {
           openDataLabel: string;
@@ -531,10 +448,9 @@ export type Copy = {
             url?: string;
           }[];
         };
-        metrics: Metric[];
-        tractionMetrics: Metric[];
         mediaMentions: MediaMention[];
-        imageAlts: { home: string; stations: string; radar: string };
+        shot: { caption: string; alt: string };
+        climate: { title: string; text: string; ridgesAlt: string };
         details: SectionCopy & {
           items: (TitledText & { image: string; alt: string })[];
         };
@@ -543,7 +459,7 @@ export type Copy = {
       CaseIntro & {
         cta: string;
         appCta: string;
-        imageAlt: string;
+        shot: { caption: string; alt: string; phoneAlt: string };
         timeline: SectionCopy;
         app: {
           title: string;
@@ -560,14 +476,13 @@ export type Copy = {
           items: TitledText[];
           shots: { image: string; title: string; alt: string }[];
         };
-        metrics: Metric[];
       };
     eqx: PageMeta &
       CaseIntro & {
         detail: string;
         ctaPrimary: string;
         ctaSecondary: string;
-        imageAlts: { home: string; homeMobile: string };
+        shotCaption: string;
         tools: SectionCopy & {
           items: {
             key: "map" | "rankings" | "comparison" | "pvq";
@@ -586,7 +501,6 @@ export type Copy = {
         detail: string;
         ctaPrimary: string;
         ctaSecondary: string;
-        imageAlts: { home: string; homeMobile: string };
         compare: {
           book: string;
           bookAlt: string;
@@ -615,18 +529,7 @@ export type Copy = {
     caption: string;
     imageAlt: string;
   };
-  stickyShowcase: {
-    eyebrow: string;
-    title: string;
-    imageAlt: string;
-    steps: (TitledText & { image: string; imageAlt: string })[];
-  };
-  bigStat: {
-    value: number;
-    label: string;
-    support: Metric[];
-    link: string;
-  };
+  eclipse: { title: string; text: string; link: string };
   situations: {
     title: string;
     lead: string;
@@ -636,13 +539,12 @@ export type Copy = {
       example: string;
       route: RouteKey;
       hash?: string;
-      sky: SkyKind;
     }[];
   };
   founder: {
     title: string;
     photoAlt: string;
-    paragraphs: { lead: string; text: string }[];
+    paragraphs: string[];
     cv: string;
   };
   enVivo: {
