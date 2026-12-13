@@ -27,7 +27,9 @@ export function EclipseSection({ locale }: { locale: Locale }) {
           copy={copy.pages.services.chart}
           className="eclipse-chart"
         />
-        <DatoEnVivo locale={locale} />
+        <Reveal>
+          <DatoEnVivo locale={locale} />
+        </Reveal>
       </Container>
     </section>
   );

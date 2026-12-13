@@ -1387,7 +1387,7 @@ export const es: Copy = {
       shotCaption: "Puntuación de 151 países en la edición de 2026",
       tools: {
         title: "Del informe a la web",
-        text: "Cuatro herramientas trasladan los resultados del índice a un formato interactivo.",
+        text: "El mapa de la cabecera se puede explorar en la web, con la puntuación del índice y la de sus dos subíndices. La clasificación, el gráfico y el comparador lo completan.",
         items: [
           {
             key: "map",
@@ -1470,7 +1470,7 @@ export const es: Copy = {
       },
       tools: {
         title: "Del informe a la web",
-        text: "Tres herramientas trasladan los resultados del informe a un formato interactivo.",
+        text: "La matriz de la cabecera sitúa hasta tres empresas según el valor que crean y su rentabilidad. Las fichas y el comparador la completan.",
         items: [
           {
             key: "scorecard",

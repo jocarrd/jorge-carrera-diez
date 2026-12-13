@@ -141,7 +141,7 @@ export const en: Copy = {
       },
       { text: "Elite Quality Index", href: site.eqxIndex, external: true },
       {
-        text: " under the University of St. I am also the founder of Snowy, a weather platform with real users, and co-founder and CTO of La Rioja Meteo.",
+        text: " under the University of St. Gallen. I am also the founder of Snowy, a weather platform with real users, and co-founder and CTO of La Rioja Meteo.",
       },
     ],
     visualStats: [
@@ -1386,7 +1386,7 @@ export const en: Copy = {
       shotCaption: "Scores of 151 countries in the 2026 edition",
       tools: {
         title: "From report to website",
-        text: "Four tools bring the index's results into an interactive format.",
+        text: "The map in the header can be explored on the website, with the index score and its two sub-indices. The ranking, the chart and the comparison tool complete it.",
         items: [
           {
             key: "map",
@@ -1469,7 +1469,7 @@ export const en: Copy = {
       },
       tools: {
         title: "From report to website",
-        text: "Three tools bring the report's results into an interactive format.",
+        text: "The matrix in the header places up to three companies by the value they create and their profitability. The scorecards and the comparison tool complete it.",
         items: [
           {
             key: "scorecard",

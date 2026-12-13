@@ -97,10 +97,14 @@ export function SnowyView({ locale }: { locale: Locale }) {
             <source
               media="(max-width: 639px)"
               srcSet="/images/casos/snowy-crestas-movil.webp"
+              width={780}
+              height={1655}
             />
             <img
               src="/images/snowy-clima-crestas.webp"
               alt={copy.climate.ridgesAlt}
+              width={2280}
+              height={1580}
               loading="lazy"
             />
           </picture>
