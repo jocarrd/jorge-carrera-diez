@@ -1,4 +1,5 @@
-import { ContactForm } from "@/components/contact/ContactForm";
+import { BookingCard } from "@/components/contact/BookingCard";
+import { BookingLink } from "@/components/contact/BookingLink";
 import { JsonLd } from "@/components/JsonLd";
 import { ProductionStrip } from "@/components/services/ProductionStrip";
 import { SituationsSection } from "@/components/home/SituationsSection";
@@ -11,7 +12,7 @@ import {
   Section,
   SectionHeader,
 } from "@/components/ui";
-import { getCopy, site } from "@/content";
+import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath } from "@/i18n/routes";
 import { servicesPageJsonLd } from "@/lib/seo";
@@ -30,7 +31,11 @@ export function ServicesView({ locale }: { locale: Locale }) {
         lead={page.lead}
         actions={
           <>
-            <ButtonLink href="#llamada">{page.ctaCall}</ButtonLink>
+            <BookingLink
+              source="services-hero"
+              label={page.ctaCall}
+              newTabLabel={getCopy(locale).booking.newTab}
+            />
             <ButtonLink
               href={routePath(locale, "snowySeo")}
               variant="secondary"
@@ -74,9 +79,12 @@ export function ServicesView({ locale }: { locale: Locale }) {
             <h3 className="svc-review-title">{contact.review.title}</h3>
             <p className="svc-review-text">{contact.review.text}</p>
           </div>
-          <ButtonLink href="#llamada" variant="secondary">
-            {contact.review.cta}
-          </ButtonLink>
+          <BookingLink
+            source="services-review"
+            label={contact.review.cta}
+            newTabLabel={getCopy(locale).booking.newTab}
+            variant="secondary"
+          />
         </div>
       </Section>
 
@@ -85,15 +93,9 @@ export function ServicesView({ locale }: { locale: Locale }) {
           <div className="svc-contact-grid">
             <div>
               <SectionHeader title={page.formTitle} text={page.formText} />
-              <p className="field-note mt-6">
-                {page.form.emailAlt}{" "}
-                <a className="area-link mt-0" href={`mailto:${site.email}`}>
-                  {site.email}
-                </a>
-              </p>
             </div>
             <div className="svc-contact-card">
-              <ContactForm locale={locale} />
+              <BookingCard locale={locale} />
             </div>
           </div>
         </Container>

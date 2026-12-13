@@ -1,7 +1,6 @@
 import { HorizonCta } from "@/components/home/HorizonCta";
 import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
-import { routePath } from "@/i18n/routes";
 
 export function ContactCta({ locale }: { locale: Locale }) {
   const copy = getCopy(locale);
@@ -13,8 +12,9 @@ export function ContactCta({ locale }: { locale: Locale }) {
       title={cta.title}
       text={cta.text}
       primary={{
-        href: `${routePath(locale, "services")}#llamada`,
+        source: "home-close",
         label: cta.cta,
+        newTabLabel: copy.booking.newTab,
       }}
       emailLabel={copy.footer.contact}
       showLinks

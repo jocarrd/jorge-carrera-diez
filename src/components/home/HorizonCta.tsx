@@ -1,11 +1,7 @@
-import {
-  ArrowLink,
-  ButtonLink,
-  Container,
-  CopyEmail,
-  Reveal,
-} from "@/components/ui";
+import { ArrowLink, Container, CopyEmail, Reveal } from "@/components/ui";
+import { BookingLink } from "@/components/contact/BookingLink";
 import { site } from "@/content";
+import type { BookingSource } from "@/types/booking";
 
 export function HorizonCta({
   id,
@@ -20,7 +16,7 @@ export function HorizonCta({
   id?: string;
   title: string;
   text: string;
-  primary: { href: string; label: string };
+  primary: { source: BookingSource; label: string; newTabLabel: string };
   secondary?: { href: string; label: string };
   emailLabel: string;
   showLinks?: boolean;
@@ -100,7 +96,7 @@ export function HorizonCta({
           <h2 className="cta-hz-title">{title}</h2>
           <p className="cta-hz-text">{text}</p>
           <div className="cta-hz-actions">
-            <ButtonLink href={primary.href}>{primary.label}</ButtonLink>
+            <BookingLink {...primary} />
             {secondary ? (
               <ArrowLink href={secondary.href}>{secondary.label}</ArrowLink>
             ) : (

@@ -478,6 +478,31 @@ export const en: Copy = {
     about: "About me",
     contact: "Contact",
   },
+  testimonial: {
+    quote:
+      "“Something I especially value is that he does not just execute. He always looks for ways to improve, and proposes technical solutions and new ideas that help optimise processes, with a great capacity for work and impeccable execution.”",
+    name: "Gina Rodriguez",
+    role: "Graphic designer and art director at Mutu Design. We work together on the EQx and the VCr. Translated from Spanish.",
+    source: "Read the recommendation on Malt",
+  },
+  booking: {
+    newTab: "opens in a new tab",
+    pickTime: "Pick a day and time",
+    facts: [
+      {
+        title: "Length",
+        text: "30 minutes over Google Meet. You get the link when you book.",
+      },
+      {
+        title: "Hours",
+        text: "Weekday afternoons, Madrid time. The calendar shows the free slots.",
+      },
+      {
+        title: "Afterwards",
+        text: "I send you in writing what I would do first, by when, and the monthly fee.",
+      },
+    ],
+  },
   contactCta: {
     terminalCommand: "contact --with jorge",
     terminalHint: "Click to open your email",
@@ -703,7 +728,7 @@ export const en: Copy = {
   projects: [
     {
       slug: "snowy",
-      imageMobile: "/images/snowy-movil.webp",
+      imageMobile: "/images/cards/snowy-modelos.webp",
       pitch:
         "Multi-model forecasting, radar and an assistant for all of Spain.",
       name: "Snowy",
@@ -735,7 +760,7 @@ export const en: Copy = {
     },
     {
       slug: "eqx",
-      imageMobile: "/images/eqx26/eqx-home-movil.webp",
+      imageMobile: "/images/cards/eqx-ficha.webp",
       pitch:
         "Annual index measuring whether the elites of 151 countries create or extract value.",
       name: "EQx",
@@ -763,7 +788,7 @@ export const en: Copy = {
     },
     {
       slug: "vcr",
-      imageMobile: "/images/vcr/vcr-home-movil.webp",
+      imageMobile: "/images/cards/vcr-matrix.webp",
       pitch: "Annual rating of the world's 1,000 largest listed companies.",
       name: "VCr",
       url: "https://www.valuecreation.org",
@@ -783,7 +808,7 @@ export const en: Copy = {
     },
     {
       slug: "lariojameteo",
-      imageMobile: "/images/lariojameteo-movil.webp",
+      imageMobile: "/images/cards/lrm-lluvia.webp",
       imageApp: {
         src: "/images/lrm/app/tiempo.webp",
         alt: "The LaRiojaMeteo app with the Logroño forecast",
@@ -909,7 +934,6 @@ export const en: Copy = {
       emailHint:
         "Tell me in four lines what the product is, where it stands and what it needs. I will reply whether it fits or not.",
       ctaPrimary: "Send an email",
-      ctaSecondary: "See CV",
       servicesCtaTitle: "What you can hire me for",
       servicesCtaText:
         "What the service includes and how it is priced is on the services page.",
@@ -994,19 +1018,7 @@ export const en: Copy = {
       ],
       formTitle: "First, a half-hour call",
       formText:
-        "You tell me what the product is and what it needs. Afterwards I send you a written proposal with what I would do first and the monthly fee. Fill these in and your mail client opens with the request already written.",
-      form: {
-        name: "Name",
-        email: "Email",
-        product: "Product",
-        productHint: "Name or web address, if it already exists",
-        need: "What you need",
-        needHint: "What state it is in and what you are missing",
-        formSubject: "30-minute call",
-        submit: "Request the call",
-        note: "Nothing is stored here. The message goes out from your own account.",
-        emailAlt: "Rather write without a form?",
-      },
+        "You tell me what the product is and what it needs. Afterwards I send you a written proposal with what I would do first and the monthly fee.",
     },
     seoService: {
       title: "Technical SEO consultant: audit and implementation",

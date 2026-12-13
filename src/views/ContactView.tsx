@@ -1,3 +1,4 @@
+import { BookingLink } from "@/components/contact/BookingLink";
 import { JsonLd } from "@/components/JsonLd";
 import {
   ButtonLink,
@@ -37,14 +38,12 @@ export function ContactView({ locale }: { locale: Locale }) {
               <p className="contact-ed-lead">{copy.lead}</p>
               <p className="contact-ed-detail">{copy.detail}</p>
               <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
+                <BookingLink
+                  source="contact"
+                  label={content.booking.pickTime}
+                  newTabLabel={content.booking.newTab}
+                />
                 <CopyEmail email={site.email} label={copy.emailLabel} />
-                <ButtonLink
-                  href={routePath(locale, "cv")}
-                  variant="secondary"
-                  tone="dark"
-                >
-                  {copy.ctaSecondary}
-                </ButtonLink>
               </div>
             </div>
             <TerminalCta

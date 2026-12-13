@@ -3,6 +3,8 @@ export const site = {
   domain: "jorge-carrera-diez.com",
   url: "https://www.jorge-carrera-diez.com",
   email: "jorgecarrera98d@gmail.com",
+  booking:
+    "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3reCoBmogVLzAPGE0vUkxOe5kYD8upK8NJP4ueC-p-zQHdgfggOAr8xMq2iHHkYFMrh9g8C9CK?gv=true",
   photo: "/images/jorge-carrera-diez-claro.webp",
   github: "https://github.com/jocarrd",
   malt: "https://www.malt.es/profile/jorgecarreradiez",

@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { LocaleSwitch } from "@/components/layout/LocaleSwitch";
 import { ThemeSwitch } from "@/components/layout/ThemeSwitch";
-import { getCopy, site } from "@/content";
+import { getCopy } from "@/content";
 import type { Locale } from "@/i18n/config";
 import { routePath, sectionPath } from "@/i18n/routes";
 
@@ -146,7 +146,7 @@ export function Header({ locale }: { locale: Locale }) {
             className="hidden h-5 w-px bg-[var(--line)] lg:block"
           />
           <a
-            href={`mailto:${site.email}`}
+            href={routePath(locale, "contact")}
             className="hidden min-h-9 items-center rounded-full bg-[var(--cta-bg)] px-4 text-[13px] font-semibold tracking-[-0.005em] text-[var(--cta-text)] transition hover:opacity-[0.86] lg:inline-flex"
           >
             {copy.contact}
@@ -233,7 +233,7 @@ export function Header({ locale }: { locale: Locale }) {
           >
             <LocaleSwitch locale={locale} onNavigate={closeMenu} />
             <a
-              href={`mailto:${site.email}`}
+              href={routePath(locale, "contact")}
               onClick={closeMenu}
               className="inline-flex min-h-12 flex-1 items-center justify-center rounded-full bg-[var(--cta-bg)] px-5 text-[15px] font-semibold text-[var(--cta-text)] transition active:opacity-[0.86]"
             >
