@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { CaseCta, CaseHero, CaseShot } from "@/components/case";
+import { CaseCta, CaseHero } from "@/components/case";
 import { Plates } from "@/components/projects/Plates";
 import { ButtonLink, Section, Rail, SectionHeader } from "@/components/ui";
 import { RadarScrub } from "@/components/home/RadarScrub";
@@ -55,7 +55,6 @@ export function SnowyView({ locale }: { locale: Locale }) {
     <main>
       <CaseHero
         tint={TINT}
-        eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
         detail={copy.detail}
@@ -71,18 +70,18 @@ export function SnowyView({ locale }: { locale: Locale }) {
             </ButtonLink>
           </>
         }
+        caption={copy.shot.caption}
+        visual={
+          <Image
+            src="/images/casos/snowy-pistas.webp"
+            alt={copy.shot.alt}
+            width={1160}
+            height={1240}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            priority
+          />
+        }
       />
-
-      <CaseShot tint={TINT} layout="bleed" caption={copy.shot.caption}>
-        <Image
-          src="/images/casos/snowy-formigal.webp"
-          alt={copy.shot.alt}
-          width={2250}
-          height={1170}
-          sizes="100vw"
-          priority
-        />
-      </CaseShot>
 
       <Section>
         <SectionHeader title={copy.models.title} text={copy.models.text} />

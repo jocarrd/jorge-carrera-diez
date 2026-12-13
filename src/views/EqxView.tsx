@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { CaseCta, CaseHero, CaseShot } from "@/components/case";
+import { CaseCta, CaseHero } from "@/components/case";
 import { Plates } from "@/components/projects/Plates";
 import { ButtonLink, Section, SectionHeader } from "@/components/ui";
 import { getCopy, site } from "@/content";
@@ -39,7 +39,6 @@ export function EqxView({ locale }: { locale: Locale }) {
     <main>
       <CaseHero
         tint={TINT}
-        eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
         detail={copy.detail}
@@ -52,18 +51,19 @@ export function EqxView({ locale }: { locale: Locale }) {
             </ButtonLink>
           </>
         }
+        visualFit="float"
+        caption={copy.shotCaption}
+        visual={
+          <Image
+            src="/images/casos/eqx-mapa-cabecera.webp"
+            alt={map.alt}
+            width={1188}
+            height={1072}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            priority
+          />
+        }
       />
-
-      <CaseShot tint={TINT} caption={copy.shotCaption}>
-        <Image
-          src="/images/casos/eqx-mapa.webp"
-          alt={map.alt}
-          width={2000}
-          height={1192}
-          sizes="(min-width: 1280px) 80rem, 100vw"
-          priority
-        />
-      </CaseShot>
 
       <Section>
         <SectionHeader title={copy.tools.title} text={copy.tools.text} />

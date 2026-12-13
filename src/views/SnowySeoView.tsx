@@ -23,7 +23,6 @@ export function SnowySeoView({ locale }: { locale: Locale }) {
     <main>
       <CaseHero
         tint="#3b7bff"
-        eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
         detail={copy.detail}
@@ -32,6 +31,21 @@ export function SnowySeoView({ locale }: { locale: Locale }) {
           <ButtonLink href={routePath(locale, "snowy")}>
             {copy.ctaPrimary}
           </ButtonLink>
+        }
+        visualFit="devices"
+        visual={
+          <>
+            <DeviceFrame
+              src="/images/snowy-playa-movil.webp"
+              alt={copy.phoneAlt}
+              priority
+            />
+            <DeviceFrame
+              src="/images/snowy-tiempo-movil.webp"
+              alt={getCopy(locale).snowyShowcase.gallery[5].alt}
+              priority
+            />
+          </>
         }
       />
 
@@ -66,17 +80,9 @@ export function SnowySeoView({ locale }: { locale: Locale }) {
             </li>
           ))}
         </RevealChildren>
-        <div className="mt-14 grid items-center gap-10 sm:grid-cols-[1fr_auto] sm:gap-14">
-          <p className="max-w-xl text-[1.3125rem] font-medium leading-[1.45] tracking-[-0.01em] text-[var(--foreground)]">
-            {copy.resultNote}
-          </p>
-          <div className="mx-auto w-[220px] sm:w-[240px]">
-            <DeviceFrame
-              src="/images/snowy-playa-movil.webp"
-              alt={copy.phoneAlt}
-            />
-          </div>
-        </div>
+        <p className="mt-14 max-w-3xl text-[1.5rem] font-medium leading-[1.35] tracking-[-0.02em] text-[var(--foreground)] sm:text-[2rem]">
+          {copy.resultNote}
+        </p>
       </Section>
 
       <Section className="section-band">

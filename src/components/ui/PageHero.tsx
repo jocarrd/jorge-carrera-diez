@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { Container } from "./Container";
 
 type PageHeroProps = {
@@ -7,7 +7,7 @@ type PageHeroProps = {
   lead?: string;
   detail?: string;
   actions?: ReactNode;
-  tint?: string;
+  aligned?: boolean;
   children?: ReactNode;
 };
 
@@ -16,17 +16,18 @@ export function PageHero({
   lead,
   detail,
   actions,
-  tint,
+  aligned = false,
   children,
 }: PageHeroProps) {
   return (
-    <section
-      className={
-        tint ? "page-hero page-hero--case on-dark" : "page-hero on-dark"
-      }
-      style={tint ? ({ "--case-tint": tint } as CSSProperties) : undefined}
-    >
-      <Container className="page-hero-inner">
+    <section className="page-hero on-dark">
+      <Container
+        className={
+          aligned
+            ? "page-hero-inner page-hero-inner--aligned"
+            : "page-hero-inner"
+        }
+      >
         <h1 className="page-hero-title rise rise-2">{title}</h1>
         {lead || detail ? (
           <div className="page-hero-copy rise rise-3">

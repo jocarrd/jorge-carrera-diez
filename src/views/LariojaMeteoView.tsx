@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { CaseCta, CaseHero, CaseShot } from "@/components/case";
+import { CaseCta, CaseHero } from "@/components/case";
 import {
   ButtonLink,
   Rail,
@@ -36,7 +36,6 @@ export function LariojaMeteoView({ locale }: { locale: Locale }) {
     <main className="case-lariojameteo">
       <CaseHero
         tint={TINT}
-        eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
         facts={copy.facts}
@@ -48,25 +47,36 @@ export function LariojaMeteoView({ locale }: { locale: Locale }) {
             </ButtonLink>
           </>
         }
+        visualFit="devices"
+        visual={
+          <>
+            <DeviceFrame
+              src="/images/lrm/app/tiempo.webp"
+              alt={copy.app.shots[0].alt}
+              priority
+            />
+            <DeviceFrame
+              src="/images/lrm/app/valdezcaray.webp"
+              alt={copy.shot.phoneAlt}
+              priority
+            />
+          </>
+        }
       />
-
-      <CaseShot tint={TINT} layout="duo" caption={copy.shot.caption}>
-        <Image
-          src="/images/casos/lrm-lluvia-2026.webp"
-          alt={copy.shot.alt}
-          width={1600}
-          height={1200}
-          sizes="(min-width: 1024px) 52rem, 100vw"
-          priority
-        />
-        <DeviceFrame
-          src="/images/lrm/app/valdezcaray.webp"
-          alt={copy.shot.phoneAlt}
-        />
-      </CaseShot>
 
       <Section>
         <SectionHeader title={copy.timeline.title} text={copy.timeline.text} />
+        <figure className="plate-wide rain-map">
+          <Image
+            src="/images/casos/lrm-lluvia-2026.webp"
+            alt={copy.shot.alt}
+            width={1600}
+            height={1200}
+            sizes="(min-width: 1120px) 66rem, 100vw"
+            className="plate-img"
+          />
+          <figcaption className="plate-text">{copy.shot.caption}</figcaption>
+        </figure>
       </Section>
 
       <Section className="section-band">

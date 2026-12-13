@@ -185,9 +185,6 @@ export const es: Copy = {
     },
   },
   currentRole: {
-    homeTitle: "Actualmente trabajo como Forward Deployed Engineer en Lumyna.",
-    homeText:
-      "Desde noviembre de 2026 construyo software para los clientes de Lumyna y para sus productos propios. Es el mismo trabajo que hago para mis clientes: empiezo con quien lo va a usar y sigo hasta que funciona en producción.",
     eyebrow: "Rol actual",
     title:
       "Forward Deployed Engineer en Lumyna y responsable técnico del Elite Quality Index.",
@@ -1040,8 +1037,7 @@ export const es: Copy = {
       description:
         "Cómo está construida Snowy, plataforma meteorológica en producción: arquitectura, datos en tiempo real, radar, SEO e IA, contado por dentro.",
       eyebrow: "En producción",
-      heading:
-        "Snowy: plataforma meteorológica con mapas, datos en tiempo real e IA.",
+      heading: "Snowy: el tiempo de toda España, en directo",
       facts: [
         {
           label: "Rol",
@@ -1277,7 +1273,7 @@ export const es: Copy = {
       appCta: "Ver la app en Google Play",
       shot: {
         caption:
-          "Lo que ha llovido en La Rioja en 2026, hasta el 13 de diciembre. El mapa se actualiza solo cada hora. En el móvil, Valdezcaray en la app.",
+          "Lo que ha llovido en La Rioja en 2026, hasta el 13 de diciembre. El mapa se actualiza solo cada hora.",
         alt: "Mapa de La Rioja Meteo con la precipitación acumulada en 2026 y las veinte estaciones con más lluvia",
         phoneAlt:
           "Previsión y mapa de pistas de Valdezcaray en la app de La Rioja Meteo",
@@ -1388,8 +1384,7 @@ export const es: Copy = {
       ctaPrimary: "Ver elitequality.org",
       ctaSecondary: "Informes oficiales",
       facts: [],
-      shotCaption:
-        "La puntuación de 151 países en la edición de 2026, del amarillo al azul.",
+      shotCaption: "Puntuación de 151 países en la edición de 2026",
       tools: {
         title: "Del informe a la web",
         text: "Cuatro herramientas trasladan los resultados del índice a un formato interactivo.",
@@ -1466,8 +1461,6 @@ export const es: Copy = {
       ctaPrimary: "Ver valuecreation.org",
       ctaSecondary: "Informes oficiales",
       facts: [],
-      shotCaption:
-        "La matriz sitúa a cada empresa según el valor que crea y lo que gana. En el móvil, la ficha de RTX.",
       compare: {
         book: "Informe VCr2026, página 312",
         bookAlt: "Ficha de RTX Corporation en el informe impreso VCr2026",

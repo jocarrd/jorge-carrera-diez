@@ -1,7 +1,6 @@
 import { JsonLd } from "@/components/JsonLd";
 import { EclipseSection } from "@/components/home/EclipseSection";
 import { ContactCta } from "@/components/home/ContactCta";
-import { CurrentRoleSection } from "@/components/home/CurrentRoleSection";
 import { FounderSection } from "@/components/home/FounderSection";
 import { HeroSection } from "@/components/home/HeroSection";
 import { ProcessSection } from "@/components/home/ProcessSection";
@@ -23,7 +22,6 @@ export function HomeView({ locale }: { locale: Locale }) {
       <ProcessSection locale={locale} />
       <EclipseSection locale={locale} />
       <FounderSection locale={locale} />
-      <CurrentRoleSection locale={locale} />
       <ContactCta locale={locale} />
     </main>
   );

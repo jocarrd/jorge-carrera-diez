@@ -1,11 +1,6 @@
 import Image from "next/image";
-import { CaseCta, CaseHero, CaseShot } from "@/components/case";
-import {
-  ButtonLink,
-  DeviceFrame,
-  Section,
-  SectionHeader,
-} from "@/components/ui";
+import { CaseCta, CaseHero } from "@/components/case";
+import { ButtonLink, Section, SectionHeader } from "@/components/ui";
 import { BookToWeb } from "@/components/projects/BookToWeb";
 import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
@@ -20,7 +15,6 @@ export function VcrView({ locale }: { locale: Locale }) {
     <main>
       <CaseHero
         tint={TINT}
-        eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
         detail={copy.detail}
@@ -33,22 +27,17 @@ export function VcrView({ locale }: { locale: Locale }) {
             </ButtonLink>
           </>
         }
+        visual={
+          <Image
+            src="/images/casos/vcr-matriz-cuadrantes.webp"
+            alt={matrix.alt}
+            width={1065}
+            height={1066}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            priority
+          />
+        }
       />
-
-      <CaseShot tint={TINT} layout="duo" caption={copy.shotCaption}>
-        <Image
-          src="/images/casos/vcr-matriz.webp"
-          alt={matrix.alt}
-          width={1230}
-          height={1393}
-          sizes="(min-width: 1024px) 45rem, 100vw"
-          priority
-        />
-        <DeviceFrame
-          src="/images/vcr/vcr-scorecard-movil.webp"
-          alt={scorecard.alt}
-        />
-      </CaseShot>
 
       <Section>
         <SectionHeader title={copy.tools.title} text={copy.tools.text} />

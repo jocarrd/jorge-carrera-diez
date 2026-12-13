@@ -191,9 +191,6 @@ export const en: Copy = {
     },
   },
   currentRole: {
-    homeTitle: "I currently work as a Forward Deployed Engineer at Lumyna.",
-    homeText:
-      "Since November 2026 I build software for Lumyna's clients and for its own products. It is the same work I do for my own clients: I start with the people who will use it and stay until it works in production.",
     eyebrow: "Current role",
     title:
       "Forward Deployed Engineer at Lumyna and technical lead of the Elite Quality Index.",
@@ -1045,7 +1042,7 @@ export const en: Copy = {
       description:
         "How Snowy is built, a weather platform in production: architecture, real-time data, radar, SEO and AI, told from the inside.",
       eyebrow: "In production",
-      heading: "Snowy: a weather platform with maps, real-time data and AI.",
+      heading: "Snowy: live weather for all of Spain",
       facts: [
         {
           label: "Role",
@@ -1275,7 +1272,7 @@ export const en: Copy = {
       appCta: "See the app on Google Play",
       shot: {
         caption:
-          "Rainfall in La Rioja in 2026, up to 13 December. The map updates itself every hour. On the phone, Valdezcaray in the app.",
+          "Rainfall in La Rioja in 2026, up to 13 December. The map updates itself every hour.",
         alt: "La Rioja Meteo map with the rainfall accumulated in 2026 and the twenty wettest stations",
         phoneAlt:
           "Forecast and ski run map for Valdezcaray in the La Rioja Meteo app",
@@ -1386,8 +1383,7 @@ export const en: Copy = {
       ctaPrimary: "Visit elitequality.org",
       ctaSecondary: "Official reports",
       facts: [],
-      shotCaption:
-        "The scores of 151 countries in the 2026 edition, from yellow to blue.",
+      shotCaption: "Scores of 151 countries in the 2026 edition",
       tools: {
         title: "From report to website",
         text: "Four tools bring the index's results into an interactive format.",
@@ -1464,8 +1460,6 @@ export const en: Copy = {
       ctaPrimary: "Visit valuecreation.org",
       ctaSecondary: "Official reports",
       facts: [],
-      shotCaption:
-        "The matrix places each company by the value it creates and what it earns. On the phone, the RTX scorecard.",
       compare: {
         book: "VCr2026 report, page 312",
         bookAlt: "RTX Corporation's scorecard in the printed VCr2026 report",

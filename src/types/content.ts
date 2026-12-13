@@ -211,8 +211,6 @@ export type Copy = {
   currentRole: SectionCopy & {
     paragraphs: RichSegment[][];
     signals: TitledText[];
-    homeTitle: string;
-    homeText: string;
   };
   ai: {
     titleAccent: string;
@@ -503,7 +501,6 @@ export type Copy = {
         detail: string;
         ctaPrimary: string;
         ctaSecondary: string;
-        shotCaption: string;
         compare: {
           book: string;
           bookAlt: string;
