@@ -285,6 +285,12 @@ export type Copy = {
     about: string;
     contact: string;
   };
+  testimonial: {
+    quote: string;
+    name: string;
+    role: string;
+    source: string;
+  };
   booking: {
     newTab: string;
     pickTime: string;

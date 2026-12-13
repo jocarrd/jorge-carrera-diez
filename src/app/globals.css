@@ -2493,6 +2493,51 @@ a {
 /* El estado de disponibilidad abre la página de contacto: es lo primero
    que quiere saber quien llega, y el punto lo dice antes que el texto. */
 
+.testimonial {
+  padding: 4rem 0 0;
+}
+
+.testimonial-figure {
+  margin: 0;
+}
+
+.testimonial-quote {
+  margin: 0;
+  max-width: 44ch;
+  font-size: clamp(1.375rem, 2.6vw, 2.125rem);
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.025em;
+  text-wrap: pretty;
+}
+
+.testimonial-author {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-top: 1.75rem;
+}
+
+.testimonial-name {
+  font-weight: 600;
+}
+
+.testimonial-role {
+  margin-top: 0.25rem;
+  max-width: 48ch;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+@media (min-width: 1024px) {
+  .testimonial {
+    padding-top: 7rem;
+  }
+}
+
 .booking-facts {
   display: grid;
   margin: 0;

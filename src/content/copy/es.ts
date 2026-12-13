@@ -473,6 +473,13 @@ export const es: Copy = {
     about: "Sobre mí",
     contact: "Contacto",
   },
+  testimonial: {
+    quote:
+      "«Algo que valoro especialmente es que no se limita a ejecutar. Siempre busca cómo mejorar, propone soluciones técnicas y nuevas ideas que contribuyen a optimizar los procesos, con una gran capacidad de trabajo y una ejecución impecable.»",
+    name: "Gina Rodriguez",
+    role: "Diseñadora gráfica y directora de arte en Mutu Design. Trabajamos juntos en el EQx y el VCr.",
+    source: "Leer la recomendación en Malt",
+  },
   booking: {
     newTab: "se abre en otra pestaña",
     pickTime: "Elegir día y hora",

@@ -478,6 +478,13 @@ export const en: Copy = {
     about: "About me",
     contact: "Contact",
   },
+  testimonial: {
+    quote:
+      "“Something I especially value is that he does not just execute. He always looks for ways to improve, and proposes technical solutions and new ideas that help optimise processes, with a great capacity for work and impeccable execution.”",
+    name: "Gina Rodriguez",
+    role: "Graphic designer and art director at Mutu Design. We work together on the EQx and the VCr. Translated from Spanish.",
+    source: "Read the recommendation on Malt",
+  },
   booking: {
     newTab: "opens in a new tab",
     pickTime: "Pick a day and time",
