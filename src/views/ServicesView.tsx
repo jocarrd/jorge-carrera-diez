@@ -35,7 +35,7 @@ export function ServicesView({ locale }: { locale: Locale }) {
               newTabLabel={getCopy(locale).booking.newTab}
             />
             <ButtonLink
-              href={routePath(locale, "snowySeo")}
+              href={routePath(locale, "projects")}
               variant="secondary"
               tone="dark"
             >

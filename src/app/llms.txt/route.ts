@@ -14,8 +14,6 @@ const routeLabels: Record<string, string> = {
   cv: "Currículum / CV",
   services:
     "Qué puedes encargarme — servicios, dedicación y cómo se contrata / What you can hire me for — services, dedication and how hiring works",
-  seoService:
-    "Consultor SEO técnico — auditoría e implementación / Technical SEO consultant — audit and implementation",
   contact:
     "Trabajemos juntos — contacto directo / Work with me — direct contact",
 };

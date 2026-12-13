@@ -1,5 +1,4 @@
-import { CaseHero } from "@/components/case";
-import { ClosingCta } from "@/components/home/ClosingCta";
+import { CaseCta, CaseHero } from "@/components/case";
 import { ClicksChart } from "@/components/visual/ClicksChart";
 import {
   ButtonLink,
@@ -19,7 +18,6 @@ function shareWidth(value: string) {
 
 export function SnowySeoView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.snowySeo;
-  const services = routePath(locale, "services");
 
   return (
     <main>
@@ -31,14 +29,9 @@ export function SnowySeoView({ locale }: { locale: Locale }) {
         detail={copy.detail}
         facts={copy.facts}
         actions={
-          <>
-            <ButtonLink href={routePath(locale, "seoService")}>
-              {copy.ctaPrimary}
-            </ButtonLink>
-            <ButtonLink href={routePath(locale, "snowy")} variant="secondary">
-              {copy.ctaSecondary}
-            </ButtonLink>
-          </>
+          <ButtonLink href={routePath(locale, "snowy")}>
+            {copy.ctaPrimary}
+          </ButtonLink>
         }
       />
 
@@ -113,17 +106,7 @@ export function SnowySeoView({ locale }: { locale: Locale }) {
         </p>
       </Section>
 
-      <ClosingCta
-        title={copy.closingTitle}
-        text={copy.closingText}
-        primary={{
-          source: "snowy-seo",
-          label: copy.closingCta,
-          newTabLabel: getCopy(locale).booking.newTab,
-        }}
-        secondary={{ href: services, label: copy.closingSecondary }}
-        emailLabel={getCopy(locale).footer.contact}
-      />
+      <CaseCta locale={locale} />
     </main>
   );
 }

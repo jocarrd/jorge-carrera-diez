@@ -27,13 +27,13 @@ function ShotRail({ label, shots }: { label: string; shots: Shot[] }) {
   );
 }
 
-const TINT = "#f0a02c";
+const TINT = "#10a8e0";
 
 export function LariojaMeteoView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.lariojameteo;
 
   return (
-    <main>
+    <main className="case-lariojameteo">
       <CaseHero
         tint={TINT}
         eyebrow={copy.eyebrow}

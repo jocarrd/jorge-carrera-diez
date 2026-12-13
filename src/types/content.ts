@@ -394,50 +394,6 @@ export type Copy = {
       }[];
       formTitle: string;
     };
-    seoService: PageMeta & {
-      eyebrow: string;
-      heading: string;
-      lead: string;
-      detail: string;
-      facts: CaseFact[];
-      ctaPrimary: string;
-      ctaSecondary: string;
-      forWhomTitle: string;
-      forWhomText: string;
-      forWhom: TitledText[];
-      auditTitle: string;
-      auditText: string;
-      audit: TitledText[];
-      deliverablesTitle: string;
-      deliverablesText: string;
-      deliverables: TitledText[];
-      jsTitle: string;
-      jsText: string;
-      js: TitledText[];
-      search: {
-        title: string;
-        text: string;
-        query: string;
-        domain: string;
-        path: string;
-        resultTitle: string;
-        resultSnippet: string;
-        badge: string;
-        caption: string;
-      };
-      chart: ChartCopy;
-      render: {
-        before: { label: string; caption: string };
-        after: { label: string; caption: string };
-      };
-      faqTitle: string;
-      faqText: string;
-      faq: { question: string; answer: string }[];
-      closingTitle: string;
-      closingText: string;
-      closingCta: string;
-      closingSecondary: string;
-    };
     snowySeo: PageMeta & {
       eyebrow: string;
       heading: string;
@@ -445,7 +401,6 @@ export type Copy = {
       detail: string;
       facts: CaseFact[];
       ctaPrimary: string;
-      ctaSecondary: string;
       workTitle: string;
       workText: string;
       work: TitledText[];
@@ -456,10 +411,6 @@ export type Copy = {
       lessonsTitle: string;
       lessonsText: string;
       lessons: TitledText[];
-      closingTitle: string;
-      closingText: string;
-      closingCta: string;
-      closingSecondary: string;
       source: string;
       chart: ChartCopy;
       phoneAlt: string;

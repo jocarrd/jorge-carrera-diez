@@ -6,6 +6,16 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      {
+        source: "/servicios/seo-tecnico",
+        destination: "/proyectos/snowy/seo",
+        permanent: true,
+      },
+      {
+        source: "/en/services/technical-seo",
+        destination: "/en/projects/snowy/seo",
+        permanent: true,
+      },
       { source: "/cursos", destination: "/", permanent: true },
       { source: "/cursos/:path*", destination: "/", permanent: true },
       { source: "/en/courses", destination: "/en", permanent: true },

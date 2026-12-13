@@ -5,7 +5,4 @@ export type BookingSource =
   | "services-hero"
   | "services-review"
   | "services"
-  | "seo-hero"
-  | "seo-close"
-  | "snowy-seo"
   | "contact";

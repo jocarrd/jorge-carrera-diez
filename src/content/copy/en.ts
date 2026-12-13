@@ -141,7 +141,7 @@ export const en: Copy = {
       },
       { text: "Elite Quality Index", href: site.eqxIndex, external: true },
       {
-        text: " under the University of St. Gallen. Alongside that I build Snowy, a weather platform with real users that I use to work product, data and infrastructure end to end.",
+        text: " under the University of St. I am also the founder of Snowy, a weather platform with real users, and co-founder and CTO of La Rioja Meteo.",
       },
     ],
     visualStats: [
@@ -719,7 +719,7 @@ export const en: Copy = {
       description:
         "Weather platform with real-time data, maps, radar, stations and an AI assistant.",
       impact:
-        "My part: I built all of it, from the radar to the deployments, and it has been in production since 2025.",
+        "I am its founder. I built all of it, from the radar to the deployments, and it has been in production since 2025.",
       stack: [
         "Next.js",
         "React",
@@ -785,7 +785,7 @@ export const en: Copy = {
       description:
         "La Rioja's weather site and its app: audience, content, SEO, community and editorial distribution for La Rioja and Logroño.",
       impact:
-        "My part: the technical side of the website, the plugin that brings in Snowy's data and the Google Play app.",
+        "I am co-founder and CTO. I did the technical side of the website, the plugin that brings in Snowy's data and the Google Play app.",
       stack: ["SEO", "WordPress", "React Native", "Performance", "UX"],
     },
   ],
@@ -803,7 +803,7 @@ export const en: Copy = {
         "Projects by Jorge Carrera Diez: Snowy, the EQx Elite Quality Index, the Value Creation Rating website and LaRiojaMeteo. Product, architecture, data, SEO and infrastructure.",
       eyebrow: "Projects",
       heading: "Success stories",
-      text: "Snowy is my own weather platform for all of Spain. The Elite Quality Index and the Value Creation Rating are the digital products of a foundation with academic direction from the University of St. Gallen. La Rioja Meteo is the weather website and app for La Rioja.",
+      text: "Snowy, which I founded, is a weather platform for all of Spain. The Elite Quality Index and the Value Creation Rating are the digital products of a foundation with academic direction from the University of St. Gallen. La Rioja Meteo, of which I am co-founder and CTO, is the weather website and app for La Rioja.",
       sideTitle: "Side projects",
       sideText:
         "Tools I build on my own, to solve a problem of mine or to test an idea.",
@@ -848,7 +848,7 @@ export const en: Copy = {
       stepsText: "One conversation and a written proposal, before we start.",
       review: {
         title: "Start with a technical review",
-        text: "If the product already exists, I can start with a fixed-scope review: I look at the code, the infrastructure and the SEO, and give you in writing what is fine, what is urgent and what I would do first. Then you decide whether we continue with the monthly fee.",
+        text: "If the product already exists, I can start with a fixed-scope review: I look at the code and the infrastructure and give you in writing what is fine, what is urgent and what I would do first. Then you decide whether we continue with the monthly fee.",
         cta: "Request the review",
       },
       clientsTitle: "Where I have worked",
@@ -901,7 +901,7 @@ export const en: Copy = {
       detail:
         "Five years on production systems for Inditex, Openbank and VidaCaixa. I built Snowy, which gathered 16.8 million impressions and 257,000 clicks from Google in three months, La Rioja Meteo and the digital products of the Elite Quality Index and the Value Creation Rating.",
       ctaCall: "Book a call",
-      ctaCase: "Read the Snowy SEO case",
+      ctaCase: "See success stories",
       chart: {
         title: "Daily clicks from Google on Snowy",
         ariaLabel:
@@ -943,217 +943,22 @@ export const en: Copy = {
       ],
       formTitle: "First, a half-hour call",
     },
-    seoService: {
-      title: "Technical SEO consultant: audit and implementation",
-      description:
-        "Freelance technical SEO consultant: a technical SEO audit of your website and implementation of the changes. Indexing, Core Web Vitals, JavaScript rendering and AI search, specialising in React and Next.js.",
-      eyebrow: "Services · Technical SEO",
-      heading: "Technical SEO consultant",
-      lead: "I review your website's technical SEO and get it ready for Google and for AI search. Since I am also a developer, I can implement the changes myself in your repository.",
-      detail:
-        "It is the work behind Snowy, a weather intelligence platform that gathered 16.8 million impressions and 257,000 organic clicks in 90 days. It works for any website, and where I add the most is on products built with React or Next.js.",
-      facts: [
-        { label: "Impressions on Snowy", value: "16.8 M" },
-        { label: "Clicks in 90 days", value: "257,346" },
-        { label: "Average position", value: "8.1" },
-        { label: "Speciality", value: "React and Next.js" },
-      ],
-      ctaPrimary: "Book a call",
-      ctaSecondary: "See the Snowy case",
-      forWhomTitle: "When it makes sense",
-      forWhomText: "Situations where the problem is usually technical.",
-      forWhom: [
-        {
-          title: "Google does not show your website",
-          text: "The product is good, but the pages are not indexed or rank below the competition.",
-        },
-        {
-          title: "You are about to migrate",
-          text: "A change of domain, CMS or framework. A well-built redirect map keeps the traffic you already have.",
-        },
-        {
-          title: "Your website is built with React or Next.js",
-          text: "If the content depends on JavaScript, Google and AI bots may not see what your users see.",
-        },
-        {
-          title: "You want to show up in AI answers",
-          text: "ChatGPT, Perplexity and Google's AI summaries cite pages they can read and that bring data of their own.",
-        },
-      ],
-      auditTitle: "What the technical SEO audit covers",
-      auditText:
-        "The areas I review, with the terms you will find in the report.",
-      audit: [
-        {
-          title: "Crawling and indexing",
-          text: "robots.txt, meta robots, indexing status in Search Console, discovered but not indexed pages, soft 404s and status codes.",
-        },
-        {
-          title: "Architecture and internal linking",
-          text: "Click depth, orphan pages, URL parameters and pagination.",
-        },
-        {
-          title: "JavaScript rendering",
-          text: "What Googlebot sees in the initial HTML and after rendering, and whether the canonical and noindex come from the server.",
-        },
-        {
-          title: "Core Web Vitals",
-          text: "LCP, INP and CLS with field data from real users, as well as lab tests.",
-        },
-        {
-          title: "Duplicates, canonicals and hreflang",
-          text: "Which version of each page counts for Google, and whether language or country versions are linked correctly.",
-        },
-        {
-          title: "Redirects and sitemaps",
-          text: "Chains, loops and 302s that should be 301s. XML sitemaps that only include indexable, canonical URLs.",
-        },
-        {
-          title: "Structured data",
-          text: "Markup that is valid and says the same as the page.",
-        },
-        {
-          title: "Log file analysis",
-          text: "What Googlebot, Bingbot and AI bots actually crawl, and how often.",
-        },
-        {
-          title: "AI search",
-          text: "Access for the ChatGPT and Perplexity bots in robots.txt and at the CDN, content available without JavaScript, and data of your own that can be cited.",
-        },
-        {
-          title: "Migrations",
-          text: "A URL-to-URL redirect map before the change, and follow-up in Search Console afterwards.",
-        },
-      ],
-      deliverablesTitle: "What you get",
-      deliverablesText:
-        "A diagnosis with the cause of each problem and the order in which to fix them.",
-      deliverables: [
-        {
-          title: "Report",
-          text: "Each problem with its cause, where it appears and how to fix it.",
-        },
-        {
-          title: "Prioritised backlog",
-          text: "Tasks ordered by impact and effort, ready to go into the sprint.",
-        },
-        {
-          title: "Walkthrough session",
-          text: "We go through the report together, with your team if you have one.",
-        },
-        {
-          title: "Implementation, if you want it",
-          text: "I do it in your repository, with changes your team can review, and then validate it in Search Console and Bing Webmaster Tools.",
-        },
-      ],
-      jsTitle: "SEO for React and Next.js",
-      jsText: "Where it shows most that the reviewer also writes code.",
-      js: [
-        {
-          title: "Server rendering",
-          text: "SSR, SSG or ISR depending on how quickly each page goes stale, so Google and AI bots get the content in the first HTML.",
-        },
-        {
-          title: "Performance",
-          text: "Hydration, JavaScript weight and images. It is the first thing I look at when LCP or INP come out badly.",
-        },
-        {
-          title: "Metadata and linking from the code",
-          text: "Titles, canonicals, hreflang and links with a real href generated by the product itself, without relying on someone filling them in by hand.",
-        },
-      ],
-      search: {
-        title: "Where Google has no answer of its own",
-        text: "One page for each specific search. This is the one that performs best on Snowy.",
-        query: "bandera playa guardamar del segura hoy",
-        domain: "snowy.es",
-        path: "playas › guardamar-centro",
-        resultTitle:
-          "Playa Centro de Guardamar hoy: estado del mar, oleaje y banderas",
-        resultSnippet:
-          "Hoy en Playa Centro de Guardamar (Guardamar del Segura, Alicante): mar marejadilla, bandera verde prevista por oleaje, olas de 0,5 m, agua a 26°.",
-        badge: "Position 1.8, 41% click through",
-        caption:
-          "The page's real title and description, in Spanish. Position and click-through rate from Search Console, 90 days.",
-      },
-      chart: {
-        title: "Daily clicks from Google on Snowy",
-        ariaLabel:
-          "Daily clicks from Google on Snowy between 26 June and 24 September 2026, peaking at 27,351 on 12 August, the day of the eclipse.",
-        peakLabel: "27,351 clicks on eclipse day",
-        startLabel: "26 Jun",
-        endLabel: "24 Sep",
-        caption: "Source: Google Search Console, 91 days.",
-      },
-      render: {
-        before: {
-          label: "A website that depends on JavaScript",
-          caption:
-            "The bot gets an empty page. The content appears when the JavaScript runs, and AI bots do not run it.",
-        },
-        after: {
-          label: "Snowy, rendered on the server",
-          caption:
-            "What OAI-SearchBot, ChatGPT's search bot, received on 26 September 2026.",
-        },
-      },
-      faqTitle: "Frequently asked questions",
-      faqText: "What people usually ask before ordering an audit.",
-      faq: [
-        {
-          question: "How is this different from an SEO agency?",
-          answer:
-            "I focus on the technical side and, being a developer, I can implement the changes in your code instead of handing your team a list. I do not run campaigns or write content.",
-        },
-        {
-          question: "What is SEO for AI, or GEO?",
-          answer:
-            "Getting your website ready for AI search engines to understand and cite it, such as Google's AI summaries or ChatGPT. The basis is the same as technical SEO, with two additions: letting their bots in and serving content without relying on JavaScript.",
-        },
-        {
-          question: "Do I need an llms.txt?",
-          answer:
-            "Google has said it does not use it and that no special files are needed for AI. You can publish one, but it is not what will make you show up. What counts is content that is accessible and brings data of its own.",
-        },
-        {
-          question: "Do you implement the changes?",
-          answer:
-            "If you want, yes. The audit and the implementation are quoted separately, so you can order just the diagnosis.",
-        },
-        {
-          question: "How much does it cost?",
-          answer:
-            "It depends on the size of the website and whether implementation is included. After a half-hour call I send you a fixed written proposal.",
-        },
-        {
-          question: "Do you only work with Next.js?",
-          answer:
-            "No. I review any website. React and Next.js are where I add the most because it is the stack I develop with every day.",
-        },
-      ],
-      closingTitle: "Shall we review your website's SEO?",
-      closingText:
-        "A half-hour call to look at your case. Afterwards I send you in writing what I would do and what it would cost.",
-      closingCta: "Book a call",
-      closingSecondary: "See services",
-    },
     snowySeo: {
       title: "Case study: Snowy's technical SEO",
       description:
-        "The technical SEO that took Snowy to 16.8 million impressions and 257,000 organic clicks in 90 days, measured in Search Console, and how I apply it to other websites, including for AI search.",
+        "The technical SEO that took Snowy to 16.8 million impressions and 257,000 organic clicks in 90 days, measured in Search Console, including the work for AI search.",
       eyebrow: "Case study · Snowy",
       heading: "Snowy's technical SEO: 257,000 clicks in 90 days",
-      lead: "16.8 million impressions on Google in three months, without spending a euro on advertising. This is the technical work behind it, and the same work I apply when I review another website.",
+      lead: "16.8 million impressions on Google in three months, without spending a euro on advertising. This is the technical work behind it.",
       detail:
-        "Snowy is a weather platform built with Next.js. I built it, and the technical SEO comes with it. Figures are from Search Console, 26 June to 24 September 2026.",
+        "Snowy is a weather platform built with Next.js. I am its founder and I built it, technical SEO included. Figures are from Search Console, 26 June to 24 September 2026.",
       facts: [
         { label: "Impressions", value: "16.8 M" },
         { label: "Clicks", value: "257,346" },
         { label: "Average position", value: "8.1" },
         { label: "URLs in the sitemap", value: "7,538" },
       ],
-      ctaPrimary: "Review my website's SEO",
-      ctaSecondary: "See the Snowy case",
+      ctaPrimary: "See the Snowy case",
       workTitle: "What was done",
       workText:
         "The technical work, from what weighs most on the result to what weighs least.",
@@ -1209,23 +1014,18 @@ export const en: Copy = {
       ],
       resultNote:
         "The best-performing query is today's flag at Guardamar del Segura beach: position 1.8, and 41% of the people who see it click through.",
-      lessonsTitle: "What I apply when reviewing your website",
-      lessonsText: "What these numbers teach before a single page is touched.",
+      lessonsTitle: "What I learned",
+      lessonsText: "Two decisions that explain a good part of these numbers.",
       lessons: [
         {
           title: "Go for the searches that can be won",
-          text: "For “weather in…” Google puts its own panel at the top and those Snowy pages convert at 0.1%. For today's flag at Guardamar beach it has none, and 41% of the people who see it click through. Before creating pages I check which searches really have room.",
+          text: "For “weather in…” Google puts its own panel at the top and those Snowy pages convert at 0.1%. For today's flag at Guardamar beach it has none, and 41% of the people who see it click through. That is why the effort went into searches that really had room.",
         },
         {
           title: "Get there before the peak",
-          text: "The eclipse brought 27,351 clicks in a single day because the page for each city had been indexed for weeks when the date came. Whatever your business knows is coming gets prepared in advance.",
+          text: "The eclipse brought 27,351 clicks in a single day because the page for each city had been indexed for weeks when the date came. The ones for the 2027 eclipse are already prepared.",
         },
       ],
-      closingTitle: "Is your site missing from Google?",
-      closingText:
-        "We look at it on a half-hour call, and afterwards I send you in writing what I would change and what it would cost.",
-      closingCta: "Book a call",
-      closingSecondary: "See services",
       source:
         "Source: Google Search Console, snowy.es property, 26-06-2026 to 24-09-2026. Clicks by section, grouped by URL.",
       chart: {
@@ -1247,7 +1047,10 @@ export const en: Copy = {
       eyebrow: "In production",
       heading: "Snowy: a weather platform with maps, real-time data and AI.",
       facts: [
-        { label: "Role", value: "Design, development and infrastructure" },
+        {
+          label: "Role",
+          value: "Founder: design, development and infrastructure",
+        },
         { label: "Period", value: "Since 2025, ongoing" },
         { label: "Scope", value: "Whole product, from database to SEO" },
         { label: "Network", value: "More than 1,800 live stations" },
@@ -1458,16 +1261,16 @@ export const en: Copy = {
     lariojameteo: {
       title: "LaRiojaMeteo",
       description:
-        "LaRiojaMeteo project case: La Rioja's weather site and its app, where Jorge Carrera Diez is partner and technical lead.",
-      eyebrow: "Collaboration",
+        "LaRiojaMeteo project case: La Rioja's weather site and its app, of which Jorge Carrera Diez is co-founder and CTO.",
+      eyebrow: "Co-founder and CTO",
       heading: "LaRiojaMeteo: the weather site for La Rioja and its app.",
       facts: [
-        { label: "Role", value: "Partner and technical lead" },
+        { label: "Role", value: "Co-founder and CTO" },
         { label: "Period", value: "Since 2024" },
         { label: "Scope", value: "Site, app, SEO and live data" },
         { label: "Origin", value: "Running since 2012" },
       ],
-      lead: "I work as a partner and technical lead at LaRiojaMeteo, the reference weather site for La Rioja and Logroño, and on its app: forecasts, analysis, live data, news, guides and community.",
+      lead: "I am co-founder and CTO of LaRiojaMeteo, the reference weather site for La Rioja and Logroño, and of its app: forecasts, analysis, live data, news, guides and community.",
       cta: "Visit LaRiojaMeteo",
       appCta: "See the app on Google Play",
       shot: {
@@ -1480,7 +1283,7 @@ export const en: Copy = {
       timeline: {
         eyebrow: "Timeline",
         title: "From a weather blog to a website and app with live data.",
-        text: "The project started in 2012 and has been called La Rioja Meteo since 2020. I joined in 2024 to run the technical side. In 2025 we launched Snowy, which has supplied the data ever since, and the app arrived in 2026.",
+        text: "The project started in 2012 and has been called La Rioja Meteo since 2020. I have led the technical side since 2024. In 2025 we launched Snowy, which has supplied the data ever since, and the app arrived in 2026.",
       },
       app: {
         title: "The weather for every town in La Rioja, on your phone.",
@@ -1744,7 +1547,7 @@ export const en: Copy = {
   },
   situations: {
     title: "How I can help",
-    lead: "I work with companies and foundations that have, or want to launch, a digital product and have no technical lead of their own. They usually arrive with one of these four sentences.",
+    lead: "I work with companies and foundations that have, or want to launch, a digital product and have no technical lead of their own. They usually arrive with one of these three sentences.",
     items: [
       {
         title: "I have an idea and need the first version",
@@ -1765,12 +1568,6 @@ export const en: Copy = {
         route: "experience",
         hash: "#ia",
       },
-      {
-        title: "People can't find me on Google or in AI search",
-        text: "I review your site's technical SEO and get it ready for Google and for AI search engines. It is included in the other three and I also take it on as a separate job.",
-        example: "See the technical SEO service",
-        route: "seoService",
-      },
     ],
   },
   founder: {
@@ -1778,7 +1575,7 @@ export const en: Copy = {
     photoAlt: "Jorge Carrera Diez",
     paragraphs: [
       "I am a chartered computer engineer from the University of La Rioja, and I have spent more than five years building software in production. I have led the technical side of projects for Inditex, Openbank and VidaCaixa.",
-      "I have also built the digital products of the Elite Quality Index and the Value Creation Rating. I work directly with each client: the person you talk to is the one who decides and builds.",
+      "I founded Snowy and I am co-founder and CTO of La Rioja Meteo. I have also built the digital products of the Elite Quality Index and the Value Creation Rating. I work directly with each client: the person you talk to is the one who decides and builds.",
     ],
     cv: "See CV",
   },
