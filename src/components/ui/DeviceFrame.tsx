@@ -24,7 +24,7 @@ export function DeviceFrame({
             height={1865}
             priority={priority}
             className="h-full w-full object-cover object-top"
-            sizes="(max-width: 640px) 62vw, 260px"
+            sizes="(max-width: 640px) 72vw, 320px"
           />
 
           <div aria-hidden className="device-status">

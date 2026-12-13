@@ -703,7 +703,7 @@ export const en: Copy = {
   projects: [
     {
       slug: "snowy",
-      imageMobile: "/images/snowy-movil.webp",
+      imageMobile: "/images/cards/snowy-modelos.webp",
       pitch:
         "Multi-model forecasting, radar and an assistant for all of Spain.",
       name: "Snowy",
@@ -735,7 +735,7 @@ export const en: Copy = {
     },
     {
       slug: "eqx",
-      imageMobile: "/images/eqx26/eqx-home-movil.webp",
+      imageMobile: "/images/cards/eqx-ficha.webp",
       pitch:
         "Annual index measuring whether the elites of 151 countries create or extract value.",
       name: "EQx",
@@ -763,7 +763,7 @@ export const en: Copy = {
     },
     {
       slug: "vcr",
-      imageMobile: "/images/vcr/vcr-home-movil.webp",
+      imageMobile: "/images/cards/vcr-matrix.webp",
       pitch: "Annual rating of the world's 1,000 largest listed companies.",
       name: "VCr",
       url: "https://www.valuecreation.org",
@@ -783,7 +783,7 @@ export const en: Copy = {
     },
     {
       slug: "lariojameteo",
-      imageMobile: "/images/lariojameteo-movil.webp",
+      imageMobile: "/images/cards/lrm-lluvia.webp",
       imageApp: {
         src: "/images/lrm/app/tiempo.webp",
         alt: "The LaRiojaMeteo app with the Logroño forecast",
