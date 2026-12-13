@@ -1,16 +1,13 @@
 import Image from "next/image";
-import { CaseCta, CaseHero } from "@/components/case";
+import { CaseCta, CaseHero, CaseShot } from "@/components/case";
 import {
-  BrowserFrame,
   ButtonLink,
-  DeviceFrame,
-  MetricCard,
   Rail,
   Section,
+  DeviceFrame,
   SectionHeader,
-  TiltOnScroll,
 } from "@/components/ui";
-import { domainOf, getCopy, site } from "@/content";
+import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 
 type Shot = { image: string; title: string; alt: string };
@@ -30,13 +27,15 @@ function ShotRail({ label, shots }: { label: string; shots: Shot[] }) {
   );
 }
 
+const TINT = "#f0a02c";
+
 export function LariojaMeteoView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.lariojameteo;
 
   return (
     <main>
       <CaseHero
-        tint="#f0a02c"
+        tint={TINT}
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
@@ -51,30 +50,23 @@ export function LariojaMeteoView({ locale }: { locale: Locale }) {
         }
       />
 
-      <section className="case-shot on-dark">
-        <div className="mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8">
-          <TiltOnScroll>
-            <BrowserFrame label={domainOf(site.lariojameteo)}>
-              <Image
-                src="/images/lariojameteo-home.webp"
-                alt={copy.imageAlt}
-                width={1230}
-                height={923}
-                className="h-auto w-full"
-                priority
-              />
-            </BrowserFrame>
-          </TiltOnScroll>
-        </div>
-      </section>
+      <CaseShot tint={TINT} layout="duo" caption={copy.shot.caption}>
+        <Image
+          src="/images/casos/lrm-lluvia-2026.webp"
+          alt={copy.shot.alt}
+          width={1600}
+          height={1200}
+          sizes="(min-width: 1024px) 52rem, 100vw"
+          priority
+        />
+        <DeviceFrame
+          src="/images/lrm/app/valdezcaray.webp"
+          alt={copy.shot.phoneAlt}
+        />
+      </CaseShot>
 
       <Section>
         <SectionHeader title={copy.timeline.title} text={copy.timeline.text} />
-        <div className="mt-8 grid grid-cols-2 gap-x-8 gap-y-9 sm:mt-10 lg:grid-cols-5">
-          {copy.metrics.map((metric) => (
-            <MetricCard key={metric.label} metric={metric} />
-          ))}
-        </div>
       </Section>
 
       <Section className="section-band">

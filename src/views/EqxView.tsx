@@ -1,54 +1,44 @@
 import Image from "next/image";
-import { CaseCta, CaseHero } from "@/components/case";
-import { ShotGrid } from "@/components/projects/ShotGrid";
-import {
-  BrowserFrame,
-  ButtonLink,
-  DeviceFrame,
-  Section,
-  SectionHeader,
-  TiltOnScroll,
-} from "@/components/ui";
-import { domainOf, getCopy, site } from "@/content";
+import { CaseCta, CaseHero, CaseShot } from "@/components/case";
+import { Plates } from "@/components/projects/Plates";
+import { ButtonLink, Section, SectionHeader } from "@/components/ui";
+import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 
-const SHOTS: Record<
-  "map" | "rankings" | "comparison" | "pvq",
-  { src: string; width: number; height: number; mobile: string | null }
-> = {
-  map: {
-    src: "/images/eqx26/eqx-map.webp",
-    width: 2000,
-    height: 1532,
-    mobile: "/images/eqx26/eqx-map-movil.webp",
-  },
+type ToolKey = "rankings" | "pvq";
+
+const SHOTS: Record<ToolKey, { src: string; width: number; height: number }> = {
   rankings: {
     src: "/images/eqx26/eqx-rankings.webp",
     width: 2000,
     height: 1385,
-    mobile: null,
-  },
-  comparison: {
-    src: "/images/eqx26/eqx-comparison.webp",
-    width: 2000,
-    height: 1391,
-    mobile: null,
   },
   pvq: {
     src: "/images/eqx26/eqx-pvq.webp",
     width: 1400,
     height: 1400,
-    mobile: null,
   },
 };
 
+const TOOL_COLUMNS: ToolKey[][] = [["rankings"], ["pvq"]];
+
+const TINT = "#19b3a6";
+
 export function EqxView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.eqx;
+  const [map, , comparison] = copy.tools.items;
+  const toolPlates = TOOL_COLUMNS.map((keys) =>
+    keys.flatMap((key) =>
+      copy.tools.items
+        .filter((item) => item.key === key)
+        .map((item) => ({ ...item, ...SHOTS[key] })),
+    ),
+  );
 
   return (
     <main>
       <CaseHero
-        tint="#19b3a6"
+        tint={TINT}
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
@@ -64,39 +54,34 @@ export function EqxView({ locale }: { locale: Locale }) {
         }
       />
 
-      <section className="case-shot on-dark">
-        <div className="vcr-hero-shot mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8">
-          <TiltOnScroll>
-            <BrowserFrame label={domainOf(site.eqx)}>
-              <Image
-                src="/images/eqx26/eqx-home.webp"
-                alt={copy.imageAlts.home}
-                width={2400}
-                height={1500}
-                className="h-auto w-full"
-                priority
-              />
-            </BrowserFrame>
-          </TiltOnScroll>
-          <DeviceFrame
-            src="/images/eqx26/eqx-home-movil.webp"
-            alt={copy.imageAlts.homeMobile}
-            className="vcr-hero-phone"
-          />
-        </div>
-      </section>
+      <CaseShot tint={TINT} caption={copy.shotCaption}>
+        <Image
+          src="/images/casos/eqx-mapa.webp"
+          alt={map.alt}
+          width={2000}
+          height={1192}
+          sizes="(min-width: 1280px) 80rem, 100vw"
+          priority
+        />
+      </CaseShot>
 
       <Section>
         <SectionHeader title={copy.tools.title} text={copy.tools.text} />
-        <div className="mt-12">
-          <ShotGrid
-            label={domainOf(site.eqx)}
-            shots={copy.tools.items.map((tool) => ({
-              ...tool,
-              ...SHOTS[tool.key],
-            }))}
+        <Plates columns={toolPlates} />
+        <figure className="plate-wide">
+          <Image
+            src="/images/casos/eqx-comparador.webp"
+            alt={comparison.alt}
+            width={1500}
+            height={650}
+            sizes="(min-width: 1120px) 66rem, 100vw"
+            className="plate-img"
           />
-        </div>
+          <figcaption>
+            <h3 className="plate-name">{comparison.name}</h3>
+            <p className="plate-text">{comparison.text}</p>
+          </figcaption>
+        </figure>
       </Section>
 
       <Section>

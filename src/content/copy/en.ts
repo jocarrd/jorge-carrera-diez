@@ -1097,33 +1097,6 @@ export const en: Copy = {
             "What OAI-SearchBot, ChatGPT's search bot, received on 26 September 2026.",
         },
       },
-      vitalsTitle: "Core Web Vitals",
-      vitalsText:
-        "The three metrics Google uses to measure loading experience, with the thresholds it publishes.",
-      vitals: [
-        {
-          name: "LCP",
-          full: "Largest Contentful Paint",
-          good: "≤ 2.5 s",
-          poor: "> 4 s",
-          text: "How long the main content takes to render.",
-        },
-        {
-          name: "INP",
-          full: "Interaction to Next Paint",
-          good: "≤ 200 ms",
-          poor: "> 500 ms",
-          text: "How long the page takes to respond when you tap something.",
-        },
-        {
-          name: "CLS",
-          full: "Cumulative Layout Shift",
-          good: "≤ 0.1",
-          poor: "> 0.25",
-          text: "How much the content moves while it loads.",
-        },
-      ],
-      vitalsScale: { good: "Good", improve: "Needs work", poor: "Poor" },
       faqTitle: "Frequently asked questions",
       faqText: "What people usually ask before ordering an audit.",
       faq: [
@@ -1248,7 +1221,7 @@ export const en: Copy = {
           text: "The eclipse brought 27,351 clicks in a single day because the page for each city had been indexed for weeks when the date came. Whatever your business knows is coming gets prepared in advance.",
         },
       ],
-      closingTitle: "Your website does not show up on Google or in AI answers?",
+      closingTitle: "Is your site missing from Google?",
       closingText:
         "We look at it on a half-hour call, and afterwards I send you in writing what I would change and what it would cost.",
       closingCta: "Book a call",
@@ -1277,17 +1250,17 @@ export const en: Copy = {
         { label: "Role", value: "Design, development and infrastructure" },
         { label: "Period", value: "Since 2025, ongoing" },
         { label: "Scope", value: "Whole product, from database to SEO" },
-        { label: "Reach", value: "16.8M impressions in 90 days" },
+        { label: "Network", value: "More than 1,800 live stations" },
       ],
       lead: "Snowy is a weather platform for forecasts, maps, stations, alerts, reservoirs, air quality, earthquakes and smart tools, in a fast experience aimed at real decisions.",
       detail:
         "It combines the main weather models into a single forecast that states how much confidence it deserves, generates its own radar from the source data and has an assistant that answers with the network's data. Between June and September 2026 it recorded 16.8 million impressions on Google, 257,000 clicks and more than 1,400 registered users.",
       ctaPrimary: "Open Snowy",
       ctaSecondary: "See the SEO case",
-      imageAlts: {
-        home: "Snowy weather models with the ECMWF temperature map over Spain",
-        stations: "Map of weather stations in Snowy",
-        radar: "Snowy weather map with radar, alerts and stations",
+      shot: {
+        caption:
+          "The Formigal ski runs in 3D, with their lifts and peaks. PNOA imagery © Instituto Geográfico Nacional, runs from OpenStreetMap.",
+        alt: "3D map on Snowy with the Formigal ski runs over the Pyrenees terrain",
       },
       details: {
         eyebrow: "Details",
@@ -1314,54 +1287,10 @@ export const en: Copy = {
           },
         ],
       },
-      product: {
-        eyebrow: "Product",
-        title: "What Snowy is",
-        text: "A weather platform for Spain: multi-model forecasting over live data, with interactive maps and an assistant that answers in plain language.",
-      },
-      convergence: {
-        eyebrow: "The underlying problem",
-        title: "The models do not always agree.",
-        text: "Each source gives a different forecast for the same point, and the further ahead you look, the further apart they drift. The product work is not showing them all: it is giving one answer and saying how much it can be trusted.",
-        ticks: [
-          { at: 0.02, label: "Now" },
-          { at: 0.42, label: "+3 days" },
-          { at: 0.98, label: "+10 days" },
-        ],
-        spreadLabel: "Spread between models",
-        answerLabel: "The answer",
-        note: "A schematic of the behaviour, not a measurement: what it shows is that uncertainty grows with lead time.",
-      },
-      features: [
-        {
-          title: "Multi-model forecasting",
-          text: "Comparison of weather models, forecasts by location and tools to make sense of uncertainty.",
-        },
-        {
-          title: "Weather map",
-          text: "Radar, stations, alerts, earthquakes, air quality and environmental layers in one interactive interface.",
-        },
-        {
-          title: "Live stations",
-          text: "A station network with current and historical data, plus an onboarding flow for users.",
-        },
-        {
-          title: "SEO content",
-          text: "Indexable pages for locations, phenomena, pollen, air quality, reservoirs and WikiMeteo.",
-        },
-        {
-          title: "AI assistant",
-          text: "Conversation, voice, specialised tools and answers grounded in weather data.",
-        },
-      ],
-      traction: {
-        title: "Organic growth, with no ad spend.",
-        text: "SEO, performance and product usefulness already show up in usage: organic search, clicks and registered users on a platform of my own.",
-      },
       seo: {
         eyebrow: "SEO and data",
         title: "Seven official agencies, one data model.",
-        text: "Each source publishes its data in its own way. Snowy maps it into one internal model and computes the costly parts in advance, so every page loads fast and Google can index it.",
+        text: "Each source publishes its data in its own way. Snowy maps it into one internal model and computes the costly parts in advance, so every page loads fast and Google can index it. The same data is available through an API at Snowy Developer.",
         sourcesTitle: "Integrated sources",
         sources: [
           {
@@ -1409,8 +1338,8 @@ export const en: Copy = {
         ],
       },
       models: {
-        title: "Models, from the maps to the stratosphere",
-        text: "It is the section that has grown most in Snowy. It turns professional models into maps and charts that make sense without being a meteorologist, and everything can be downloaded and shared.",
+        title: "Professional models, for anyone",
+        text: "Twelve models, the satellite and storm tracking in maps that make sense without being a meteorologist. Everything can be downloaded and shared.",
         items: [
           {
             key: "maps",
@@ -1425,30 +1354,24 @@ export const en: Copy = {
             alt: "Meteosat colour image of the Iberian Peninsula at night on snowy.es",
           },
           {
-            key: "point",
-            name: "At a point",
-            text: "What each model forecasts for a specific place, how much they agree and the snow line computed from the vertical profile of the atmosphere.",
-            alt: "Seven-day forecast for Madrid from several models on snowy.es",
-          },
-          {
-            key: "vortex",
-            name: "Polar vortex",
-            text: "The strength of the polar vortex against normal and its record, the probability of a sudden warming and what the models expect for the coming weeks.",
-            alt: "Polar vortex panel with the wind at 60 degrees north on snowy.es",
-          },
-          {
             key: "airMasses",
             name: "Air masses",
             text: "Where the air over a place comes from and where it is going, with trajectories at several heights computed with ECMWF.",
             alt: "Air mass trajectories arriving in Logroño on snowy.es",
           },
           {
-            key: "teleconnections",
-            name: "Teleconnections",
-            text: "NAO, AO, PNA, MJO, QBO and ENSO: which phase they are in, what the ensemble expects and what each phase has meant for the Peninsula.",
-            alt: "Teleconnections panel with the NAO, AO, PNA, MJO, QBO and ENSO indices on snowy.es",
+            key: "storms",
+            name: "Storms",
+            text: "Where the storms over the Atlantic and Europe will go in the next ten days, with the pressure expected at their centre.",
+            alt: "Map on snowy.es with the forecast tracks of storms over the North Atlantic and Europe",
           },
         ],
+      },
+      climate: {
+        title: "Temperatures since 1950 in one picture",
+        text: "Each ridge is a year and shows how its days were split between colder and warmer than normal. Behind it are the historical series for the whole of Spain; anyone can look up their town and see how much it has changed.",
+        ridgesAlt:
+          "Snowy ridge chart with the days of each year in Spain since 1950, from blue to red",
       },
       press: {
         eyebrow: "Press",
@@ -1475,51 +1398,6 @@ export const en: Copy = {
           },
         ],
       },
-      metrics: [
-        {
-          value: "12",
-          label: "models",
-          detail: "ECMWF, GFS, ICON, AROME, HARMONIE and more",
-        },
-        {
-          value: "1,800+",
-          label: "stations",
-          detail: "live, official network and community",
-        },
-        {
-          value: "370+",
-          label: "reservoirs",
-          detail: "status and evolution across Spain",
-        },
-        { value: "1,000+", label: "terms", detail: "WikiMeteo in Spanish" },
-        {
-          value: "20+",
-          label: "AI tools",
-          detail: "assistant, voice and daily decisions",
-        },
-        {
-          value: "10+",
-          label: "map layers",
-          detail: "radar, stations, risks and air",
-        },
-      ],
-      tractionMetrics: [
-        {
-          value: "16.8M",
-          label: "impressions",
-          detail: "last 3 months in organic search",
-        },
-        {
-          value: "242k",
-          label: "clicks",
-          detail: "traffic from Google over 3 months",
-        },
-        {
-          value: "1,400+",
-          label: "registered users",
-          detail: "an owned base for community and new features",
-        },
-      ],
       mediaMentions: [
         {
           outlet: "El Confidencial",
@@ -1592,11 +1470,17 @@ export const en: Copy = {
       lead: "I work as a partner and technical lead at LaRiojaMeteo, the reference weather site for La Rioja and Logroño, and on its app: forecasts, analysis, live data, news, guides and community.",
       cta: "Visit LaRiojaMeteo",
       appCta: "See the app on Google Play",
-      imageAlt: "LaRiojaMeteo home with cover, categories and latest article",
+      shot: {
+        caption:
+          "Rainfall in La Rioja in 2026, up to 13 December. The map updates itself every hour. On the phone, Valdezcaray in the app.",
+        alt: "La Rioja Meteo map with the rainfall accumulated in 2026 and the twenty wettest stations",
+        phoneAlt:
+          "Forecast and ski run map for Valdezcaray in the La Rioja Meteo app",
+      },
       timeline: {
-        eyebrow: "Track record",
-        title: "From a regional weather blog to an ecosystem with Snowy.",
-        text: "LaRiojaMeteo brings history, community, local knowledge and editorial distribution. Snowy brings product, data, AI and infrastructure.",
+        eyebrow: "Timeline",
+        title: "From a weather blog to a website and app with live data.",
+        text: "The project started in 2012 and has been called La Rioja Meteo since 2020. I joined in 2024 to run the technical side. In 2025 we launched Snowy, which has supplied the data ever since, and the app arrived in 2026.",
       },
       app: {
         title: "The weather for every town in La Rioja, on your phone.",
@@ -1686,33 +1570,6 @@ export const en: Copy = {
           },
         ],
       },
-      metrics: [
-        {
-          value: "2012",
-          label: "origin",
-          detail: "start of the original weather project",
-        },
-        {
-          value: "2020",
-          label: "La Rioja Meteo",
-          detail: "evolution into the current brand",
-        },
-        {
-          value: "2024",
-          label: "I join",
-          detail: "technical work and product vision",
-        },
-        {
-          value: "2025",
-          label: "Snowy",
-          detail: "launch of the advanced weather product",
-        },
-        {
-          value: "2026",
-          label: "App",
-          detail: "launch of the app",
-        },
-      ],
     },
     eqx: {
       title: "Elite Quality Index",
@@ -1726,10 +1583,8 @@ export const en: Copy = {
       ctaPrimary: "Visit elitequality.org",
       ctaSecondary: "Official reports",
       facts: [],
-      imageAlts: {
-        home: "elitequality.org home page with the Elite Quality Index world map",
-        homeMobile: "elitequality.org home page on a phone",
-      },
+      shotCaption:
+        "The scores of 151 countries in the 2026 edition, from yellow to blue.",
       tools: {
         title: "From report to website",
         text: "Four tools bring the index's results into an interactive format.",
@@ -1806,10 +1661,8 @@ export const en: Copy = {
       ctaPrimary: "Visit valuecreation.org",
       ctaSecondary: "Official reports",
       facts: [],
-      imageAlts: {
-        home: "valuecreation.org home page with the rating's question and its headline figures",
-        homeMobile: "valuecreation.org home page on a phone",
-      },
+      shotCaption:
+        "The matrix places each company by the value it creates and what it earns. On the phone, the RTX scorecard.",
       compare: {
         book: "VCr2026 report, page 312",
         bookAlt: "RTX Corporation's scorecard in the printed VCr2026 report",
@@ -1883,25 +1736,6 @@ export const en: Copy = {
       "Snowy's precipitation radar, half an hour per step, over the more than 1,800 stations reporting live.",
     imageAlt:
       "Sequence of Snowy's rain radar over Spain, with live weather stations",
-  },
-  stickyShowcase: {
-    eyebrow: "Snowy",
-    title: "From scattered data to a useful tool.",
-    imageAlt: "Snowy weather models with the ECMWF temperature map over Spain",
-    steps: [
-      {
-        title: "Bringing very different sources together",
-        text: "Public data from official agencies, weather stations run by individuals and values Snowy computes from the forecast models. The work is ordering them and presenting them so they help people make everyday decisions.",
-        image: "/images/snowy-stations-map.webp",
-        imageAlt: "Map of Snowy's live weather stations",
-      },
-      {
-        title: "Snowy Developer, the data through an API",
-        text: "Snowy Developer is the portal that offers that data to anyone who wants to build it into their own services, with public documentation and a live demo that needs no sign-up.",
-        image: "/images/snowy-developers.webp",
-        imageAlt: "Snowy Developer portal: Snowy's weather API",
-      },
-    ],
   },
   eclipse: {
     title: "On eclipse day, 27,351 visits from Google.",

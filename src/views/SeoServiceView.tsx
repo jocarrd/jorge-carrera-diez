@@ -4,7 +4,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { AuditChecklist } from "@/components/services/AuditChecklist";
 import { RenderCompare } from "@/components/services/RenderCompare";
 import { SearchMockup } from "@/components/services/SearchMockup";
-import { VitalsScale } from "@/components/services/VitalsScale";
+import { ClosingCta } from "@/components/home/ClosingCta";
 import { ClicksChart } from "@/components/visual/ClicksChart";
 import {
   ButtonLink,
@@ -104,12 +104,7 @@ export function SeoServiceView({ locale }: { locale: Locale }) {
         <AuditChecklist items={copy.audit} />
       </Section>
 
-      <Section className="border-t border-[var(--line)]">
-        <SectionHeader title={copy.vitalsTitle} text={copy.vitalsText} />
-        <VitalsScale items={copy.vitals} scale={copy.vitalsScale} />
-      </Section>
-
-      <Section className="section-band">
+      <Section>
         <SectionHeader
           title={copy.deliverablesTitle}
           text={copy.deliverablesText}
@@ -117,13 +112,13 @@ export function SeoServiceView({ locale }: { locale: Locale }) {
         <AreaGrid items={copy.deliverables} />
       </Section>
 
-      <Section className="border-t border-[var(--line)]">
+      <Section className="section-band">
         <SectionHeader title={copy.jsTitle} text={copy.jsText} />
         <RenderCompare before={copy.render.before} after={copy.render.after} />
         <AreaGrid items={copy.js} columns={3} />
       </Section>
 
-      <Section className="section-band">
+      <Section>
         <SectionHeader title={copy.faqTitle} text={copy.faqText} />
         <RevealChildren as="dl" className="faq mt-10 sm:mt-14">
           {copy.faq.map((item) => (
@@ -135,24 +130,17 @@ export function SeoServiceView({ locale }: { locale: Locale }) {
         </RevealChildren>
       </Section>
 
-      <Section className="border-t border-[var(--line)]">
-        <div className="mx-auto max-w-[46rem] text-center">
-          <h2 className="t-section">{copy.closingTitle}</h2>
-          <p className="mt-4 text-[1.0625rem] leading-[1.55] text-[var(--muted)] sm:mt-5 sm:text-xl">
-            {copy.closingText}
-          </p>
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <BookingLink
-              source="seo-close"
-              label={copy.closingCta}
-              newTabLabel={getCopy(locale).booking.newTab}
-            />
-            <ButtonLink href={services} variant="secondary">
-              {copy.closingSecondary}
-            </ButtonLink>
-          </div>
-        </div>
-      </Section>
+      <ClosingCta
+        title={copy.closingTitle}
+        text={copy.closingText}
+        primary={{
+          source: "seo-close",
+          label: copy.closingCta,
+          newTabLabel: getCopy(locale).booking.newTab,
+        }}
+        secondary={{ href: services, label: copy.closingSecondary }}
+        emailLabel={getCopy(locale).footer.contact}
+      />
     </main>
   );
 }

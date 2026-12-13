@@ -1,49 +1,25 @@
 import Image from "next/image";
-import { CaseCta, CaseHero } from "@/components/case";
+import { CaseCta, CaseHero, CaseShot } from "@/components/case";
 import {
-  BrowserFrame,
   ButtonLink,
   DeviceFrame,
   Section,
   SectionHeader,
-  TiltOnScroll,
 } from "@/components/ui";
 import { BookToWeb } from "@/components/projects/BookToWeb";
-import { ShotGrid } from "@/components/projects/ShotGrid";
-import { domainOf, getCopy, site } from "@/content";
+import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
 
-const SHOTS: Record<
-  "scorecard" | "comparison" | "matrix",
-  { src: string; width: number; height: number; mobile: string | null }
-> = {
-  scorecard: {
-    src: "/images/vcr/vcr-scorecard.webp",
-    width: 2000,
-    height: 1408,
-    mobile: "/images/vcr/vcr-scorecard-movil.webp",
-  },
-  comparison: {
-    src: "/images/vcr/vcr-comparison.webp",
-    width: 2000,
-    height: 637,
-    mobile: null,
-  },
-  matrix: {
-    src: "/images/vcr/vcr-matrix.webp",
-    width: 2000,
-    height: 1393,
-    mobile: "/images/vcr/vcr-matrix-movil.webp",
-  },
-};
+const TINT = "#3c63c9";
 
 export function VcrView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.vcr;
+  const [scorecard, comparison, matrix] = copy.tools.items;
 
   return (
     <main>
       <CaseHero
-        tint="#3c63c9"
+        tint={TINT}
         eyebrow={copy.eyebrow}
         heading={copy.heading}
         lead={copy.lead}
@@ -59,27 +35,20 @@ export function VcrView({ locale }: { locale: Locale }) {
         }
       />
 
-      <section className="case-shot on-dark">
-        <div className="vcr-hero-shot mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8">
-          <TiltOnScroll>
-            <BrowserFrame label={domainOf(site.vcr)}>
-              <Image
-                src="/images/vcr/vcr-home.webp"
-                alt={copy.imageAlts.home}
-                width={2400}
-                height={1500}
-                className="h-auto w-full"
-                priority
-              />
-            </BrowserFrame>
-          </TiltOnScroll>
-          <DeviceFrame
-            src="/images/vcr/vcr-home-movil.webp"
-            alt={copy.imageAlts.homeMobile}
-            className="vcr-hero-phone"
-          />
-        </div>
-      </section>
+      <CaseShot tint={TINT} layout="duo" caption={copy.shotCaption}>
+        <Image
+          src="/images/casos/vcr-matriz.webp"
+          alt={matrix.alt}
+          width={1230}
+          height={1393}
+          sizes="(min-width: 1024px) 45rem, 100vw"
+          priority
+        />
+        <DeviceFrame
+          src="/images/vcr/vcr-scorecard-movil.webp"
+          alt={scorecard.alt}
+        />
+      </CaseShot>
 
       <Section>
         <SectionHeader title={copy.tools.title} text={copy.tools.text} />
@@ -100,15 +69,22 @@ export function VcrView({ locale }: { locale: Locale }) {
             }}
           />
         </div>
-        <div className="mt-12">
-          <ShotGrid
-            label={domainOf(site.vcr)}
-            shots={copy.tools.items.map((tool) => ({
-              ...tool,
-              ...SHOTS[tool.key],
-            }))}
+        <h3 className="plate-name">{scorecard.name}</h3>
+        <p className="plate-text">{scorecard.text}</p>
+        <figure className="plate-wide">
+          <Image
+            src="/images/vcr/vcr-comparison.webp"
+            alt={comparison.alt}
+            width={2000}
+            height={637}
+            sizes="(min-width: 1280px) 76rem, 100vw"
+            className="plate-img"
           />
-        </div>
+          <figcaption>
+            <h3 className="plate-name">{comparison.name}</h3>
+            <p className="plate-text">{comparison.text}</p>
+          </figcaption>
+        </figure>
       </Section>
 
       <Section className="section-band">
