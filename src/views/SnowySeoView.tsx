@@ -1,3 +1,4 @@
+import { BookingLink } from "@/components/contact/BookingLink";
 import { CaseHero } from "@/components/case";
 import { ClicksChart } from "@/components/visual/ClicksChart";
 import {
@@ -119,9 +120,11 @@ export function SnowySeoView({ locale }: { locale: Locale }) {
             {copy.closingText}
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <ButtonLink href={`${services}#llamada`}>
-              {copy.closingCta}
-            </ButtonLink>
+            <BookingLink
+              source="snowy-seo"
+              label={copy.closingCta}
+              newTabLabel={getCopy(locale).booking.newTab}
+            />
             <ButtonLink href={services} variant="secondary">
               {copy.closingSecondary}
             </ButtonLink>

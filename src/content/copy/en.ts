@@ -478,6 +478,24 @@ export const en: Copy = {
     about: "About me",
     contact: "Contact",
   },
+  booking: {
+    newTab: "opens in a new tab",
+    pickTime: "Pick a day and time",
+    facts: [
+      {
+        title: "Length",
+        text: "30 minutes over Google Meet. You get the link when you book.",
+      },
+      {
+        title: "Hours",
+        text: "Weekday afternoons, Madrid time. The calendar shows the free slots.",
+      },
+      {
+        title: "Afterwards",
+        text: "I send you in writing what I would do first, by when, and the monthly fee.",
+      },
+    ],
+  },
   contactCta: {
     terminalCommand: "contact --with jorge",
     terminalHint: "Click to open your email",
@@ -994,19 +1012,7 @@ export const en: Copy = {
       ],
       formTitle: "First, a half-hour call",
       formText:
-        "You tell me what the product is and what it needs. Afterwards I send you a written proposal with what I would do first and the monthly fee. Fill these in and your mail client opens with the request already written.",
-      form: {
-        name: "Name",
-        email: "Email",
-        product: "Product",
-        productHint: "Name or web address, if it already exists",
-        need: "What you need",
-        needHint: "What state it is in and what you are missing",
-        formSubject: "30-minute call",
-        submit: "Request the call",
-        note: "Nothing is stored here. The message goes out from your own account.",
-        emailAlt: "Rather write without a form?",
-      },
+        "You tell me what the product is and what it needs. Afterwards I send you a written proposal with what I would do first and the monthly fee.",
     },
     seoService: {
       title: "Technical SEO consultant: audit and implementation",

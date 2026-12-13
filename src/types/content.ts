@@ -285,6 +285,11 @@ export type Copy = {
     about: string;
     contact: string;
   };
+  booking: {
+    newTab: string;
+    pickTime: string;
+    facts: TitledText[];
+  };
   contactCta: {
     terminalCommand: string;
     terminalHint: string;
@@ -398,18 +403,6 @@ export type Copy = {
       }[];
       formTitle: string;
       formText: string;
-      form: {
-        name: string;
-        email: string;
-        product: string;
-        productHint: string;
-        need: string;
-        needHint: string;
-        formSubject: string;
-        submit: string;
-        note: string;
-        emailAlt: string;
-      };
     };
     seoService: PageMeta & {
       eyebrow: string;

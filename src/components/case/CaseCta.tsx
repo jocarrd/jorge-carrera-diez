@@ -12,8 +12,9 @@ export function CaseCta({ locale, tint }: { locale: Locale; tint?: string }) {
       title={copy.title}
       text={copy.text}
       primary={{
-        href: `${routePath(locale, "services")}#llamada`,
+        source: "case",
         label: copy.cta,
+        newTabLabel: content.booking.newTab,
       }}
       secondary={{
         href: routePath(locale, "projects"),

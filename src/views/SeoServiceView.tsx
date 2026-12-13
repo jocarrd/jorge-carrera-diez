@@ -1,3 +1,4 @@
+import { BookingLink } from "@/components/contact/BookingLink";
 import { CaseHero } from "@/components/case";
 import { JsonLd } from "@/components/JsonLd";
 import { AuditChecklist } from "@/components/services/AuditChecklist";
@@ -44,7 +45,6 @@ function AreaGrid({
 export function SeoServiceView({ locale }: { locale: Locale }) {
   const copy = getCopy(locale).pages.seoService;
   const services = routePath(locale, "services");
-  const call = `${services}#llamada`;
 
   return (
     <main>
@@ -59,7 +59,11 @@ export function SeoServiceView({ locale }: { locale: Locale }) {
         facts={copy.facts}
         actions={
           <>
-            <ButtonLink href={call}>{copy.ctaPrimary}</ButtonLink>
+            <BookingLink
+              source="seo-hero"
+              label={copy.ctaPrimary}
+              newTabLabel={getCopy(locale).booking.newTab}
+            />
             <ButtonLink
               href={routePath(locale, "snowySeo")}
               variant="secondary"
@@ -138,7 +142,11 @@ export function SeoServiceView({ locale }: { locale: Locale }) {
             {copy.closingText}
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <ButtonLink href={call}>{copy.closingCta}</ButtonLink>
+            <BookingLink
+              source="seo-close"
+              label={copy.closingCta}
+              newTabLabel={getCopy(locale).booking.newTab}
+            />
             <ButtonLink href={services} variant="secondary">
               {copy.closingSecondary}
             </ButtonLink>

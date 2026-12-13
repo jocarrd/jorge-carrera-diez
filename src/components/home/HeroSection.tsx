@@ -1,11 +1,16 @@
+import { BookingLink } from "@/components/contact/BookingLink";
 import Image from "next/image";
-import { ArrowLink, ButtonLink, Container } from "@/components/ui";
+import { ArrowLink, Container, DeviceFrame } from "@/components/ui";
 import { HeroLight } from "@/components/home/HeroLight";
 import { HeroShowcase } from "@/components/home/HeroShowcase";
 import { getCopy, site } from "@/content";
 import type { Locale } from "@/i18n/config";
-import { routePath } from "@/i18n/routes";
 import { HeroSky } from "@/components/visual/HeroSky";
+
+const HERO_SCREENS = [
+  { src: "/images/cards/snowy-modelos.webp", side: "is-left" },
+  { src: "/images/cards/vcr-matrix.webp", side: "is-right" },
+];
 
 const PROOF_LOGOS = [
   {
@@ -68,9 +73,11 @@ export function HeroSection({ locale }: { locale: Locale }) {
               </h1>
               <p className="hero-ed-sub">{copy.profile.taglineSub}</p>
               <div className="hero-ed-actions">
-                <ButtonLink href={`${routePath(locale, "services")}#llamada`}>
-                  {copy.hero.ctaPrimary}
-                </ButtonLink>
+                <BookingLink
+                  source="hero"
+                  label={copy.hero.ctaPrimary}
+                  newTabLabel={copy.booking.newTab}
+                />
                 <ArrowLink href="#proyectos">
                   {copy.hero.ctaSecondary}
                 </ArrowLink>
@@ -79,6 +86,14 @@ export function HeroSection({ locale }: { locale: Locale }) {
 
             <div className="hero-ed-stage rise rise-2" aria-hidden>
               <HeroLight />
+              {HERO_SCREENS.map((screen) => (
+                <div
+                  key={screen.src}
+                  className={`hero-ed-phone ${screen.side}`}
+                >
+                  <DeviceFrame src={screen.src} alt="" />
+                </div>
+              ))}
               <Image
                 src="/images/jorge-recorte.webp"
                 alt=""

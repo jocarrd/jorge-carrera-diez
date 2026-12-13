@@ -2493,77 +2493,46 @@ a {
 /* El estado de disponibilidad abre la página de contacto: es lo primero
    que quiere saber quien llega, y el punto lo dice antes que el texto. */
 
-.contact-form {
-  margin-top: 2rem;
+.booking-facts {
+  display: grid;
+  margin: 0;
 }
 
-.contact-form-grid {
+.booking-facts > div {
   display: grid;
-  gap: 1.25rem;
+  gap: 0.25rem;
+  padding: 1.125rem 0;
+  border-bottom: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.booking-facts > div:first-child {
+  padding-top: 0;
+}
+
+.booking-facts dt {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.booking-facts dd {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--on-dark-muted);
+}
+
+.booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
 }
 
 @media (min-width: 640px) {
-  .contact-form-grid {
-    grid-template-columns: 1fr 1fr;
+  .booking-facts > div {
+    grid-template-columns: 7rem 1fr;
+    gap: 1.5rem;
   }
-}
-
-.field {
-  display: block;
-}
-
-.field-label {
-  display: block;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted-strong);
-}
-
-.field-input {
-  margin-top: 0.5rem;
-  display: block;
-  width: 100%;
-  min-height: 2.75rem;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-card);
-  background: var(--panel-strong);
-  padding: 0.75rem 0.875rem;
-  font: inherit;
-  font-size: 1rem;
-  color: var(--fg);
-}
-
-.field-input--area {
-  min-height: 8rem;
-  resize: vertical;
-}
-
-.field-input:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-  border-color: var(--accent);
-}
-
-.field-hint {
-  margin-top: 0.4375rem;
-  display: block;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  color: var(--muted);
-}
-
-.field-trap {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
 }
 
 .field-note {
@@ -3255,6 +3224,73 @@ a {
   height: auto;
   -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
   mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
+}
+
+.hero-ed-phone {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .hero-ed-inner {
+    padding-top: 0.75rem;
+  }
+
+  .hero-ed-grid {
+    gap: 0;
+  }
+
+  .hero-ed-stage {
+    order: -1;
+  }
+
+  .hero-ed-photo {
+    width: min(66vw, 300px);
+    -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 94%);
+    mask-image: linear-gradient(180deg, #000 62%, transparent 94%);
+  }
+
+  .hero-ed-phone {
+    position: absolute;
+    top: 13%;
+    display: block;
+    width: min(37vw, 168px);
+    -webkit-mask-image: linear-gradient(180deg, #000 48%, transparent 74%);
+    mask-image: linear-gradient(180deg, #000 48%, transparent 74%);
+  }
+
+  .hero-ed-phone.is-left {
+    left: -1.75rem;
+    transform: rotate(-9deg);
+  }
+
+  .hero-ed-phone.is-right {
+    right: -1.75rem;
+    transform: rotate(9deg);
+  }
+
+  .hero-ed-copy {
+    margin-top: -3.5rem;
+  }
+
+  .hero-ed-title {
+    font-size: clamp(1.85rem, 8.9vw, 3rem);
+    line-height: 1;
+  }
+
+  .hero-ed-sub {
+    margin-top: 0.875rem;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .hero-ed-actions {
+    gap: 0.5rem 1.5rem;
+    margin-top: 1.25rem;
+  }
+
+  .hero-proof {
+    margin-top: 1.75rem;
+  }
 }
 
 .hero-proof {

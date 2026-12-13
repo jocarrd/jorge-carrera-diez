@@ -148,7 +148,7 @@ export const es: Copy = {
     paths: {
       team: { question: "¿Buscas a alguien para tu equipo?", label: "Ver CV" },
     },
-    ctaPrimary: "Pedir una llamada",
+    ctaPrimary: "Reservar una llamada",
     ctaSecondary: "Ver los productos",
     ctaContact: "Hablemos",
     proof:
@@ -473,12 +473,30 @@ export const es: Copy = {
     about: "Sobre mí",
     contact: "Contacto",
   },
+  booking: {
+    newTab: "se abre en otra pestaña",
+    pickTime: "Elegir día y hora",
+    facts: [
+      {
+        title: "Duración",
+        text: "30 minutos por videollamada de Google Meet. El enlace te llega al reservar.",
+      },
+      {
+        title: "Horario",
+        text: "De lunes a viernes por la tarde, hora de Madrid. El calendario muestra los huecos libres.",
+      },
+      {
+        title: "Después",
+        text: "Te mando por escrito qué haría primero, en qué plazo y la cuota mensual.",
+      },
+    ],
+  },
   contactCta: {
     terminalCommand: "contactar --con jorge",
     terminalHint: "Pulsa para abrir tu correo",
     title: "¿Tienes un producto entre manos?",
     text: "Cuéntame qué producto es y en qué punto está. Te digo si puedo ayudarte y cómo empezaría.",
-    cta: "Pedir una llamada",
+    cta: "Reservar una llamada",
   },
   footer: {
     casesLabel: "Casos",
@@ -929,7 +947,7 @@ export const es: Copy = {
       lead: "Decido cómo se construye, lo desarrollo y respondo cuando algo falla, desde la primera versión hasta que lo usa gente cada día.",
       detail:
         "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. Hoy llevo Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
-      ctaCall: "Pedir una llamada",
+      ctaCall: "Reservar una llamada",
       ctaCase: "Ver el caso SEO de Snowy",
       chart: {
         title: "Clics diarios desde Google en Snowy",
@@ -989,19 +1007,7 @@ export const es: Copy = {
       ],
       formTitle: "Primero, una llamada de media hora",
       formText:
-        "Me cuentas qué producto es y qué necesita. Después te mando una propuesta por escrito con lo que haría primero y la cuota mensual. Rellena estos campos y se abre tu correo con la petición ya escrita.",
-      form: {
-        name: "Nombre",
-        email: "Correo",
-        product: "Producto",
-        productHint: "Nombre o dirección web, si ya existe",
-        need: "Qué necesitas",
-        needHint: "En qué estado está y qué te hace falta",
-        formSubject: "Llamada de 30 minutos",
-        submit: "Pedir la llamada",
-        note: "No se guarda nada aquí. El mensaje sale de tu cuenta.",
-        emailAlt: "¿Prefieres escribir sin formulario?",
-      },
+        "Me cuentas qué producto es y qué necesita. Después te mando una propuesta por escrito con lo que haría primero y la cuota mensual.",
     },
     seoService: {
       title: "Consultor SEO técnico: auditoría e implementación",
@@ -1018,7 +1024,7 @@ export const es: Copy = {
         { label: "Posición media", value: "8,1" },
         { label: "Especialidad", value: "React y Next.js" },
       ],
-      ctaPrimary: "Pedir una llamada",
+      ctaPrimary: "Reservar una llamada",
       ctaSecondary: "Ver el caso de Snowy",
       forWhomTitle: "Cuándo tiene sentido",
       forWhomText: "Situaciones en las que el problema suele ser técnico.",
@@ -1221,7 +1227,7 @@ export const es: Copy = {
       closingTitle: "¿Revisamos el SEO de tu web?",
       closingText:
         "Media hora de llamada para ver tu caso. Después te mando por escrito qué haría y cuánto costaría.",
-      closingCta: "Pedir una llamada",
+      closingCta: "Reservar una llamada",
       closingSecondary: "Ver servicios",
     },
     snowySeo: {
@@ -1313,7 +1319,7 @@ export const es: Copy = {
         "¿Tu web no aparece en Google ni en las respuestas de la IA?",
       closingText:
         "Lo vemos en una llamada de media hora y después te mando por escrito qué cambiaría y cuánto costaría.",
-      closingCta: "Pedir una llamada",
+      closingCta: "Reservar una llamada",
       closingSecondary: "Ver servicios",
       source:
         "Fuente: Google Search Console, propiedad snowy.es, del 26-06-2026 al 24-09-2026. Clics por sección agrupados por URL.",
@@ -2051,7 +2057,7 @@ export const es: Copy = {
   caseCta: {
     title: "¿Tienes un producto entre manos?",
     text: "Cuéntame qué producto es y en qué punto está. Te digo si puedo ayudarte y cómo empezaría.",
-    cta: "Pedir una llamada",
+    cta: "Reservar una llamada",
     ctaSecondary: "Ver todos los proyectos",
   },
 };
