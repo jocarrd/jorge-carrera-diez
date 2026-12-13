@@ -2580,16 +2580,6 @@ a {
   }
 }
 
-.field-note {
-  font-size: 0.9375rem;
-  line-height: 1.5;
-  color: var(--muted-strong);
-}
-
-.field-note--error {
-  color: var(--accent-dark);
-}
-
 .faq {
   display: grid;
   gap: 0;

@@ -929,7 +929,6 @@ export const es: Copy = {
       emailHint:
         "Cuéntame en cuatro líneas qué producto es, en qué punto está y qué necesita. Te respondo tanto si encaja como si no.",
       ctaPrimary: "Enviar correo",
-      ctaSecondary: "Ver CV",
       servicesCtaTitle: "Qué puedes encargarme",
       servicesCtaText:
         "Qué incluye el servicio y cómo se presupuesta está en la página de servicios.",

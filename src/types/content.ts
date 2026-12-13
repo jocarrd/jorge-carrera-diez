@@ -370,7 +370,6 @@ export type Copy = {
       emailLabel: string;
       emailHint: string;
       ctaPrimary: string;
-      ctaSecondary: string;
       servicesCtaTitle: string;
       servicesCtaText: string;
       servicesCtaButton: string;

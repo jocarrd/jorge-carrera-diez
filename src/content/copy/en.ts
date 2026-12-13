@@ -934,7 +934,6 @@ export const en: Copy = {
       emailHint:
         "Tell me in four lines what the product is, where it stands and what it needs. I will reply whether it fits or not.",
       ctaPrimary: "Send an email",
-      ctaSecondary: "See CV",
       servicesCtaTitle: "What you can hire me for",
       servicesCtaText:
         "What the service includes and how it is priced is on the services page.",
