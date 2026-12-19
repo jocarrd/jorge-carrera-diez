@@ -39,6 +39,7 @@ export const site = {
 
 export const organizations = {
   capgemini: { name: "Capgemini", url: "https://www.capgemini.com/es-es/" },
+  lumyna: { name: "Lumyna", url: "https://lumyna.es" },
   eqx: {
     name: "Foundation for Value Creation",
     url: "https://elitequality.org/",

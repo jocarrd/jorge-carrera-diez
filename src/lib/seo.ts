@@ -124,13 +124,15 @@ export function personJsonLd(locale: Locale) {
       addressRegion: "La Rioja",
       addressCountry: "ES",
     },
-    worksFor: [organizations.lariojameteo, organizations.eqx].map(
-      (organization) => ({
-        "@type": "Organization",
-        name: organization.name,
-        url: organization.url,
-      }),
-    ),
+    worksFor: [
+      organizations.lumyna,
+      organizations.lariojameteo,
+      organizations.eqx,
+    ].map((organization) => ({
+      "@type": "Organization",
+      name: organization.name,
+      url: organization.url,
+    })),
     alumniOf: {
       "@type": "CollegeOrUniversity",
       name: site.university,
@@ -174,7 +176,9 @@ function freelanceOffers(locale: Locale) {
 
   const services = [
     {
-      name: es ? "CTO externo con cuota mensual" : "Fractional CTO on a monthly fee",
+      name: es
+        ? "CTO externo con cuota mensual"
+        : "Fractional CTO on a monthly fee",
       description: es
         ? "Responsable técnico de un producto digital para fundadores, fundaciones y empresas sin equipo técnico propio: decide la parte técnica, la desarrolla y la mantiene en producción."
         : "Technical lead of a digital product for founders, foundations and companies without their own tech team: makes the technical decisions, builds it and keeps it running in production.",
