@@ -38,12 +38,13 @@ export const site = {
 };
 
 export const organizations = {
-  lumyna: { name: "Lumyna", url: "https://lumyna.es" },
   capgemini: { name: "Capgemini", url: "https://www.capgemini.com/es-es/" },
+  lumyna: { name: "Lumyna", url: "https://lumyna.es" },
   eqx: {
     name: "Foundation for Value Creation",
     url: "https://elitequality.org/",
   },
+  lariojameteo: { name: "La Rioja Meteo", url: "https://lariojameteo.es/" },
 } as const;
 
 export function domainOf(url: string): string {

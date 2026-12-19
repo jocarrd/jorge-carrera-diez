@@ -8,7 +8,7 @@ export const en: Copy = {
     description:
       "I take care of the technical side of digital products, from the first version to maintenance. Case studies: Snowy, La Rioja Meteo, Elite Quality Index and Value Creation Rating.",
     location: "Logroño, La Rioja, Spain",
-    jobTitle: "Forward Deployed Engineer and full stack engineer",
+    jobTitle: "Software engineer and fractional CTO",
     universityLabel: "University of La Rioja",
     collegeLabel: "Official Association of Computer Engineers of La Rioja",
     ogAlt: `${site.name} - Software engineer`,
@@ -889,12 +889,13 @@ export const en: Copy = {
       ],
     },
     services: {
-      title: "I take care of the technical side of your product",
+      title: "Fractional CTO for founders and foundations",
       description:
-        "Jorge Carrera Diez, software engineer: I take care of the technical side of your product, from the first version to production.",
+        "Fractional CTO on a monthly fee: I make the technical decisions for your digital product, build it and keep it running in production. For founders, foundations and companies without their own tech team.",
       eyebrow: "Services",
-      heading: "I take care of the technical side of your product",
-      lead: "I decide how it is built, develop it and answer when something fails, from the first version until people use it every day.",
+      heading:
+        "Fractional CTO: I take care of the technical side of your product",
+      lead: "I am your product's technical lead without you having to hire one: I decide how it is built, develop it and answer when something fails, from the first version until people use it every day.",
       detail:
         "Five years on production systems for Inditex, Openbank and VidaCaixa. I built Snowy, which gathered 16.8 million impressions and 257,000 clicks from Google in three months, La Rioja Meteo and the digital products of the Elite Quality Index and the Value Creation Rating.",
       ctaCall: "Book a call",
