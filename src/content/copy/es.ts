@@ -8,7 +8,7 @@ export const es: Copy = {
     description:
       "Me encargo de la parte técnica de productos digitales, de la primera versión al mantenimiento. Casos: Snowy, La Rioja Meteo, Elite Quality Index y Value Creation Rating.",
     location: "Logroño, La Rioja, España",
-    jobTitle: "Forward Deployed Engineer e ingeniero full stack",
+    jobTitle: "Ingeniero de software y CTO externo",
     universityLabel: site.university,
     collegeLabel: site.college,
     ogAlt: `${site.name} - Ingeniero de software`,
@@ -884,12 +884,12 @@ export const es: Copy = {
       ],
     },
     services: {
-      title: "Me encargo de la parte técnica de tu producto",
+      title: "CTO externo para fundadores y fundaciones",
       description:
-        "Jorge Carrera Diez, ingeniero de software: me encargo de la parte técnica de tu producto, desde la primera versión hasta producción.",
+        "CTO externo con cuota mensual: decido la parte técnica de tu producto digital, lo desarrollo y lo mantengo en producción. Para fundadores, fundaciones y empresas sin equipo técnico propio.",
       eyebrow: "Servicios",
-      heading: "Me encargo de la parte técnica de tu producto",
-      lead: "Decido cómo se construye, lo desarrollo y respondo cuando algo falla, desde la primera versión hasta que lo usa gente cada día.",
+      heading: "CTO externo: me encargo de la parte técnica de tu producto",
+      lead: "Soy el responsable técnico de tu producto sin que tengas que contratar uno: decido cómo se construye, lo desarrollo y respondo cuando algo falla, desde la primera versión hasta que lo usa gente cada día.",
       detail:
         "Cinco años en sistemas en producción para Inditex, Openbank y VidaCaixa. He construido Snowy, que sumó 16,8 millones de impresiones y 257.000 clics desde Google en tres meses, La Rioja Meteo y los productos digitales del Elite Quality Index y del Value Creation Rating.",
       ctaCall: "Reservar una llamada",

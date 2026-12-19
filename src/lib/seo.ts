@@ -124,7 +124,7 @@ export function personJsonLd(locale: Locale) {
       addressRegion: "La Rioja",
       addressCountry: "ES",
     },
-    worksFor: [organizations.lumyna, organizations.eqx].map(
+    worksFor: [organizations.lariojameteo, organizations.eqx].map(
       (organization) => ({
         "@type": "Organization",
         name: organization.name,
@@ -173,6 +173,12 @@ function freelanceOffers(locale: Locale) {
   const es = locale === "es";
 
   const services = [
+    {
+      name: es ? "CTO externo con cuota mensual" : "Fractional CTO on a monthly fee",
+      description: es
+        ? "Responsable técnico de un producto digital para fundadores, fundaciones y empresas sin equipo técnico propio: decide la parte técnica, la desarrolla y la mantiene en producción."
+        : "Technical lead of a digital product for founders, foundations and companies without their own tech team: makes the technical decisions, builds it and keeps it running in production.",
+    },
     {
       name: es
         ? "Relevo técnico de productos digitales"
