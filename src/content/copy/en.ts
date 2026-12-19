@@ -893,7 +893,8 @@ export const en: Copy = {
       description:
         "Fractional CTO on a monthly fee: I make the technical decisions for your digital product, build it and keep it running in production. For founders, foundations and companies without their own tech team.",
       eyebrow: "Services",
-      heading: "Fractional CTO: I take care of the technical side of your product",
+      heading:
+        "Fractional CTO: I take care of the technical side of your product",
       lead: "I am your product's technical lead without you having to hire one: I decide how it is built, develop it and answer when something fails, from the first version until people use it every day.",
       detail:
         "Five years on production systems for Inditex, Openbank and VidaCaixa. I built Snowy, which gathered 16.8 million impressions and 257,000 clicks from Google in three months, La Rioja Meteo and the digital products of the Elite Quality Index and the Value Creation Rating.",
